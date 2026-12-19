@@ -1,0 +1,18 @@
+# Godot generated files
+.godot/
+.import/
+export.cfg
+# Local raw asset pack: keep the downloaded sheets local.
+assets/spritesheets/*
+!assets/spritesheets/**/
+!assets/spritesheets/**/.gitkeep
+assets/spritesheets/**/*
+!assets/spritesheets/**/
+!assets/spritesheets/**/.gitkeep
+# Local exports and credentials
+builds/
+exports/
+*.autosave
+*.tmp
+.env
+export_credentials.cfg
