@@ -20,6 +20,9 @@ texture_region_size = Vector2i(192, 192)
 [sub_resource type="TileSet" id="TileSet_tcyk2"]
 sources/0 = SubResource("TileSetAtlasSource_hdslp")
 
-[node name="TileMapLayer" type="TileMapLayer" unique_id=634522470]
-tile_map_data = PackedByteArray(0, 0, 255, 255, 253, 255, 0, 0, 0, 0, 0, 0, 0, 0)
+[node name="Tree4" type="Node2D" unique_id=634522470]
+
+[node name="AnimatedTree" type="TileMapLayer" parent="."]
+position = Vector2(-8, -55.6)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 tile_set = SubResource("TileSet_tcyk2")
