@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bfpffx5t77kjq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o7hwb"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=803826222]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=568014571]
+sprite_frames = SubResource("SpriteFrames_o7hwb")

@@ -2,18 +2,18 @@
 
 [ext_resource type="Texture2D" uid="uid://c2pa1falqcbby" path="res://assets/spritesheets/terrain/Tileset/Tilemap_color1.png" id="1_mli2r"]
 [ext_resource type="PackedScene" uid="uid://cmsemshnybdkx" path="res://scenes/tree1.tscn" id="2_mli2r"]
-
-[ext_resource type="PackedScene" path="res://scenes/buildings/castle.tscn" id="b_castle"]
-[ext_resource type="PackedScene" path="res://scenes/buildings/barracks.tscn" id="b_barracks"]
+[ext_resource type="PackedScene" uid="uid://c2tu57xhe151r" path="res://blue_player_warrior.tscn" id="14_wcbaq"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/archery.tscn" id="b_archery"]
-[ext_resource type="PackedScene" path="res://scenes/buildings/monastery.tscn" id="b_monastery"]
+[ext_resource type="PackedScene" uid="uid://dbldjocfxq1ro" path="res://scenes/buildings/barracks.tscn" id="b_barracks"]
+[ext_resource type="PackedScene" uid="uid://b6ij4rysxqjy3" path="res://scenes/buildings/castle.tscn" id="b_castle"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/house1.tscn" id="b_house1"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/house2.tscn" id="b_house2"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/house3.tscn" id="b_house3"]
+[ext_resource type="PackedScene" path="res://scenes/buildings/monastery.tscn" id="b_monastery"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/tower.tscn" id="b_tower"]
-[ext_resource type="PackedScene" path="res://scenes/tree2.tscn" id="tree_2"]
-[ext_resource type="PackedScene" path="res://scenes/tree3.tscn" id="tree_3"]
-[ext_resource type="PackedScene" path="res://scenes/tree4.tscn" id="tree_4"]
+[ext_resource type="PackedScene" uid="uid://l7j1rbcsyfk3" path="res://scenes/tree2.tscn" id="tree_2"]
+[ext_resource type="PackedScene" uid="uid://dk6yk4tpcsy7d" path="res://scenes/tree3.tscn" id="tree_3"]
+[ext_resource type="PackedScene" uid="uid://cuc1c0wehoxqu" path="res://scenes/tree4.tscn" id="tree_4"]
 
 [sub_resource type="TileSet" id="TileSet_ntxwg"]
 
@@ -1444,6 +1444,33 @@ tile_set = SubResource("TileSet_8lm1t")
 [node name="Buildings" type="Node2D" parent="." unique_id=438260518]
 y_sort_enabled = true
 
+[node name="Castle" parent="Buildings" unique_id=534557857 instance=ExtResource("b_castle")]
+position = Vector2(2580, -2220)
+
+[node name="Barracks" parent="Buildings" unique_id=825730036 instance=ExtResource("b_barracks")]
+position = Vector2(1575, -2311)
+
+[node name="Archery" parent="Buildings" unique_id=80934109 instance=ExtResource("b_archery")]
+position = Vector2(3601, -2127)
+
+[node name="Monastery" parent="Buildings" unique_id=213699596 instance=ExtResource("b_monastery")]
+position = Vector2(3686, -2486)
+
+[node name="House1" parent="Buildings" unique_id=1605795529 instance=ExtResource("b_house1")]
+position = Vector2(1570, -2645)
+
+[node name="House2" parent="Buildings" unique_id=1139142282 instance=ExtResource("b_house2")]
+position = Vector2(1781, -2153)
+
+[node name="House3" parent="Buildings" unique_id=1415886488 instance=ExtResource("b_house3")]
+position = Vector2(2173, -2129)
+
+[node name="TowerWest" parent="Buildings" unique_id=600288105 instance=ExtResource("b_tower")]
+position = Vector2(1431, -2112)
+
+[node name="TowerEast" parent="Buildings" unique_id=2091815131 instance=ExtResource("b_tower")]
+position = Vector2(3814, -2132)
+
 [node name="Resources" type="Node2D" parent="." unique_id=261333334]
 y_sort_enabled = true
 
@@ -1452,10 +1479,6 @@ y_sort_enabled = true
 
 [node name="Enemies" type="Node2D" parent="." unique_id=1071124361]
 y_sort_enabled = true
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=879067169]
-position = Vector2(2304, -2370)
-zoom = Vector2(0.8, 0.8)
 
 [node name="Tree1" type="Node2D" parent="." unique_id=1284211270]
 y_sort_enabled = true
@@ -1487,566 +1510,542 @@ position = Vector2(-242, -2597)
 [node name="TileMapLayer9" parent="Tree1" unique_id=1028157076 instance=ExtResource("2_mli2r")]
 position = Vector2(-507, -2498)
 
-[node name="Castle" parent="Buildings" instance=ExtResource("b_castle")]
-position = Vector2(2304, -2520)
-
-[node name="Barracks" parent="Buildings" instance=ExtResource("b_barracks")]
-position = Vector2(1984, -2312)
-
-[node name="Archery" parent="Buildings" instance=ExtResource("b_archery")]
-position = Vector2(2624, -2312)
-
-[node name="Monastery" parent="Buildings" instance=ExtResource("b_monastery")]
-position = Vector2(2800, -2520)
-
-[node name="House1" parent="Buildings" instance=ExtResource("b_house1")]
-position = Vector2(1856, -2520)
-
-[node name="House2" parent="Buildings" instance=ExtResource("b_house2")]
-position = Vector2(2128, -2210)
-
-[node name="House3" parent="Buildings" instance=ExtResource("b_house3")]
-position = Vector2(2480, -2210)
-
-[node name="TowerWest" parent="Buildings" instance=ExtResource("b_tower")]
-position = Vector2(1744, -2260)
-
-[node name="TowerEast" parent="Buildings" instance=ExtResource("b_tower")]
-position = Vector2(2864, -2260)
-
-[node name="Tree1_001" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_001" parent="Tree1" unique_id=1667964014 instance=ExtResource("2_mli2r")]
 position = Vector2(-100, -2693)
 
-[node name="Tree2_002" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_002" parent="Tree1" unique_id=1065789379 instance=ExtResource("tree_2")]
 position = Vector2(-586, -2644)
 
-[node name="Tree3_003" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_003" parent="Tree1" unique_id=139544763 instance=ExtResource("tree_3")]
 position = Vector2(-427, -2944)
 
-[node name="Tree4_004" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_004" parent="Tree1" unique_id=1791091616 instance=ExtResource("tree_4")]
 position = Vector2(-329, -2843)
 
-[node name="Tree1_005" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_005" parent="Tree1" unique_id=978776160 instance=ExtResource("2_mli2r")]
 position = Vector2(-227, -2942)
 
-[node name="Tree2_006" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_006" parent="Tree1" unique_id=1332946202 instance=ExtResource("tree_2")]
 position = Vector2(-429, -2740)
 
-[node name="Tree3_007" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_007" parent="Tree1" unique_id=1972308625 instance=ExtResource("tree_3")]
 position = Vector2(-728, -2932)
 
-[node name="Tree4_008" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_008" parent="Tree1" unique_id=967253678 instance=ExtResource("tree_4")]
 position = Vector2(-473, -2646)
 
-[node name="Tree1_009" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_009" parent="Tree1" unique_id=1906289315 instance=ExtResource("2_mli2r")]
 position = Vector2(-463, -2839)
 
-[node name="Tree2_010" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_010" parent="Tree1" unique_id=1589450686 instance=ExtResource("tree_2")]
 position = Vector2(-325, -2950)
 
-[node name="Tree3_011" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_011" parent="Tree1" unique_id=931788186 instance=ExtResource("tree_3")]
 position = Vector2(-581, -2947)
 
-[node name="Tree4_012" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_012" parent="Tree1" unique_id=608419755 instance=ExtResource("tree_4")]
 position = Vector2(-251, -2742)
 
-[node name="Tree1_013" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_013" parent="Tree1" unique_id=672521621 instance=ExtResource("2_mli2r")]
 position = Vector2(-338, -3046)
 
-[node name="Tree2_014" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_014" parent="Tree1" unique_id=1183335904 instance=ExtResource("tree_2")]
 position = Vector2(-209, -3099)
 
-[node name="Tree3_015" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_015" parent="Tree1" unique_id=323382958 instance=ExtResource("tree_3")]
 position = Vector2(-355, -2587)
 
-[node name="Tree4_016" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_016" parent="Tree1" unique_id=748115748 instance=ExtResource("tree_4")]
 position = Vector2(-725, -2691)
 
-[node name="Tree1_017" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_017" parent="Tree1" unique_id=396208182 instance=ExtResource("2_mli2r")]
 position = Vector2(-746, -2837)
 
-[node name="Tree2_018" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_018" parent="Tree1" unique_id=1943881734 instance=ExtResource("tree_2")]
 position = Vector2(-530, -2726)
 
-[node name="Tree3_019" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_019" parent="Tree1" unique_id=1289970059 instance=ExtResource("tree_3")]
 position = Vector2(501, -3237)
 
-[node name="Tree4_020" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_020" parent="Tree1" unique_id=280228508 instance=ExtResource("tree_4")]
 position = Vector2(458, -2879)
 
-[node name="Tree1_021" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_021" parent="Tree1" unique_id=1770224302 instance=ExtResource("2_mli2r")]
 position = Vector2(518, -3074)
 
-[node name="Tree2_022" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_022" parent="Tree1" unique_id=959127766 instance=ExtResource("tree_2")]
 position = Vector2(332, -3328)
 
-[node name="Tree3_023" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_023" parent="Tree1" unique_id=1045742846 instance=ExtResource("tree_3")]
 position = Vector2(406, -3190)
 
-[node name="Tree4_024" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_024" parent="Tree1" unique_id=1665955199 instance=ExtResource("tree_4")]
 position = Vector2(369, -3028)
 
-[node name="Tree1_025" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_025" parent="Tree1" unique_id=1133581585 instance=ExtResource("2_mli2r")]
 position = Vector2(451, -3329)
 
-[node name="Tree2_026" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_026" parent="Tree1" unique_id=1138112833 instance=ExtResource("tree_2")]
 position = Vector2(151, -3210)
 
-[node name="Tree3_027" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_027" parent="Tree1" unique_id=1230268043 instance=ExtResource("tree_3")]
 position = Vector2(76, -2900)
 
-[node name="Tree4_028" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_028" parent="Tree1" unique_id=971402442 instance=ExtResource("tree_4")]
 position = Vector2(219, -3319)
 
-[node name="Tree1_029" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_029" parent="Tree1" unique_id=616654650 instance=ExtResource("2_mli2r")]
 position = Vector2(576, -3172)
 
-[node name="Tree2_030" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_030" parent="Tree1" unique_id=1466899634 instance=ExtResource("tree_2")]
 position = Vector2(670, -3067)
 
-[node name="Tree3_031" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_031" parent="Tree1" unique_id=1795161574 instance=ExtResource("tree_3")]
 position = Vector2(525, -2977)
 
-[node name="Tree4_032" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_032" parent="Tree1" unique_id=1996679073 instance=ExtResource("tree_4")]
 position = Vector2(643, -2302)
 
-[node name="Tree1_033" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_033" parent="Tree1" unique_id=1094741291 instance=ExtResource("2_mli2r")]
 position = Vector2(288, -2330)
 
-[node name="Tree2_034" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_034" parent="Tree1" unique_id=1437687262 instance=ExtResource("tree_2")]
 position = Vector2(520, -2440)
 
-[node name="Tree3_035" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_035" parent="Tree1" unique_id=253802120 instance=ExtResource("tree_3")]
 position = Vector2(191, -2373)
 
-[node name="Tree4_036" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_036" parent="Tree1" unique_id=917693653 instance=ExtResource("tree_4")]
 position = Vector2(479, -2310)
 
-[node name="Tree1_037" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_037" parent="Tree1" unique_id=989979022 instance=ExtResource("2_mli2r")]
 position = Vector2(610, -2197)
 
-[node name="Tree2_038" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_038" parent="Tree1" unique_id=20776934 instance=ExtResource("tree_2")]
 position = Vector2(106, -2463)
 
-[node name="Tree3_039" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_039" parent="Tree1" unique_id=428453493 instance=ExtResource("tree_3")]
 position = Vector2(386, -2432)
 
-[node name="Tree4_040" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_040" parent="Tree1" unique_id=416054987 instance=ExtResource("tree_4")]
 position = Vector2(476, -2182)
 
-[node name="Tree1_041" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_041" parent="Tree1" unique_id=881009586 instance=ExtResource("2_mli2r")]
 position = Vector2(831, -2294)
 
-[node name="Tree2_042" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_042" parent="Tree1" unique_id=1672435350 instance=ExtResource("tree_2")]
 position = Vector2(741, -2120)
 
-[node name="Tree3_043" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_043" parent="Tree1" unique_id=1562558015 instance=ExtResource("tree_3")]
 position = Vector2(649, -2407)
 
-[node name="Tree4_044" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_044" parent="Tree1" unique_id=1374275001 instance=ExtResource("tree_4")]
 position = Vector2(650, -2508)
 
-[node name="Tree1_045" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_045" parent="Tree1" unique_id=927350690 instance=ExtResource("2_mli2r")]
 position = Vector2(433, -2518)
 
-[node name="Tree2_046" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_046" parent="Tree1" unique_id=1961545862 instance=ExtResource("tree_2")]
 position = Vector2(312, -2179)
 
-[node name="Tree3_047" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_047" parent="Tree1" unique_id=271392763 instance=ExtResource("tree_3")]
 position = Vector2(758, -2451)
 
-[node name="Tree4_048" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_048" parent="Tree1" unique_id=1936390417 instance=ExtResource("tree_4")]
 position = Vector2(383, -2294)
 
-[node name="Tree1_049" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_049" parent="Tree1" unique_id=637707935 instance=ExtResource("2_mli2r")]
 position = Vector2(76, -1428)
 
-[node name="Tree2_050" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_050" parent="Tree1" unique_id=1343487397 instance=ExtResource("tree_2")]
 position = Vector2(-154, -1590)
 
-[node name="Tree3_051" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_051" parent="Tree1" unique_id=917505264 instance=ExtResource("tree_3")]
 position = Vector2(-19, -1388)
 
-[node name="Tree4_052" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_052" parent="Tree1" unique_id=665879166 instance=ExtResource("tree_4")]
 position = Vector2(-79, -1518)
 
-[node name="Tree1_053" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_053" parent="Tree1" unique_id=491016992 instance=ExtResource("2_mli2r")]
 position = Vector2(198, -1547)
 
-[node name="Tree2_054" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_054" parent="Tree1" unique_id=1182069195 instance=ExtResource("tree_2")]
 position = Vector2(27, -1538)
 
-[node name="Tree3_055" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_055" parent="Tree1" unique_id=1247366566 instance=ExtResource("tree_3")]
 position = Vector2(195, -1321)
 
-[node name="Tree4_056" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_056" parent="Tree1" unique_id=133556536 instance=ExtResource("tree_4")]
 position = Vector2(95, -1271)
 
-[node name="Tree1_057" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_057" parent="Tree1" unique_id=1128127421 instance=ExtResource("2_mli2r")]
 position = Vector2(-152, -1734)
 
-[node name="Tree2_058" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_058" parent="Tree1" unique_id=955820056 instance=ExtResource("tree_2")]
 position = Vector2(245, -1661)
 
-[node name="Tree3_059" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_059" parent="Tree1" unique_id=1784375175 instance=ExtResource("tree_3")]
 position = Vector2(-272, -1407)
 
-[node name="Tree4_060" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_060" parent="Tree1" unique_id=965437685 instance=ExtResource("tree_4")]
 position = Vector2(114, -1664)
 
-[node name="Tree1_061" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_061" parent="Tree1" unique_id=5673632 instance=ExtResource("2_mli2r")]
 position = Vector2(-181, -1469)
 
-[node name="Tree2_062" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_062" parent="Tree1" unique_id=1479119442 instance=ExtResource("tree_2")]
 position = Vector2(215, -1436)
 
-[node name="Tree3_063" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_063" parent="Tree1" unique_id=885796434 instance=ExtResource("tree_3")]
 position = Vector2(-80, -1661)
 
-[node name="Tree4_064" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_064" parent="Tree1" unique_id=548142864 instance=ExtResource("tree_4")]
 position = Vector2(1016, -1303)
 
-[node name="Tree1_065" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_065" parent="Tree1" unique_id=1139236344 instance=ExtResource("2_mli2r")]
 position = Vector2(714, -1314)
 
-[node name="Tree2_066" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_066" parent="Tree1" unique_id=1174058905 instance=ExtResource("tree_2")]
 position = Vector2(788, -1224)
 
-[node name="Tree3_067" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_067" parent="Tree1" unique_id=270870433 instance=ExtResource("tree_3")]
 position = Vector2(1047, -1125)
 
-[node name="Tree4_068" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_068" parent="Tree1" unique_id=1974896497 instance=ExtResource("tree_4")]
 position = Vector2(876, -1375)
 
-[node name="Tree1_069" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_069" parent="Tree1" unique_id=643071847 instance=ExtResource("2_mli2r")]
 position = Vector2(1067, -1574)
 
-[node name="Tree2_070" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_070" parent="Tree1" unique_id=2050203961 instance=ExtResource("tree_2")]
 position = Vector2(950, -1197)
 
-[node name="Tree3_071" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_071" parent="Tree1" unique_id=1031897077 instance=ExtResource("tree_3")]
 position = Vector2(984, -1406)
 
-[node name="Tree4_072" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_072" parent="Tree1" unique_id=1387448076 instance=ExtResource("tree_4")]
 position = Vector2(1144, -1246)
 
-[node name="Tree1_073" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_073" parent="Tree1" unique_id=1028352000 instance=ExtResource("2_mli2r")]
 position = Vector2(627, -1196)
 
-[node name="Tree2_074" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_074" parent="Tree1" unique_id=577873877 instance=ExtResource("tree_2")]
 position = Vector2(770, -1505)
 
-[node name="Tree3_075" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_075" parent="Tree1" unique_id=1216144885 instance=ExtResource("tree_3")]
 position = Vector2(1191, -1368)
 
-[node name="Tree4_076" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_076" parent="Tree1" unique_id=276694509 instance=ExtResource("tree_4")]
 position = Vector2(1325, -3019)
 
-[node name="Tree1_077" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_077" parent="Tree1" unique_id=932568823 instance=ExtResource("2_mli2r")]
 position = Vector2(1493, -2927)
 
-[node name="Tree2_078" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_078" parent="Tree1" unique_id=341130034 instance=ExtResource("tree_2")]
 position = Vector2(1495, -3149)
 
-[node name="Tree3_079" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_079" parent="Tree1" unique_id=1791919596 instance=ExtResource("tree_3")]
 position = Vector2(1669, -2894)
 
-[node name="Tree4_080" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_080" parent="Tree1" unique_id=1268895516 instance=ExtResource("tree_4")]
 position = Vector2(1323, -3158)
 
-[node name="Tree1_081" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_081" parent="Tree1" unique_id=1969744628 instance=ExtResource("2_mli2r")]
 position = Vector2(1534, -3048)
 
-[node name="Tree2_082" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_082" parent="Tree1" unique_id=231338187 instance=ExtResource("tree_2")]
 position = Vector2(1677, -3050)
 
-[node name="Tree3_083" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_083" parent="Tree1" unique_id=688496487 instance=ExtResource("tree_3")]
 position = Vector2(1789, -2950)
 
-[node name="Tree4_084" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_084" parent="Tree1" unique_id=1142847716 instance=ExtResource("tree_4")]
 position = Vector2(1227, -3132)
 
-[node name="Tree1_085" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_085" parent="Tree1" unique_id=363247610 instance=ExtResource("2_mli2r")]
 position = Vector2(1390, -2933)
 
-[node name="Tree2_086" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_086" parent="Tree1" unique_id=1495676256 instance=ExtResource("tree_2")]
 position = Vector2(1128, -3070)
 
-[node name="Tree3_087" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_087" parent="Tree1" unique_id=1866661514 instance=ExtResource("tree_3")]
 position = Vector2(1227, -2868)
 
-[node name="Tree4_088" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_088" parent="Tree1" unique_id=350960935 instance=ExtResource("tree_4")]
 position = Vector2(1138, -2827)
 
-[node name="Tree1_089" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_089" parent="Tree1" unique_id=599697235 instance=ExtResource("2_mli2r")]
 position = Vector2(2248, -3190)
 
-[node name="Tree2_090" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_090" parent="Tree1" unique_id=150242896 instance=ExtResource("tree_2")]
 position = Vector2(1986, -3025)
 
-[node name="Tree3_091" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_091" parent="Tree1" unique_id=1669873969 instance=ExtResource("tree_3")]
 position = Vector2(2191, -3105)
 
-[node name="Tree4_092" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_092" parent="Tree1" unique_id=246363703 instance=ExtResource("tree_4")]
 position = Vector2(2312, -3112)
 
-[node name="Tree1_093" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_093" parent="Tree1" unique_id=1908032350 instance=ExtResource("2_mli2r")]
 position = Vector2(2065, -2864)
 
-[node name="Tree2_094" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_094" parent="Tree1" unique_id=1950656411 instance=ExtResource("tree_2")]
 position = Vector2(2572, -3119)
 
-[node name="Tree3_095" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_095" parent="Tree1" unique_id=1604723101 instance=ExtResource("tree_3")]
 position = Vector2(2297, -2993)
 
-[node name="Tree4_096" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_096" parent="Tree1" unique_id=216003229 instance=ExtResource("tree_4")]
 position = Vector2(2453, -3151)
 
-[node name="Tree1_097" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_097" parent="Tree1" unique_id=1407454922 instance=ExtResource("2_mli2r")]
 position = Vector2(2148, -3221)
 
-[node name="Tree2_098" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_098" parent="Tree1" unique_id=145789857 instance=ExtResource("tree_2")]
 position = Vector2(2559, -2899)
 
-[node name="Tree3_099" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_099" parent="Tree1" unique_id=181967593 instance=ExtResource("tree_3")]
 position = Vector2(3030, -3107)
 
-[node name="Tree4_100" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_100" parent="Tree1" unique_id=20023241 instance=ExtResource("tree_4")]
 position = Vector2(3369, -3091)
 
-[node name="Tree1_101" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_101" parent="Tree1" unique_id=130322965 instance=ExtResource("2_mli2r")]
 position = Vector2(3154, -3193)
 
-[node name="Tree2_102" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_102" parent="Tree1" unique_id=565322614 instance=ExtResource("tree_2")]
 position = Vector2(3278, -3136)
 
-[node name="Tree3_103" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_103" parent="Tree1" unique_id=1807583282 instance=ExtResource("tree_3")]
 position = Vector2(3182, -2973)
 
-[node name="Tree4_104" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_104" parent="Tree1" unique_id=1460496682 instance=ExtResource("tree_4")]
 position = Vector2(3401, -2972)
 
-[node name="Tree1_105" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_105" parent="Tree1" unique_id=1814480269 instance=ExtResource("2_mli2r")]
 position = Vector2(3584, -2959)
 
-[node name="Tree2_106" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_106" parent="Tree1" unique_id=1579023634 instance=ExtResource("tree_2")]
 position = Vector2(3079, -2935)
 
-[node name="Tree3_107" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_107" parent="Tree1" unique_id=212129032 instance=ExtResource("tree_3")]
 position = Vector2(2953, -3014)
 
-[node name="Tree4_108" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_108" parent="Tree1" unique_id=1349083093 instance=ExtResource("tree_4")]
 position = Vector2(3627, -3131)
 
-[node name="Tree1_109" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_109" parent="Tree1" unique_id=1671950079 instance=ExtResource("2_mli2r")]
 position = Vector2(3238, -2889)
 
-[node name="Tree2_110" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_110" parent="Tree1" unique_id=737049484 instance=ExtResource("tree_2")]
 position = Vector2(3322, -3260)
 
-[node name="Tree3_111" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_111" parent="Tree1" unique_id=55606067 instance=ExtResource("tree_3")]
 position = Vector2(3535, -3088)
 
-[node name="Tree4_112" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_112" parent="Tree1" unique_id=1278822697 instance=ExtResource("tree_4")]
 position = Vector2(3459, -2881)
 
-[node name="Tree1_113" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_113" parent="Tree1" unique_id=301009263 instance=ExtResource("2_mli2r")]
 position = Vector2(3675, -3040)
 
-[node name="Tree2_114" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_114" parent="Tree1" unique_id=902821293 instance=ExtResource("tree_2")]
 position = Vector2(4232, -2907)
 
-[node name="Tree3_115" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_115" parent="Tree1" unique_id=446316194 instance=ExtResource("tree_3")]
 position = Vector2(4060, -2881)
 
-[node name="Tree4_116" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_116" parent="Tree1" unique_id=1366828413 instance=ExtResource("tree_4")]
 position = Vector2(4247, -3016)
 
-[node name="Tree1_117" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_117" parent="Tree1" unique_id=274544499 instance=ExtResource("2_mli2r")]
 position = Vector2(4007, -2796)
 
-[node name="Tree2_118" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_118" parent="Tree1" unique_id=1048075304 instance=ExtResource("tree_2")]
 position = Vector2(4356, -3003)
 
-[node name="Tree3_119" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_119" parent="Tree1" unique_id=210774455 instance=ExtResource("tree_3")]
 position = Vector2(4224, -2734)
 
-[node name="Tree4_120" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_120" parent="Tree1" unique_id=647144805 instance=ExtResource("tree_4")]
 position = Vector2(3867, -2684)
 
-[node name="Tree1_121" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_121" parent="Tree1" unique_id=1386909512 instance=ExtResource("2_mli2r")]
 position = Vector2(3953, -3018)
 
-[node name="Tree2_122" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_122" parent="Tree1" unique_id=1420183790 instance=ExtResource("tree_2")]
 position = Vector2(4046, -2627)
 
-[node name="Tree3_123" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_123" parent="Tree1" unique_id=858617714 instance=ExtResource("tree_3")]
 position = Vector2(3877, -2939)
 
-[node name="Tree4_124" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_124" parent="Tree1" unique_id=2146809429 instance=ExtResource("tree_4")]
 position = Vector2(4386, -2587)
 
-[node name="Tree1_125" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_125" parent="Tree1" unique_id=1474001088 instance=ExtResource("2_mli2r")]
 position = Vector2(4122, -2716)
 
-[node name="Tree2_126" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_126" parent="Tree1" unique_id=2034890668 instance=ExtResource("tree_2")]
 position = Vector2(4324, -2838)
 
-[node name="Tree3_127" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_127" parent="Tree1" unique_id=864059539 instance=ExtResource("tree_3")]
 position = Vector2(4179, -2825)
 
-[node name="Tree4_128" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_128" parent="Tree1" unique_id=1617792994 instance=ExtResource("tree_4")]
 position = Vector2(4068, -2993)
 
-[node name="Tree1_129" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_129" parent="Tree1" unique_id=1191324979 instance=ExtResource("2_mli2r")]
 position = Vector2(4550, -2081)
 
-[node name="Tree2_130" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_130" parent="Tree1" unique_id=1501076812 instance=ExtResource("tree_2")]
 position = Vector2(4488, -2231)
 
-[node name="Tree3_131" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_131" parent="Tree1" unique_id=530856150 instance=ExtResource("tree_3")]
 position = Vector2(4293, -1907)
 
-[node name="Tree4_132" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_132" parent="Tree1" unique_id=1663312946 instance=ExtResource("tree_4")]
 position = Vector2(4411, -2075)
 
-[node name="Tree1_133" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_133" parent="Tree1" unique_id=1562139553 instance=ExtResource("2_mli2r")]
 position = Vector2(4567, -2357)
 
-[node name="Tree2_134" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_134" parent="Tree1" unique_id=130504020 instance=ExtResource("tree_2")]
 position = Vector2(4285, -2081)
 
-[node name="Tree3_135" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_135" parent="Tree1" unique_id=731414657 instance=ExtResource("tree_3")]
 position = Vector2(4207, -1996)
 
-[node name="Tree4_136" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_136" parent="Tree1" unique_id=1581673380 instance=ExtResource("tree_4")]
 position = Vector2(4487, -1923)
 
-[node name="Tree1_137" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_137" parent="Tree1" unique_id=777675272 instance=ExtResource("2_mli2r")]
 position = Vector2(4663, -1870)
 
-[node name="Tree2_138" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_138" parent="Tree1" unique_id=819332264 instance=ExtResource("tree_2")]
 position = Vector2(4745, -2056)
 
-[node name="Tree3_139" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_139" parent="Tree1" unique_id=1977543704 instance=ExtResource("tree_3")]
 position = Vector2(4107, -2181)
 
-[node name="Tree4_140" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_140" parent="Tree1" unique_id=1749990435 instance=ExtResource("tree_4")]
 position = Vector2(4331, -2228)
 
-[node name="Tree1_141" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_141" parent="Tree1" unique_id=674894142 instance=ExtResource("2_mli2r")]
 position = Vector2(4184, -2104)
 
-[node name="Tree2_142" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_142" parent="Tree1" unique_id=414369798 instance=ExtResource("tree_2")]
 position = Vector2(4112, -2013)
 
-[node name="Tree3_143" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_143" parent="Tree1" unique_id=2123754750 instance=ExtResource("tree_3")]
 position = Vector2(3972, -1470)
 
-[node name="Tree4_144" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_144" parent="Tree1" unique_id=1306098814 instance=ExtResource("tree_4")]
 position = Vector2(3864, -1264)
 
-[node name="Tree1_145" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_145" parent="Tree1" unique_id=808698124 instance=ExtResource("2_mli2r")]
 position = Vector2(4065, -1508)
 
-[node name="Tree2_146" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_146" parent="Tree1" unique_id=704405668 instance=ExtResource("tree_2")]
 position = Vector2(3869, -1478)
 
-[node name="Tree3_147" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_147" parent="Tree1" unique_id=1830866643 instance=ExtResource("tree_3")]
 position = Vector2(4005, -1633)
 
-[node name="Tree4_148" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_148" parent="Tree1" unique_id=533407336 instance=ExtResource("tree_4")]
 position = Vector2(4027, -1217)
 
-[node name="Tree1_149" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_149" parent="Tree1" unique_id=1256054115 instance=ExtResource("2_mli2r")]
 position = Vector2(4212, -1294)
 
-[node name="Tree2_150" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_150" parent="Tree1" unique_id=26048161 instance=ExtResource("tree_2")]
 position = Vector2(4062, -1364)
 
-[node name="Tree3_151" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_151" parent="Tree1" unique_id=1874165356 instance=ExtResource("tree_3")]
 position = Vector2(4155, -1432)
 
-[node name="Tree4_152" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_152" parent="Tree1" unique_id=186395623 instance=ExtResource("tree_4")]
 position = Vector2(4387, -1372)
 
-[node name="Tree1_153" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_153" parent="Tree1" unique_id=8662954 instance=ExtResource("2_mli2r")]
 position = Vector2(4246, -1396)
 
-[node name="Tree2_154" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_154" parent="Tree1" unique_id=2067026942 instance=ExtResource("tree_2")]
 position = Vector2(3787, -1556)
 
-[node name="Tree3_155" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_155" parent="Tree1" unique_id=2037661962 instance=ExtResource("tree_3")]
 position = Vector2(4173, -1703)
 
-[node name="Tree4_156" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_156" parent="Tree1" unique_id=1066003465 instance=ExtResource("tree_4")]
 position = Vector2(4390, -1270)
 
-[node name="Tree1_157" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_157" parent="Tree1" unique_id=1146006441 instance=ExtResource("2_mli2r")]
 position = Vector2(2840, -1453)
 
-[node name="Tree2_158" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_158" parent="Tree1" unique_id=1259707110 instance=ExtResource("tree_2")]
 position = Vector2(3023, -1253)
 
-[node name="Tree3_159" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_159" parent="Tree1" unique_id=1744733104 instance=ExtResource("tree_3")]
 position = Vector2(2892, -1302)
 
-[node name="Tree4_160" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_160" parent="Tree1" unique_id=1582922205 instance=ExtResource("tree_4")]
 position = Vector2(2994, -1707)
 
-[node name="Tree1_161" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_161" parent="Tree1" unique_id=1205850720 instance=ExtResource("2_mli2r")]
 position = Vector2(3202, -1446)
 
-[node name="Tree2_162" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_162" parent="Tree1" unique_id=1875278826 instance=ExtResource("tree_2")]
 position = Vector2(3027, -1590)
 
-[node name="Tree3_163" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_163" parent="Tree1" unique_id=1779909279 instance=ExtResource("tree_3")]
 position = Vector2(3148, -1526)
 
-[node name="Tree4_164" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_164" parent="Tree1" unique_id=900892048 instance=ExtResource("tree_4")]
 position = Vector2(3331, -1410)
 
-[node name="Tree1_165" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_165" parent="Tree1" unique_id=1176857549 instance=ExtResource("2_mli2r")]
 position = Vector2(3109, -1417)
 
-[node name="Tree2_166" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_166" parent="Tree1" unique_id=1766835754 instance=ExtResource("tree_2")]
 position = Vector2(2637, -1625)
 
-[node name="Tree3_167" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_167" parent="Tree1" unique_id=1420384917 instance=ExtResource("tree_3")]
 position = Vector2(2969, -1462)
 
-[node name="Tree4_168" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_168" parent="Tree1" unique_id=607092429 instance=ExtResource("tree_4")]
 position = Vector2(2775, -1723)
 
-[node name="Tree1_169" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_169" parent="Tree1" unique_id=1742446970 instance=ExtResource("2_mli2r")]
 position = Vector2(3232, -1582)
 
-[node name="Tree2_170" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_170" parent="Tree1" unique_id=1345231829 instance=ExtResource("tree_2")]
 position = Vector2(1740, -1413)
 
-[node name="Tree3_171" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_171" parent="Tree1" unique_id=72464577 instance=ExtResource("tree_3")]
 position = Vector2(1868, -1435)
 
-[node name="Tree4_172" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_172" parent="Tree1" unique_id=1806977590 instance=ExtResource("tree_4")]
 position = Vector2(1814, -1626)
 
-[node name="Tree1_173" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_173" parent="Tree1" unique_id=1200390577 instance=ExtResource("2_mli2r")]
 position = Vector2(1915, -1564)
 
-[node name="Tree2_174" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_174" parent="Tree1" unique_id=1817079590 instance=ExtResource("tree_2")]
 position = Vector2(2108, -1542)
 
-[node name="Tree3_175" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_175" parent="Tree1" unique_id=1927135884 instance=ExtResource("tree_3")]
 position = Vector2(2203, -1459)
 
-[node name="Tree4_176" parent="Tree1" instance=ExtResource("tree_4")]
+[node name="Tree4_176" parent="Tree1" unique_id=1178942858 instance=ExtResource("tree_4")]
 position = Vector2(1974, -1349)
 
-[node name="Tree1_177" parent="Tree1" instance=ExtResource("2_mli2r")]
+[node name="Tree1_177" parent="Tree1" unique_id=1250783221 instance=ExtResource("2_mli2r")]
 position = Vector2(2072, -1445)
 
-[node name="Tree2_178" parent="Tree1" instance=ExtResource("tree_2")]
+[node name="Tree2_178" parent="Tree1" unique_id=2125639520 instance=ExtResource("tree_2")]
 position = Vector2(1592, -1464)
 
-[node name="Tree3_179" parent="Tree1" instance=ExtResource("tree_3")]
+[node name="Tree3_179" parent="Tree1" unique_id=1936257693 instance=ExtResource("tree_3")]
 position = Vector2(1997, -1660)
+
+[node name="Player" parent="." unique_id=1716544728 instance=ExtResource("14_wcbaq")]
+position = Vector2(1469, -2866)

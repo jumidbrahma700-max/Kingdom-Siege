@@ -1,9 +1,10 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dbldjocfxq1ro"]
 
-[ext_resource type="Texture2D" path="res://assets/spritesheets/buildings/barracks/blue/Barracks.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://d3kdv4ol4n3at" path="res://assets/spritesheets/buildings/barracks/blue/Barracks.png" id="1"]
 
-[node name="Barracks" type="Node2D"]
+[node name="Barracks" type="Node2D" unique_id=623455178]
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1727107533]
+position = Vector2(2.5000038, -189)
+scale = Vector2(1.5781251, 1.5625)
 texture = ExtResource("1")
-position = Vector2(0, -117)

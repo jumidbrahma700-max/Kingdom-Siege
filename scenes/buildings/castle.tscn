@@ -1,9 +1,10 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://b6ij4rysxqjy3"]
 
-[ext_resource type="Texture2D" path="res://assets/spritesheets/buildings/castle/blue/Castle.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dx5c74t3e3ws8" path="res://assets/spritesheets/buildings/castle/blue/Castle.png" id="1"]
 
-[node name="Castle" type="Node2D"]
+[node name="Castle" type="Node2D" unique_id=1084395962]
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=721625346]
+position = Vector2(12.499973, -444.116)
+scale = Vector2(2.615625, 3.522531)
 texture = ExtResource("1")
-position = Vector2(0, -121)

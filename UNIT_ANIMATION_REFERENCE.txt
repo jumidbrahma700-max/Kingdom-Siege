@@ -1,0 +1,36 @@
+Kingdom Siege - Animation references
+
+Copy the scenes folder into the existing Godot project (merge folders). No main scene or existing blue scenes are included. Assets are already present in the previous project.
+
+Red variants: enemy placeholders. Other colours: reusable troops.
+All animations use the original 100ms per frame (10 FPS). Idle and run loop; other clips play once. Lancer provides five directions, left-facing variants can be achieved by flipping the right-facing art. No gameplay code is included.
+The unit pivot is near the feet and a basic circular collision shape is included. Adjust during gameplay testing.
+
+scenes/enemies/red/warrior.tscn: idle (8), run (6), attack_1 (4), attack_2 (4), guard (6)
+scenes/enemies/red/archer.tscn: idle (6), run (4), shoot (8)
+scenes/enemies/red/lancer.tscn: idle (12), run (6), attack_down (3), attack_down_right (3), attack_right (3), attack_up (3), attack_up_right (3), defence_down (6), defence_down_right (6), defence_right (6), defence_up (6), defence_up_right (6)
+scenes/enemies/red/monk.tscn: idle (6), run (4), heal (11)
+scenes/enemies/red/worker.tscn: idle (8), run (6), idle_axe (8), idle_gold (8), idle_hammer (8), idle_knife (8), idle_meat (8), idle_pickaxe (8), idle_wood (8), interact_axe (6), interact_hammer (3), interact_knife (4), interact_pickaxe (6), run_axe (6), run_gold (6), run_hammer (6), run_knife (6), run_meat (6), run_pickaxe (6), run_wood (6)
+scenes/effects/units/red/arrow.tscn: arrow (1)
+scenes/effects/units/red/heal_effect.tscn: heal_effect (11)
+scenes/troops/black/warrior.tscn: idle (8), run (6), attack_1 (4), attack_2 (4), guard (6)
+scenes/troops/black/archer.tscn: idle (6), run (4), shoot (8)
+scenes/troops/black/lancer.tscn: idle (12), run (6), attack_down (3), attack_down_right (3), attack_right (3), attack_up (3), attack_up_right (3), defence_down (6), defence_down_right (6), defence_right (6), defence_up (6), defence_up_right (6)
+scenes/troops/black/monk.tscn: idle (6), run (4), heal (11)
+scenes/troops/black/worker.tscn: idle (8), run (6), idle_axe (8), idle_gold (8), idle_hammer (8), idle_knife (8), idle_meat (8), idle_pickaxe (8), idle_wood (8), interact_axe (6), interact_hammer (3), interact_knife (4), interact_pickaxe (6), run_axe (6), run_gold (6), run_hammer (6), run_knife (6), run_meat (6), run_pickaxe (6), run_wood (6)
+scenes/effects/units/black/arrow.tscn: arrow (1)
+scenes/effects/units/black/heal_effect.tscn: heal_effect (11)
+scenes/troops/purple/warrior.tscn: idle (8), run (6), attack_1 (4), attack_2 (4), guard (6)
+scenes/troops/purple/archer.tscn: idle (6), run (4), shoot (8)
+scenes/troops/purple/lancer.tscn: idle (12), run (6), attack_down (3), attack_down_right (3), attack_right (3), attack_up (3), attack_up_right (3), defence_down (6), defence_down_right (6), defence_right (6), defence_up (6), defence_up_right (6)
+scenes/troops/purple/monk.tscn: idle (6), run (4), heal (11)
+scenes/troops/purple/worker.tscn: idle (8), run (6), idle_axe (8), idle_gold (8), idle_hammer (8), idle_knife (8), idle_meat (8), idle_pickaxe (8), idle_wood (8), interact_axe (6), interact_hammer (3), interact_knife (4), interact_pickaxe (6), run_axe (6), run_gold (6), run_hammer (6), run_knife (6), run_meat (6), run_pickaxe (6), run_wood (6)
+scenes/effects/units/purple/arrow.tscn: arrow (1)
+scenes/effects/units/purple/heal_effect.tscn: heal_effect (11)
+scenes/troops/yellow/warrior.tscn: idle (8), run (6), attack_1 (4), attack_2 (4), guard (6)
+scenes/troops/yellow/archer.tscn: idle (6), run (4), shoot (8)
+scenes/troops/yellow/lancer.tscn: idle (12), run (6), attack_down (3), attack_down_right (3), attack_right (3), attack_up (3), attack_up_right (3), defence_down (6), defence_down_right (6), defence_right (6), defence_up (6), defence_up_right (6)
+scenes/troops/yellow/monk.tscn: idle (6), run (4), heal (11)
+scenes/troops/yellow/worker.tscn: idle (8), run (6), idle_axe (8), idle_gold (8), idle_hammer (8), idle_knife (8), idle_meat (8), idle_pickaxe (8), idle_wood (8), interact_axe (6), interact_hammer (3), interact_knife (4), interact_pickaxe (6), run_axe (6), run_gold (6), run_hammer (6), run_knife (6), run_meat (6), run_pickaxe (6), run_wood (6)
+scenes/effects/units/yellow/arrow.tscn: arrow (1)
+scenes/effects/units/yellow/heal_effect.tscn: heal_effect (11)

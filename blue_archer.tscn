@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cpmtbyxgehs1g"]
+
+[sub_resource type="CircleShape2D" id="CircleShape_feet"]
+radius = 12.0
+
+[node name="BlueArcher" type="CharacterBody2D" unique_id=477519456]
+motion_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1565361092]
+shape = SubResource("CircleShape_feet")

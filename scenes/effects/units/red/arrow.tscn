@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/archer/red/Arrow.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="Atlas_0_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_units"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("Atlas_0_0")}], "loop": false, "name": &"arrow", "speed": 10.0}]
+
+[node name="ArrowRed" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_units")
+animation = &"arrow"
