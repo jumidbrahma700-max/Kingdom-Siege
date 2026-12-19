@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://l7j1rbcsyfk3"]
+
+[ext_resource type="Texture2D" uid="uid://gjrcvxrk5pi3" path="res://assets/spritesheets/resources/Wood/Trees/Tree2.png" id="1_hyyiy"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_62k3r"]
+texture = ExtResource("1_hyyiy")
+texture_region_size = Vector2i(192, 256)
+0:0/animation_columns = 8
+0:0/animation_speed = 11.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/animation_frame_4/duration = 1.0
+0:0/animation_frame_5/duration = 1.0
+0:0/animation_frame_6/duration = 1.0
+0:0/animation_frame_7/duration = 1.0
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_qid81"]
+sources/0 = SubResource("TileSetAtlasSource_62k3r")
+
+[node name="TileMapLayer" type="TileMapLayer" unique_id=504700646]
+tile_map_data = PackedByteArray(0, 0, 255, 255, 253, 255, 0, 0, 0, 0, 0, 0, 0, 0)
+tile_set = SubResource("TileSet_qid81")
