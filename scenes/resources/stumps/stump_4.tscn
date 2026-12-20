@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/resources/Wood/Trees/Stump 4.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="Frame_0_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 192, 256)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_resource"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("Frame_0_0")}], "loop": false, "name": &"idle", "speed": 10.0}]
+
+[node name="Stump4" type="Node2D" groups=["tree_stump"]]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -97.40)
+sprite_frames = SubResource("SpriteFrames_resource")
+animation = &"idle"

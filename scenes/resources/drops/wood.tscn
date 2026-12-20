@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/resources/Wood/Wood Resource/Wood Resource.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="Frame_0_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_resource"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("Frame_0_0")}], "loop": false, "name": &"idle", "speed": 10.0}]
+
+[node name="WoodDrop" type="Node2D" groups=["resource_drop"]]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -11.20)
+sprite_frames = SubResource("SpriteFrames_resource")
+animation = &"idle"

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c2tu57xhe151r"]
 
+[ext_resource type="Script" uid="uid://ukf336i3305j" path="res://scripts/characters/player.gd" id="1_lmuiy"]
 [ext_resource type="Texture2D" uid="uid://dq80sh8nyo23p" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Attack1.png" id="1_ujeag"]
 [ext_resource type="Texture2D" uid="uid://dkllj0a3uwakq" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Attack2.png" id="2_lmuiy"]
 [ext_resource type="Texture2D" uid="uid://r8yapu6p6uh" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Guard.png" id="3_prgx5"]
@@ -231,8 +232,11 @@ animations = [{
 }]
 
 [node name="Player" type="CharacterBody2D" unique_id=1716544728]
+script = ExtResource("1_lmuiy")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=409646165]
+position = Vector2(3.3881318e-21, 0)
+scale = Vector2(0.5625, 0.6197916)
 sprite_frames = SubResource("SpriteFrames_o7hwb")
 animation = &"attack1"
 frame_progress = 0.061783105

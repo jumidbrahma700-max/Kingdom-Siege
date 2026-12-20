@@ -1,0 +1,2 @@
+Complete resource visual update.
+{'gold': 76, 'sheep': 83, 'rock': 58, 'bush': 127} placed on the map. Separate reusable scenes for the six gold deposits, four stones, four bushes, sheep (idle, move, graze), four stumps, four tools, gold/wood/meat drops. Resource groups support Y-sorting. Drops and tools are not scattered; they are available for your gameplay code. No harvesting, damage, regrowth or economy scripts added. Your existing code and map layers remain intact.
