@@ -1,10 +1,12 @@
 [gd_scene format=4 uid="uid://dde1g3s5otsxp"]
 
 [ext_resource type="PackedScene" uid="uid://cmsemshnybdkx" path="res://scenes/tree1.tscn" id="2_mli2r"]
-[ext_resource type="PackedScene" uid="uid://c2tu57xhe151r" path="res://blue_player_warrior.tscn" id="23_wrw41"]
+[ext_resource type="PackedScene" uid="uid://c2tu57xhe151r" path="res://scenes/characters/blue_player_warrior.tscn" id="23_wrw41"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/slime.tscn" id="43_rmdut"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/goblinwarrior.tscn" id="44_wauw2"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/archery.tscn" id="b_archery"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/barracks.tscn" id="b_barracks"]
-[ext_resource type="PackedScene" path="res://scenes/buildings/castle.tscn" id="b_castle"]
+[ext_resource type="PackedScene" uid="uid://b6ij4rysxqjy3" path="res://scenes/buildings/castle.tscn" id="b_castle"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/house1.tscn" id="b_house1"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/house2.tscn" id="b_house2"]
 [ext_resource type="PackedScene" path="res://scenes/buildings/house3.tscn" id="b_house3"]
@@ -16,6 +18,25 @@
 [ext_resource type="Texture2D" uid="uid://moiqccuxw3e0" path="res://assets/spritesheets/terrain/Tileset/Tilemap_color4.png" id="expand_color4"]
 [ext_resource type="Texture2D" uid="uid://csobxj7djwgmr" path="res://assets/spritesheets/terrain/Tileset/Tilemap_color5.png" id="expand_color5"]
 [ext_resource type="Texture2D" uid="uid://c7aefetavmn51" path="res://assets/spritesheets/terrain/Tileset/Water Background color.png" id="expand_water"]
+[ext_resource type="PackedScene" path="res://scenes/world/islands/dragon_island.tscn" id="island_dragon"]
+[ext_resource type="PackedScene" path="res://scenes/world/islands/elf_island.tscn" id="island_elf"]
+[ext_resource type="PackedScene" path="res://scenes/world/islands/goblin_island.tscn" id="island_goblin"]
+[ext_resource type="PackedScene" path="res://scenes/world/islands/orc_island.tscn" id="island_orc"]
+[ext_resource type="PackedScene" path="res://scenes/resources/bushes/bush_1.tscn" id="res_bushes_bush_1"]
+[ext_resource type="PackedScene" path="res://scenes/resources/bushes/bush_2.tscn" id="res_bushes_bush_2"]
+[ext_resource type="PackedScene" path="res://scenes/resources/bushes/bush_3.tscn" id="res_bushes_bush_3"]
+[ext_resource type="PackedScene" path="res://scenes/resources/bushes/bush_4.tscn" id="res_bushes_bush_4"]
+[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_1.tscn" id="res_gold_gold_stone_1"]
+[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_2.tscn" id="res_gold_gold_stone_2"]
+[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_3.tscn" id="res_gold_gold_stone_3"]
+[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_4.tscn" id="res_gold_gold_stone_4"]
+[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_5.tscn" id="res_gold_gold_stone_5"]
+[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_6.tscn" id="res_gold_gold_stone_6"]
+[ext_resource type="PackedScene" path="res://scenes/resources/sheep/sheep.tscn" id="res_sheep_sheep"]
+[ext_resource type="PackedScene" path="res://scenes/resources/stone/rock_1.tscn" id="res_stone_rock_1"]
+[ext_resource type="PackedScene" path="res://scenes/resources/stone/rock_2.tscn" id="res_stone_rock_2"]
+[ext_resource type="PackedScene" path="res://scenes/resources/stone/rock_3.tscn" id="res_stone_rock_3"]
+[ext_resource type="PackedScene" path="res://scenes/resources/stone/rock_4.tscn" id="res_stone_rock_4"]
 [ext_resource type="PackedScene" uid="uid://l7j1rbcsyfk3" path="res://scenes/tree2.tscn" id="tree_2"]
 [ext_resource type="PackedScene" uid="uid://dk6yk4tpcsy7d" path="res://scenes/tree3.tscn" id="tree_3"]
 [ext_resource type="PackedScene" uid="uid://cuc1c0wehoxqu" path="res://scenes/tree4.tscn" id="tree_4"]
@@ -23,22 +44,6 @@
 [ext_resource type="PackedScene" path="res://scenes/resources/water/water_rock_2.tscn" id="water_rock_2"]
 [ext_resource type="PackedScene" path="res://scenes/resources/water/water_rock_3.tscn" id="water_rock_3"]
 [ext_resource type="PackedScene" path="res://scenes/resources/water/water_rock_4.tscn" id="water_rock_4"]
-
-[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_1.tscn" id="res_gold_gold_stone_1"]
-[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_2.tscn" id="res_gold_gold_stone_2"]
-[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_3.tscn" id="res_gold_gold_stone_3"]
-[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_4.tscn" id="res_gold_gold_stone_4"]
-[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_5.tscn" id="res_gold_gold_stone_5"]
-[ext_resource type="PackedScene" path="res://scenes/resources/gold/gold_stone_6.tscn" id="res_gold_gold_stone_6"]
-[ext_resource type="PackedScene" path="res://scenes/resources/stone/rock_1.tscn" id="res_stone_rock_1"]
-[ext_resource type="PackedScene" path="res://scenes/resources/bushes/bush_1.tscn" id="res_bushes_bush_1"]
-[ext_resource type="PackedScene" path="res://scenes/resources/stone/rock_2.tscn" id="res_stone_rock_2"]
-[ext_resource type="PackedScene" path="res://scenes/resources/bushes/bush_2.tscn" id="res_bushes_bush_2"]
-[ext_resource type="PackedScene" path="res://scenes/resources/stone/rock_3.tscn" id="res_stone_rock_3"]
-[ext_resource type="PackedScene" path="res://scenes/resources/bushes/bush_3.tscn" id="res_bushes_bush_3"]
-[ext_resource type="PackedScene" path="res://scenes/resources/stone/rock_4.tscn" id="res_stone_rock_4"]
-[ext_resource type="PackedScene" path="res://scenes/resources/bushes/bush_4.tscn" id="res_bushes_bush_4"]
-[ext_resource type="PackedScene" path="res://scenes/resources/sheep/sheep.tscn" id="res_sheep_sheep"]
 
 [sub_resource type="TileSetAtlasSource" id="ExpandWaterAtlas"]
 texture = ExtResource("expand_water")
@@ -2277,7 +2282,7 @@ position = Vector2(1856, -2520)
 [node name="House2" parent="Buildings" unique_id=1139142282 instance=ExtResource("b_house2")]
 position = Vector2(2128, -2210)
 
-[node name="House3" parent="Buildings" unique_id=1415886488 instance=ExtResource("b_house3")]
+[node name="Farm" parent="Buildings" unique_id=1415886488 instance=ExtResource("b_house3")]
 position = Vector2(2480, -2210)
 
 [node name="TowerWest" parent="Buildings" unique_id=600288105 instance=ExtResource("b_tower")]
@@ -2288,6 +2293,811 @@ position = Vector2(2864, -2260)
 
 [node name="Resources" type="Node2D" parent="." unique_id=261333334]
 y_sort_enabled = true
+
+[node name="GoldDeposits" type="Node2D" parent="Resources" unique_id=1981233320]
+y_sort_enabled = true
+
+[node name="GoldStone_001" parent="Resources/GoldDeposits" unique_id=940496453 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(2868, -1828)
+
+[node name="GoldStone_002" parent="Resources/GoldDeposits" unique_id=1436873257 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(2792, -1357)
+
+[node name="GoldStone_003" parent="Resources/GoldDeposits" unique_id=2118455512 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(3214, -1724)
+
+[node name="GoldStone_004" parent="Resources/GoldDeposits" unique_id=1684908813 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(3372, -1621)
+
+[node name="GoldStone_005" parent="Resources/GoldDeposits" unique_id=1796271741 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(3063, -1673)
+
+[node name="GoldStone_006" parent="Resources/GoldDeposits" unique_id=1688532728 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(3417, -1453)
+
+[node name="GoldStone_007" parent="Resources/GoldDeposits" unique_id=703399644 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(576, -1824)
+
+[node name="GoldStone_008" parent="Resources/GoldDeposits" unique_id=687514801 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(1183, -1793)
+
+[node name="GoldStone_009" parent="Resources/GoldDeposits" unique_id=35297350 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(1444, -1520)
+
+[node name="GoldStone_010" parent="Resources/GoldDeposits" unique_id=1034606948 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(967, -1673)
+
+[node name="GoldStone_011" parent="Resources/GoldDeposits" unique_id=961820 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(1022, -1875)
+
+[node name="GoldStone_012" parent="Resources/GoldDeposits" unique_id=1946720829 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(3463, -3179)
+
+[node name="GoldStone_013" parent="Resources/GoldDeposits" unique_id=934696089 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(3391, -2674)
+
+[node name="GoldStone_014" parent="Resources/GoldDeposits" unique_id=1035024899 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(3830, -3030)
+
+[node name="GoldStone_015" parent="Resources/GoldDeposits" unique_id=1505369513 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(3488, -3025)
+
+[node name="GoldStone_016" parent="Resources/GoldDeposits" unique_id=1912568989 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(3585, -2882)
+
+[node name="GoldStone_017" parent="Resources/GoldDeposits" unique_id=1100126986 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(4539, -2957)
+
+[node name="GoldStone_018" parent="Resources/GoldDeposits" unique_id=574697290 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(4756, -3101)
+
+[node name="GoldStone_019" parent="Resources/GoldDeposits" unique_id=1902044413 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(4789, -3191)
+
+[node name="GoldStone_020" parent="Resources/GoldDeposits" unique_id=2111510869 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(4678, -3142)
+
+[node name="GoldStone_021" parent="Resources/GoldDeposits" unique_id=1002200726 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(4804, -2824)
+
+[node name="GoldStone_022" parent="Resources/GoldDeposits" unique_id=1763526617 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(-1172, -2224)
+
+[node name="GoldStone_023" parent="Resources/GoldDeposits" unique_id=1888233481 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(-1641, -2517)
+
+[node name="GoldStone_024" parent="Resources/GoldDeposits" unique_id=1957687806 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(-1457, -2278)
+
+[node name="GoldStone_025" parent="Resources/GoldDeposits" unique_id=393610354 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(-1107, -2392)
+
+[node name="GoldStone_026" parent="Resources/GoldDeposits" unique_id=1960182514 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(-1053, -2552)
+
+[node name="GoldStone_027" parent="Resources/GoldDeposits" unique_id=98978971 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(-1295, -2361)
+
+[node name="GoldStone_028" parent="Resources/GoldDeposits" unique_id=347295874 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(-1567, -2346)
+
+[node name="GoldStone_029" parent="Resources/GoldDeposits" unique_id=943256318 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(610, -4020)
+
+[node name="GoldStone_030" parent="Resources/GoldDeposits" unique_id=2141603864 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(556, -4378)
+
+[node name="GoldStone_031" parent="Resources/GoldDeposits" unique_id=1247103264 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(517, -4040)
+
+[node name="GoldStone_032" parent="Resources/GoldDeposits" unique_id=728584527 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(809, -4086)
+
+[node name="GoldStone_033" parent="Resources/GoldDeposits" unique_id=1103627357 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(233, -4461)
+
+[node name="GoldStone_034" parent="Resources/GoldDeposits" unique_id=1379570948 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(481, -4129)
+
+[node name="GoldStone_035" parent="Resources/GoldDeposits" unique_id=2024191312 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(3264, -4486)
+
+[node name="GoldStone_036" parent="Resources/GoldDeposits" unique_id=1420149523 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(3723, -4465)
+
+[node name="GoldStone_037" parent="Resources/GoldDeposits" unique_id=1012055521 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(3577, -4092)
+
+[node name="GoldStone_038" parent="Resources/GoldDeposits" unique_id=421007735 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(3804, -4048)
+
+[node name="GoldStone_039" parent="Resources/GoldDeposits" unique_id=1230603469 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(3536, -4583)
+
+[node name="GoldStone_040" parent="Resources/GoldDeposits" unique_id=1472326904 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(3551, -4353)
+
+[node name="GoldStone_041" parent="Resources/GoldDeposits" unique_id=178501277 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(3302, -4204)
+
+[node name="GoldStone_042" parent="Resources/GoldDeposits" unique_id=1773358812 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(3902, -4625)
+
+[node name="GoldStone_043" parent="Resources/GoldDeposits" unique_id=797680831 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(6189, -3624)
+
+[node name="GoldStone_044" parent="Resources/GoldDeposits" unique_id=246214200 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(6076, -3697)
+
+[node name="GoldStone_045" parent="Resources/GoldDeposits" unique_id=36420737 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(6705, -3764)
+
+[node name="GoldStone_046" parent="Resources/GoldDeposits" unique_id=617784345 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(6332, -4067)
+
+[node name="GoldStone_047" parent="Resources/GoldDeposits" unique_id=571836659 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(6313, -3786)
+
+[node name="GoldStone_048" parent="Resources/GoldDeposits" unique_id=1605794168 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(6605, -3475)
+
+[node name="GoldStone_049" parent="Resources/GoldDeposits" unique_id=1012371394 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(6033, -3516)
+
+[node name="GoldStone_050" parent="Resources/GoldDeposits" unique_id=394292111 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(6133, -3517)
+
+[node name="GoldStone_051" parent="Resources/GoldDeposits" unique_id=1621903352 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(6768, -724)
+
+[node name="GoldStone_052" parent="Resources/GoldDeposits" unique_id=2138051155 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(6912, -820)
+
+[node name="GoldStone_053" parent="Resources/GoldDeposits" unique_id=699498191 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(6856, -651)
+
+[node name="GoldStone_054" parent="Resources/GoldDeposits" unique_id=836790942 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(6993, -662)
+
+[node name="GoldStone_055" parent="Resources/GoldDeposits" unique_id=1282114192 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(7076, -984)
+
+[node name="GoldStone_056" parent="Resources/GoldDeposits" unique_id=2105397054 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(7065, -856)
+
+[node name="GoldStone_057" parent="Resources/GoldDeposits" unique_id=2141920907 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(4828, 550)
+
+[node name="GoldStone_058" parent="Resources/GoldDeposits" unique_id=1166460592 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(4514, 461)
+
+[node name="GoldStone_059" parent="Resources/GoldDeposits" unique_id=1995313275 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(4709, 1017)
+
+[node name="GoldStone_060" parent="Resources/GoldDeposits" unique_id=230861378 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(4665, 503)
+
+[node name="GoldStone_061" parent="Resources/GoldDeposits" unique_id=1219590944 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(5231, 1043)
+
+[node name="GoldStone_062" parent="Resources/GoldDeposits" unique_id=2112814119 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(4635, 640)
+
+[node name="GoldStone_063" parent="Resources/GoldDeposits" unique_id=1608083197 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(4886, 688)
+
+[node name="GoldStone_064" parent="Resources/GoldDeposits" unique_id=453690602 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(4911, 411)
+
+[node name="GoldStone_065" parent="Resources/GoldDeposits" unique_id=835160374 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(2294, 1102)
+
+[node name="GoldStone_066" parent="Resources/GoldDeposits" unique_id=805061420 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(2606, 808)
+
+[node name="GoldStone_067" parent="Resources/GoldDeposits" unique_id=2127662938 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(1839, 814)
+
+[node name="GoldStone_068" parent="Resources/GoldDeposits" unique_id=206539685 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(2209, 880)
+
+[node name="GoldStone_069" parent="Resources/GoldDeposits" unique_id=1686435628 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(2356, 955)
+
+[node name="GoldStone_070" parent="Resources/GoldDeposits" unique_id=877546337 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(2507, 466)
+
+[node name="GoldStone_071" parent="Resources/GoldDeposits" unique_id=643411874 instance=ExtResource("res_gold_gold_stone_5")]
+position = Vector2(2675, 749)
+
+[node name="GoldStone_072" parent="Resources/GoldDeposits" unique_id=1158099220 instance=ExtResource("res_gold_gold_stone_6")]
+position = Vector2(-433, 1034)
+
+[node name="GoldStone_073" parent="Resources/GoldDeposits" unique_id=1186286223 instance=ExtResource("res_gold_gold_stone_1")]
+position = Vector2(-745, 715)
+
+[node name="GoldStone_074" parent="Resources/GoldDeposits" unique_id=930370725 instance=ExtResource("res_gold_gold_stone_2")]
+position = Vector2(-900, 783)
+
+[node name="GoldStone_075" parent="Resources/GoldDeposits" unique_id=881689223 instance=ExtResource("res_gold_gold_stone_3")]
+position = Vector2(-1054, 474)
+
+[node name="GoldStone_076" parent="Resources/GoldDeposits" unique_id=1759376401 instance=ExtResource("res_gold_gold_stone_4")]
+position = Vector2(-1021, 597)
+
+[node name="Sheep" type="Node2D" parent="Resources" unique_id=1211223598]
+y_sort_enabled = true
+
+[node name="Sheep_001" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
+position = Vector2(2380, -2090)
+
+[node name="Sheep_002" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
+position = Vector2(2490, -2050)
+
+[node name="Sheep_003" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
+position = Vector2(2590, -2100)
+
+
+[node name="StoneDeposits" type="Node2D" parent="Resources" unique_id=1418611940]
+y_sort_enabled = true
+
+[node name="Rock_001" parent="Resources/StoneDeposits" unique_id=1284832470 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(791, -1424)
+
+[node name="Rock_002" parent="Resources/StoneDeposits" unique_id=2078713533 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(275, -1342)
+
+[node name="Rock_003" parent="Resources/StoneDeposits" unique_id=1149402115 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(536, -1404)
+
+[node name="Rock_004" parent="Resources/StoneDeposits" unique_id=1876007339 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(357, -1318)
+
+[node name="Rock_005" parent="Resources/StoneDeposits" unique_id=642808898 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(866, -1234)
+
+[node name="Rock_006" parent="Resources/StoneDeposits" unique_id=213788898 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(650, -1392)
+
+[node name="Rock_007" parent="Resources/StoneDeposits" unique_id=1364506758 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(3524, -1779)
+
+[node name="Rock_008" parent="Resources/StoneDeposits" unique_id=361358886 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(3969, -1856)
+
+[node name="Rock_009" parent="Resources/StoneDeposits" unique_id=1744717281 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(3477, -1889)
+
+[node name="Rock_010" parent="Resources/StoneDeposits" unique_id=812157315 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(3174, -1641)
+
+[node name="Rock_011" parent="Resources/StoneDeposits" unique_id=668101379 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(3462, -1580)
+
+[node name="Rock_012" parent="Resources/StoneDeposits" unique_id=881648943 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(-1171, -2870)
+
+[node name="Rock_013" parent="Resources/StoneDeposits" unique_id=1506978155 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(-1544, -2910)
+
+[node name="Rock_014" parent="Resources/StoneDeposits" unique_id=626227939 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(-946, -3289)
+
+[node name="Rock_015" parent="Resources/StoneDeposits" unique_id=660934486 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(-946, -3107)
+
+[node name="Rock_016" parent="Resources/StoneDeposits" unique_id=1716906983 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(-923, -3373)
+
+[node name="Rock_017" parent="Resources/StoneDeposits" unique_id=294702486 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(-1065, -2863)
+
+[node name="Rock_018" parent="Resources/StoneDeposits" unique_id=529045007 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(-1361, -3004)
+
+[node name="Rock_019" parent="Resources/StoneDeposits" unique_id=1033288211 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(-1081, -3019)
+
+[node name="Rock_020" parent="Resources/StoneDeposits" unique_id=821595585 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(2300, -4208)
+
+[node name="Rock_021" parent="Resources/StoneDeposits" unique_id=1229993131 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(1681, -4235)
+
+[node name="Rock_022" parent="Resources/StoneDeposits" unique_id=334123653 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(1744, -4516)
+
+[node name="Rock_023" parent="Resources/StoneDeposits" unique_id=557616109 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(2205, -4457)
+
+[node name="Rock_024" parent="Resources/StoneDeposits" unique_id=1137368677 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(2107, -4725)
+
+[node name="Rock_025" parent="Resources/StoneDeposits" unique_id=1103533362 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(1847, -4532)
+
+[node name="Rock_026" parent="Resources/StoneDeposits" unique_id=223280685 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(2188, -4199)
+
+[node name="Rock_027" parent="Resources/StoneDeposits" unique_id=1981804645 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(5811, -3812)
+
+[node name="Rock_028" parent="Resources/StoneDeposits" unique_id=293090595 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(5754, -3705)
+
+[node name="Rock_029" parent="Resources/StoneDeposits" unique_id=1800547287 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(5602, -3659)
+
+[node name="Rock_030" parent="Resources/StoneDeposits" unique_id=1244331479 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(5997, -4096)
+
+[node name="Rock_031" parent="Resources/StoneDeposits" unique_id=132045083 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(5544, -4093)
+
+[node name="Rock_032" parent="Resources/StoneDeposits" unique_id=102297252 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(5219, -4072)
+
+[node name="Rock_033" parent="Resources/StoneDeposits" unique_id=662802215 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(5450, -3659)
+
+[node name="Rock_034" parent="Resources/StoneDeposits" unique_id=1241382334 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(7263, -2296)
+
+[node name="Rock_035" parent="Resources/StoneDeposits" unique_id=1351254787 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(5908, 518)
+
+[node name="Rock_036" parent="Resources/StoneDeposits" unique_id=572977195 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(6100, 837)
+
+[node name="Rock_037" parent="Resources/StoneDeposits" unique_id=1671966993 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(5596, 860)
+
+[node name="Rock_038" parent="Resources/StoneDeposits" unique_id=950444549 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(5474, 566)
+
+[node name="Rock_039" parent="Resources/StoneDeposits" unique_id=413836373 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(5458, 988)
+
+[node name="Rock_040" parent="Resources/StoneDeposits" unique_id=200653939 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(6062, 455)
+
+[node name="Rock_041" parent="Resources/StoneDeposits" unique_id=1472860783 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(5932, 934)
+
+[node name="Rock_042" parent="Resources/StoneDeposits" unique_id=923742303 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(6016, 574)
+
+[node name="Rock_043" parent="Resources/StoneDeposits" unique_id=777621306 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(958, 822)
+
+[node name="Rock_044" parent="Resources/StoneDeposits" unique_id=1008975478 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(1260, 722)
+
+[node name="Rock_045" parent="Resources/StoneDeposits" unique_id=1294129960 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(1157, 802)
+
+[node name="Rock_046" parent="Resources/StoneDeposits" unique_id=479737269 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(942, 942)
+
+[node name="Rock_047" parent="Resources/StoneDeposits" unique_id=513168487 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(1659, 570)
+
+[node name="Rock_048" parent="Resources/StoneDeposits" unique_id=552476101 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(1455, 511)
+
+[node name="Rock_049" parent="Resources/StoneDeposits" unique_id=791694605 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(814, 1010)
+
+[node name="Rock_050" parent="Resources/StoneDeposits" unique_id=1400489302 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(1061, 1021)
+
+[node name="Rock_051" parent="Resources/StoneDeposits" unique_id=1341768950 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(-1830, -439)
+
+[node name="Rock_052" parent="Resources/StoneDeposits" unique_id=1665624639 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(-1731, -547)
+
+[node name="Rock_053" parent="Resources/StoneDeposits" unique_id=583670819 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(-1429, -120)
+
+[node name="Rock_054" parent="Resources/StoneDeposits" unique_id=994603596 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(-1704, -108)
+
+[node name="Rock_055" parent="Resources/StoneDeposits" unique_id=1070508910 instance=ExtResource("res_stone_rock_3")]
+position = Vector2(-1595, -472)
+
+[node name="Rock_056" parent="Resources/StoneDeposits" unique_id=1726659041 instance=ExtResource("res_stone_rock_4")]
+position = Vector2(-1237, -381)
+
+[node name="Rock_057" parent="Resources/StoneDeposits" unique_id=1958898312 instance=ExtResource("res_stone_rock_1")]
+position = Vector2(-1635, -352)
+
+[node name="Rock_058" parent="Resources/StoneDeposits" unique_id=1564423366 instance=ExtResource("res_stone_rock_2")]
+position = Vector2(-1204, -506)
+
+[node name="Bushes" type="Node2D" parent="Resources" unique_id=1798797975]
+y_sort_enabled = true
+
+[node name="Bush_001" parent="Resources/Bushes" unique_id=1875629307 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(-1881, -3317)
+
+[node name="Bush_002" parent="Resources/Bushes" unique_id=1496119603 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(-1947, -3048)
+
+[node name="Bush_003" parent="Resources/Bushes" unique_id=755240645 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(-1112, -3139)
+
+[node name="Bush_004" parent="Resources/Bushes" unique_id=541130711 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(-1188, -3094)
+
+[node name="Bush_005" parent="Resources/Bushes" unique_id=696530648 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(-1162, -3014)
+
+[node name="Bush_006" parent="Resources/Bushes" unique_id=386814160 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(-1721, -3027)
+
+[node name="Bush_007" parent="Resources/Bushes" unique_id=508426318 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(-1840, -3061)
+
+[node name="Bush_008" parent="Resources/Bushes" unique_id=775276753 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(-1024, -1890)
+
+[node name="Bush_009" parent="Resources/Bushes" unique_id=716596418 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(-1338, -1851)
+
+[node name="Bush_010" parent="Resources/Bushes" unique_id=967513453 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(-946, -1589)
+
+[node name="Bush_011" parent="Resources/Bushes" unique_id=1386719843 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(-1071, -1710)
+
+[node name="Bush_012" parent="Resources/Bushes" unique_id=926334965 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(-579, -1823)
+
+[node name="Bush_013" parent="Resources/Bushes" unique_id=216772267 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(-606, -1968)
+
+[node name="Bush_014" parent="Resources/Bushes" unique_id=1481917058 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(-690, -1882)
+
+[node name="Bush_015" parent="Resources/Bushes" unique_id=2003330393 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(-953, -1908)
+
+[node name="Bush_016" parent="Resources/Bushes" unique_id=506787903 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(-528, -371)
+
+[node name="Bush_017" parent="Resources/Bushes" unique_id=2039204567 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(-706, -439)
+
+[node name="Bush_018" parent="Resources/Bushes" unique_id=5175140 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(-610, -755)
+
+[node name="Bush_019" parent="Resources/Bushes" unique_id=1522369942 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(-586, -259)
+
+[node name="Bush_020" parent="Resources/Bushes" unique_id=413088829 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(-678, -365)
+
+[node name="Bush_021" parent="Resources/Bushes" unique_id=1926986020 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(-904, -412)
+
+[node name="Bush_022" parent="Resources/Bushes" unique_id=1685295550 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(-609, -666)
+
+[node name="Bush_023" parent="Resources/Bushes" unique_id=409821210 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(-816, -556)
+
+[node name="Bush_024" parent="Resources/Bushes" unique_id=1094265657 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(790, -3854)
+
+[node name="Bush_025" parent="Resources/Bushes" unique_id=204455603 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(673, -4118)
+
+[node name="Bush_026" parent="Resources/Bushes" unique_id=681563515 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(284, -4280)
+
+[node name="Bush_027" parent="Resources/Bushes" unique_id=569884505 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(539, -3931)
+
+[node name="Bush_028" parent="Resources/Bushes" unique_id=807297981 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(272, -4086)
+
+[node name="Bush_029" parent="Resources/Bushes" unique_id=1159688895 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(175, -3942)
+
+[node name="Bush_030" parent="Resources/Bushes" unique_id=1495741457 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(121, -4227)
+
+[node name="Bush_031" parent="Resources/Bushes" unique_id=1046282737 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(478, -4444)
+
+[node name="Bush_032" parent="Resources/Bushes" unique_id=844105010 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(1862, -4074)
+
+[node name="Bush_033" parent="Resources/Bushes" unique_id=636649732 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(1961, -3900)
+
+[node name="Bush_034" parent="Resources/Bushes" unique_id=2025192587 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(1684, -4007)
+
+[node name="Bush_035" parent="Resources/Bushes" unique_id=250303463 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(1928, -4033)
+
+[node name="Bush_036" parent="Resources/Bushes" unique_id=8428716 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(1606, -3892)
+
+[node name="Bush_037" parent="Resources/Bushes" unique_id=987590144 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(2072, -3897)
+
+[node name="Bush_038" parent="Resources/Bushes" unique_id=1618108059 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(1717, -3806)
+
+[node name="Bush_039" parent="Resources/Bushes" unique_id=429012887 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(2097, -4045)
+
+[node name="Bush_040" parent="Resources/Bushes" unique_id=1203330647 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(3977, -4268)
+
+[node name="Bush_041" parent="Resources/Bushes" unique_id=688333792 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(3182, -4565)
+
+[node name="Bush_042" parent="Resources/Bushes" unique_id=1410911014 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(3901, -4478)
+
+[node name="Bush_043" parent="Resources/Bushes" unique_id=1314665461 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(3494, -4247)
+
+[node name="Bush_044" parent="Resources/Bushes" unique_id=1680140599 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(3939, -4377)
+
+[node name="Bush_045" parent="Resources/Bushes" unique_id=634344152 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(3478, -4469)
+
+[node name="Bush_046" parent="Resources/Bushes" unique_id=761283098 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(3226, -4212)
+
+[node name="Bush_047" parent="Resources/Bushes" unique_id=157658378 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(3690, -4035)
+
+[node name="Bush_048" parent="Resources/Bushes" unique_id=423887149 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(4613, -4117)
+
+[node name="Bush_049" parent="Resources/Bushes" unique_id=282264078 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(4786, -4002)
+
+[node name="Bush_050" parent="Resources/Bushes" unique_id=1720174943 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(4701, -4112)
+
+[node name="Bush_051" parent="Resources/Bushes" unique_id=206485598 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(4406, -3913)
+
+[node name="Bush_052" parent="Resources/Bushes" unique_id=1236598935 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(4762, -4232)
+
+[node name="Bush_053" parent="Resources/Bushes" unique_id=1981191348 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(4502, -4290)
+
+[node name="Bush_054" parent="Resources/Bushes" unique_id=930622537 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(4554, -3899)
+
+[node name="Bush_055" parent="Resources/Bushes" unique_id=1417426074 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(4830, -4110)
+
+[node name="Bush_056" parent="Resources/Bushes" unique_id=847961848 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(6225, -4056)
+
+[node name="Bush_057" parent="Resources/Bushes" unique_id=1822323249 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(6605, -4017)
+
+[node name="Bush_058" parent="Resources/Bushes" unique_id=1377287231 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(6349, -3942)
+
+[node name="Bush_059" parent="Resources/Bushes" unique_id=244530066 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(6255, -4159)
+
+[node name="Bush_060" parent="Resources/Bushes" unique_id=872892579 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(6292, -4266)
+
+[node name="Bush_061" parent="Resources/Bushes" unique_id=235622315 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(6439, -3948)
+
+[node name="Bush_062" parent="Resources/Bushes" unique_id=1638499378 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(6493, -4033)
+
+[node name="Bush_063" parent="Resources/Bushes" unique_id=1388920646 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(6123, -4157)
+
+[node name="Bush_064" parent="Resources/Bushes" unique_id=1985418403 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(6758, -2912)
+
+[node name="Bush_065" parent="Resources/Bushes" unique_id=1388518662 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(6383, -2954)
+
+[node name="Bush_066" parent="Resources/Bushes" unique_id=68792796 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(7047, -2910)
+
+[node name="Bush_067" parent="Resources/Bushes" unique_id=1483664114 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(6830, -2948)
+
+[node name="Bush_068" parent="Resources/Bushes" unique_id=1480994764 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(6987, -2959)
+
+[node name="Bush_069" parent="Resources/Bushes" unique_id=8956177 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(6897, -2906)
+
+[node name="Bush_070" parent="Resources/Bushes" unique_id=167779254 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(6842, -2852)
+
+[node name="Bush_071" parent="Resources/Bushes" unique_id=435916778 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(6702, -2963)
+
+[node name="Bush_072" parent="Resources/Bushes" unique_id=299428112 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(6567, -436)
+
+[node name="Bush_073" parent="Resources/Bushes" unique_id=1059552019 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(6452, -16)
+
+[node name="Bush_074" parent="Resources/Bushes" unique_id=402517797 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(6604, -371)
+
+[node name="Bush_075" parent="Resources/Bushes" unique_id=1285617316 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(6508, -340)
+
+[node name="Bush_076" parent="Resources/Bushes" unique_id=650254473 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(6955, -179)
+
+[node name="Bush_077" parent="Resources/Bushes" unique_id=134556776 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(6592, -143)
+
+[node name="Bush_078" parent="Resources/Bushes" unique_id=1026182356 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(6558, -79)
+
+[node name="Bush_079" parent="Resources/Bushes" unique_id=2033324346 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(6850, -453)
+
+[node name="Bush_080" parent="Resources/Bushes" unique_id=1810393787 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(5089, 888)
+
+[node name="Bush_081" parent="Resources/Bushes" unique_id=1355773207 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(5019, 625)
+
+[node name="Bush_082" parent="Resources/Bushes" unique_id=1504031497 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(5148, 759)
+
+[node name="Bush_083" parent="Resources/Bushes" unique_id=429630346 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(5395, 796)
+
+[node name="Bush_084" parent="Resources/Bushes" unique_id=2026523702 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(5213, 817)
+
+[node name="Bush_085" parent="Resources/Bushes" unique_id=616956064 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(5401, 722)
+
+[node name="Bush_086" parent="Resources/Bushes" unique_id=961504941 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(5019, 701)
+
+[node name="Bush_087" parent="Resources/Bushes" unique_id=1757554447 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(4985, 1048)
+
+[node name="Bush_088" parent="Resources/Bushes" unique_id=412562699 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(3553, 1112)
+
+[node name="Bush_089" parent="Resources/Bushes" unique_id=624757593 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(3090, 931)
+
+[node name="Bush_090" parent="Resources/Bushes" unique_id=872518610 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(3305, 896)
+
+[node name="Bush_091" parent="Resources/Bushes" unique_id=1180310213 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(3357, 766)
+
+[node name="Bush_092" parent="Resources/Bushes" unique_id=1917633029 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(3399, 1075)
+
+[node name="Bush_093" parent="Resources/Bushes" unique_id=840133282 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(3216, 882)
+
+[node name="Bush_094" parent="Resources/Bushes" unique_id=2137730441 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(3695, 925)
+
+[node name="Bush_095" parent="Resources/Bushes" unique_id=216818660 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(3403, 869)
+
+[node name="Bush_096" parent="Resources/Bushes" unique_id=231414982 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(1894, 678)
+
+[node name="Bush_097" parent="Resources/Bushes" unique_id=1423481305 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(1878, 1062)
+
+[node name="Bush_098" parent="Resources/Bushes" unique_id=762521403 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(1782, 543)
+
+[node name="Bush_099" parent="Resources/Bushes" unique_id=1726712216 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(1844, 626)
+
+[node name="Bush_100" parent="Resources/Bushes" unique_id=1347218936 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(1800, 724)
+
+[node name="Bush_101" parent="Resources/Bushes" unique_id=1587180078 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(1985, 821)
+
+[node name="Bush_102" parent="Resources/Bushes" unique_id=1420782298 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(2099, 973)
+
+[node name="Bush_103" parent="Resources/Bushes" unique_id=1206775326 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(2088, 659)
+
+[node name="Bush_104" parent="Resources/Bushes" unique_id=1573414142 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(-758, 568)
+
+[node name="Bush_105" parent="Resources/Bushes" unique_id=326048213 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(-946, 395)
+
+[node name="Bush_106" parent="Resources/Bushes" unique_id=1257553436 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(-906, 569)
+
+[node name="Bush_107" parent="Resources/Bushes" unique_id=1956623783 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(-876, 482)
+
+[node name="Bush_108" parent="Resources/Bushes" unique_id=856106886 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(-1098, 336)
+
+[node name="Bush_109" parent="Resources/Bushes" unique_id=1349299173 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(-1293, 508)
+
+[node name="Bush_110" parent="Resources/Bushes" unique_id=1234491701 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(-1384, 357)
+
+[node name="Bush_111" parent="Resources/Bushes" unique_id=1971097856 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(-961, 221)
+
+[node name="Bush_112" parent="Resources/Bushes" unique_id=1313337222 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(1698, -1650)
+
+[node name="Bush_113" parent="Resources/Bushes" unique_id=579630279 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(1245, -1487)
+
+[node name="Bush_114" parent="Resources/Bushes" unique_id=1331304381 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(1625, -1545)
+
+[node name="Bush_115" parent="Resources/Bushes" unique_id=1199535939 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(1701, -1499)
+
+[node name="Bush_116" parent="Resources/Bushes" unique_id=1497112586 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(1266, -1564)
+
+[node name="Bush_117" parent="Resources/Bushes" unique_id=603748100 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(1342, -1587)
+
+[node name="Bush_118" parent="Resources/Bushes" unique_id=1060031521 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(1385, -1336)
+
+[node name="Bush_119" parent="Resources/Bushes" unique_id=1689738560 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(1264, -1332)
+
+[node name="Bush_120" parent="Resources/Bushes" unique_id=811921272 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(3815, -1384)
+
+[node name="Bush_121" parent="Resources/Bushes" unique_id=1550804572 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(3943, -1307)
+
+[node name="Bush_122" parent="Resources/Bushes" unique_id=1349151195 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(3687, -1253)
+
+[node name="Bush_123" parent="Resources/Bushes" unique_id=1847807393 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(4176, -1505)
+
+[node name="Bush_124" parent="Resources/Bushes" unique_id=2113065921 instance=ExtResource("res_bushes_bush_4")]
+position = Vector2(4287, -1527)
+
+[node name="Bush_125" parent="Resources/Bushes" unique_id=1767960267 instance=ExtResource("res_bushes_bush_1")]
+position = Vector2(3862, -1565)
+
+[node name="Bush_126" parent="Resources/Bushes" unique_id=1041958731 instance=ExtResource("res_bushes_bush_2")]
+position = Vector2(3970, -1382)
+
+[node name="Bush_127" parent="Resources/Bushes" unique_id=21502987 instance=ExtResource("res_bushes_bush_3")]
+position = Vector2(4126, -1269)
 
 [node name="Troops" type="Node2D" parent="." unique_id=890155137]
 y_sort_enabled = true
@@ -4270,1046 +5080,28 @@ position = Vector2(-1120, 992)
 [node name="Player" parent="." unique_id=1716544728 instance=ExtResource("23_wrw41")]
 position = Vector2(1608, -2310)
 
-[node name="GoldDeposits" type="Node2D" parent="Resources"]
+[node name="OuterOcean" type="Polygon2D" parent="." unique_id=1169169671]
+z_index = -12
+color = Color(0.278431, 0.670588, 0.662745, 1)
+polygon = PackedVector2Array(-6900, -8900, 13500, -8900, 13500, 6600, -6900, 6600)
+
+[node name="EnemyIslands" type="Node2D" parent="." unique_id=697459038]
 y_sort_enabled = true
 
-[node name="Sheep" type="Node2D" parent="Resources"]
-y_sort_enabled = true
+[node name="GoblinIsland" parent="EnemyIslands" unique_id=2016672891 instance=ExtResource("island_goblin")]
+position = Vector2(-4432, -3008)
 
-[node name="StoneDeposits" type="Node2D" parent="Resources"]
-y_sort_enabled = true
+[node name="ElfIsland" parent="EnemyIslands" unique_id=1884361105 instance=ExtResource("island_elf")]
+position = Vector2(3552, -7168)
 
-[node name="Bushes" type="Node2D" parent="Resources"]
-y_sort_enabled = true
+[node name="OrcIsland" parent="EnemyIslands" unique_id=2142293462 instance=ExtResource("island_orc")]
+position = Vector2(10880, -1792)
 
-[node name="GoldStone_001" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(2868, -1828)
+[node name="DragonIsland" parent="EnemyIslands" unique_id=79627572 instance=ExtResource("island_dragon")]
+position = Vector2(4160, 4544)
 
-[node name="GoldStone_002" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(2792, -1357)
+[node name="Slime" parent="." unique_id=1593741972 instance=ExtResource("43_rmdut")]
+position = Vector2(1585, -2261)
 
-[node name="GoldStone_003" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(3214, -1724)
-
-[node name="GoldStone_004" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(3372, -1621)
-
-[node name="GoldStone_005" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(3063, -1673)
-
-[node name="GoldStone_006" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(3417, -1453)
-
-[node name="GoldStone_007" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(576, -1824)
-
-[node name="GoldStone_008" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(1183, -1793)
-
-[node name="GoldStone_009" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(1444, -1520)
-
-[node name="GoldStone_010" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(967, -1673)
-
-[node name="GoldStone_011" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(1022, -1875)
-
-[node name="GoldStone_012" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(3463, -3179)
-
-[node name="GoldStone_013" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(3391, -2674)
-
-[node name="GoldStone_014" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(3830, -3030)
-
-[node name="GoldStone_015" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(3488, -3025)
-
-[node name="GoldStone_016" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(3585, -2882)
-
-[node name="GoldStone_017" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(4539, -2957)
-
-[node name="GoldStone_018" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(4756, -3101)
-
-[node name="GoldStone_019" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(4789, -3191)
-
-[node name="GoldStone_020" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(4678, -3142)
-
-[node name="GoldStone_021" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(4804, -2824)
-
-[node name="GoldStone_022" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(-1172, -2224)
-
-[node name="GoldStone_023" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(-1641, -2517)
-
-[node name="GoldStone_024" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(-1457, -2278)
-
-[node name="GoldStone_025" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(-1107, -2392)
-
-[node name="GoldStone_026" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(-1053, -2552)
-
-[node name="GoldStone_027" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(-1295, -2361)
-
-[node name="GoldStone_028" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(-1567, -2346)
-
-[node name="GoldStone_029" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(610, -4020)
-
-[node name="GoldStone_030" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(556, -4378)
-
-[node name="GoldStone_031" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(517, -4040)
-
-[node name="GoldStone_032" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(809, -4086)
-
-[node name="GoldStone_033" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(233, -4461)
-
-[node name="GoldStone_034" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(481, -4129)
-
-[node name="GoldStone_035" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(3264, -4486)
-
-[node name="GoldStone_036" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(3723, -4465)
-
-[node name="GoldStone_037" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(3577, -4092)
-
-[node name="GoldStone_038" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(3804, -4048)
-
-[node name="GoldStone_039" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(3536, -4583)
-
-[node name="GoldStone_040" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(3551, -4353)
-
-[node name="GoldStone_041" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(3302, -4204)
-
-[node name="GoldStone_042" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(3902, -4625)
-
-[node name="GoldStone_043" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(6189, -3624)
-
-[node name="GoldStone_044" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(6076, -3697)
-
-[node name="GoldStone_045" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(6705, -3764)
-
-[node name="GoldStone_046" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(6332, -4067)
-
-[node name="GoldStone_047" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(6313, -3786)
-
-[node name="GoldStone_048" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(6605, -3475)
-
-[node name="GoldStone_049" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(6033, -3516)
-
-[node name="GoldStone_050" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(6133, -3517)
-
-[node name="GoldStone_051" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(6768, -724)
-
-[node name="GoldStone_052" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(6912, -820)
-
-[node name="GoldStone_053" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(6856, -651)
-
-[node name="GoldStone_054" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(6993, -662)
-
-[node name="GoldStone_055" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(7076, -984)
-
-[node name="GoldStone_056" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(7065, -856)
-
-[node name="GoldStone_057" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(4828, 550)
-
-[node name="GoldStone_058" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(4514, 461)
-
-[node name="GoldStone_059" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(4709, 1017)
-
-[node name="GoldStone_060" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(4665, 503)
-
-[node name="GoldStone_061" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(5231, 1043)
-
-[node name="GoldStone_062" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(4635, 640)
-
-[node name="GoldStone_063" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(4886, 688)
-
-[node name="GoldStone_064" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(4911, 411)
-
-[node name="GoldStone_065" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(2294, 1102)
-
-[node name="GoldStone_066" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(2606, 808)
-
-[node name="GoldStone_067" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(1839, 814)
-
-[node name="GoldStone_068" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(2209, 880)
-
-[node name="GoldStone_069" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(2356, 955)
-
-[node name="GoldStone_070" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(2507, 466)
-
-[node name="GoldStone_071" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_5")]
-position = Vector2(2675, 749)
-
-[node name="GoldStone_072" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_6")]
-position = Vector2(-433, 1034)
-
-[node name="GoldStone_073" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_1")]
-position = Vector2(-745, 715)
-
-[node name="GoldStone_074" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_2")]
-position = Vector2(-900, 783)
-
-[node name="GoldStone_075" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_3")]
-position = Vector2(-1054, 474)
-
-[node name="GoldStone_076" parent="Resources/GoldDeposits" instance=ExtResource("res_gold_gold_stone_4")]
-position = Vector2(-1021, 597)
-
-[node name="Sheep_001" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(3330, -1711)
-
-[node name="Sheep_002" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(3005, -1882)
-
-[node name="Sheep_003" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(3557, -1383)
-
-[node name="Sheep_004" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(3374, -1818)
-
-[node name="Sheep_005" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(3193, -1845)
-
-[node name="Sheep_006" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(3368, -1290)
-
-[node name="Sheep_007" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(3463, -1681)
-
-[node name="Sheep_008" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(3700, -1729)
-
-[node name="Sheep_009" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(648, -1974)
-
-[node name="Sheep_010" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(932, -1846)
-
-[node name="Sheep_011" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(929, -2169)
-
-[node name="Sheep_012" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(853, -2471)
-
-[node name="Sheep_013" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1272, -2209)
-
-[node name="Sheep_014" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1249, -2104)
-
-[node name="Sheep_015" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1162, -2160)
-
-[node name="Sheep_016" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1857, -3206)
-
-[node name="Sheep_017" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2366, -3209)
-
-[node name="Sheep_018" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1970, -2900)
-
-[node name="Sheep_019" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2346, -2871)
-
-[node name="Sheep_020" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1793, -3537)
-
-[node name="Sheep_021" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2067, -2969)
-
-[node name="Sheep_022" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2259, -3471)
-
-[node name="Sheep_023" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4684, -2615)
-
-[node name="Sheep_024" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4687, -2331)
-
-[node name="Sheep_025" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4610, -2189)
-
-[node name="Sheep_026" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4347, -2728)
-
-[node name="Sheep_027" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4267, -2560)
-
-[node name="Sheep_028" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4628, -2488)
-
-[node name="Sheep_029" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(5079, -2184)
-
-[node name="Sheep_030" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4911, -2491)
-
-[node name="Sheep_031" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-1122, -1875)
-
-[node name="Sheep_032" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-960, -1351)
-
-[node name="Sheep_033" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-1286, -1345)
-
-[node name="Sheep_034" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-1105, -1502)
-
-[node name="Sheep_035" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-1114, -1210)
-
-[node name="Sheep_036" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-1271, -1472)
-
-[node name="Sheep_037" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-1099, -1637)
-
-[node name="Sheep_038" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-933, -1444)
-
-[node name="Sheep_039" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1548, -4318)
-
-[node name="Sheep_040" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1358, -4225)
-
-[node name="Sheep_041" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1359, -3930)
-
-[node name="Sheep_042" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1696, -3908)
-
-[node name="Sheep_043" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1140, -3947)
-
-[node name="Sheep_044" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1545, -3932)
-
-[node name="Sheep_045" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1198, -4333)
-
-[node name="Sheep_046" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(1312, -4400)
-
-[node name="Sheep_047" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4346, -4063)
-
-[node name="Sheep_048" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4260, -4284)
-
-[node name="Sheep_049" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4607, -4235)
-
-[node name="Sheep_050" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4823, -4278)
-
-[node name="Sheep_051" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4247, -4407)
-
-[node name="Sheep_052" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4403, -4306)
-
-[node name="Sheep_053" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4259, -4127)
-
-[node name="Sheep_054" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(6777, -3103)
-
-[node name="Sheep_055" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(6574, -3124)
-
-[node name="Sheep_056" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(7017, -3304)
-
-[node name="Sheep_057" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(6583, -3301)
-
-[node name="Sheep_058" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(6336, -3127)
-
-[node name="Sheep_059" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(7113, -3655)
-
-[node name="Sheep_060" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(6529, -3214)
-
-[node name="Sheep_061" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4946, 331)
-
-[node name="Sheep_062" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(5197, 470)
-
-[node name="Sheep_063" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(5344, 409)
-
-[node name="Sheep_064" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(5201, 555)
-
-[node name="Sheep_065" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4993, 141)
-
-[node name="Sheep_066" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4939, 595)
-
-[node name="Sheep_067" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(5076, 258)
-
-[node name="Sheep_068" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(4907, 778)
-
-[node name="Sheep_069" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2392, 1109)
-
-[node name="Sheep_070" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2603, 1149)
-
-[node name="Sheep_071" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2614, 981)
-
-[node name="Sheep_072" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2961, 1107)
-
-[node name="Sheep_073" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2997, 480)
-
-[node name="Sheep_074" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2506, 1188)
-
-[node name="Sheep_075" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2789, 871)
-
-[node name="Sheep_076" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(2644, 650)
-
-[node name="Sheep_077" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-652, 190)
-
-[node name="Sheep_078" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-908, 152)
-
-[node name="Sheep_079" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-1056, 32)
-
-[node name="Sheep_080" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-1107, 204)
-
-[node name="Sheep_081" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-917, 278)
-
-[node name="Sheep_082" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-742, 110)
-
-[node name="Sheep_083" parent="Resources/Sheep" instance=ExtResource("res_sheep_sheep")]
-position = Vector2(-763, 291)
-
-[node name="Rock_001" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(791, -1424)
-
-[node name="Rock_002" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(275, -1342)
-
-[node name="Rock_003" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(536, -1404)
-
-[node name="Rock_004" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(357, -1318)
-
-[node name="Rock_005" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(866, -1234)
-
-[node name="Rock_006" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(650, -1392)
-
-[node name="Rock_007" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(3524, -1779)
-
-[node name="Rock_008" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(3969, -1856)
-
-[node name="Rock_009" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(3477, -1889)
-
-[node name="Rock_010" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(3174, -1641)
-
-[node name="Rock_011" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(3462, -1580)
-
-[node name="Rock_012" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(-1171, -2870)
-
-[node name="Rock_013" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(-1544, -2910)
-
-[node name="Rock_014" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(-946, -3289)
-
-[node name="Rock_015" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(-946, -3107)
-
-[node name="Rock_016" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(-923, -3373)
-
-[node name="Rock_017" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(-1065, -2863)
-
-[node name="Rock_018" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(-1361, -3004)
-
-[node name="Rock_019" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(-1081, -3019)
-
-[node name="Rock_020" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(2300, -4208)
-
-[node name="Rock_021" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(1681, -4235)
-
-[node name="Rock_022" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(1744, -4516)
-
-[node name="Rock_023" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(2205, -4457)
-
-[node name="Rock_024" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(2107, -4725)
-
-[node name="Rock_025" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(1847, -4532)
-
-[node name="Rock_026" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(2188, -4199)
-
-[node name="Rock_027" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(5811, -3812)
-
-[node name="Rock_028" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(5754, -3705)
-
-[node name="Rock_029" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(5602, -3659)
-
-[node name="Rock_030" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(5997, -4096)
-
-[node name="Rock_031" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(5544, -4093)
-
-[node name="Rock_032" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(5219, -4072)
-
-[node name="Rock_033" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(5450, -3659)
-
-[node name="Rock_034" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(7263, -2296)
-
-[node name="Rock_035" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(5908, 518)
-
-[node name="Rock_036" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(6100, 837)
-
-[node name="Rock_037" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(5596, 860)
-
-[node name="Rock_038" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(5474, 566)
-
-[node name="Rock_039" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(5458, 988)
-
-[node name="Rock_040" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(6062, 455)
-
-[node name="Rock_041" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(5932, 934)
-
-[node name="Rock_042" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(6016, 574)
-
-[node name="Rock_043" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(958, 822)
-
-[node name="Rock_044" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(1260, 722)
-
-[node name="Rock_045" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(1157, 802)
-
-[node name="Rock_046" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(942, 942)
-
-[node name="Rock_047" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(1659, 570)
-
-[node name="Rock_048" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(1455, 511)
-
-[node name="Rock_049" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(814, 1010)
-
-[node name="Rock_050" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(1061, 1021)
-
-[node name="Rock_051" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(-1830, -439)
-
-[node name="Rock_052" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(-1731, -547)
-
-[node name="Rock_053" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(-1429, -120)
-
-[node name="Rock_054" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(-1704, -108)
-
-[node name="Rock_055" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_3")]
-position = Vector2(-1595, -472)
-
-[node name="Rock_056" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_4")]
-position = Vector2(-1237, -381)
-
-[node name="Rock_057" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_1")]
-position = Vector2(-1635, -352)
-
-[node name="Rock_058" parent="Resources/StoneDeposits" instance=ExtResource("res_stone_rock_2")]
-position = Vector2(-1204, -506)
-
-[node name="Bush_001" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(-1881, -3317)
-
-[node name="Bush_002" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(-1947, -3048)
-
-[node name="Bush_003" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(-1112, -3139)
-
-[node name="Bush_004" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(-1188, -3094)
-
-[node name="Bush_005" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(-1162, -3014)
-
-[node name="Bush_006" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(-1721, -3027)
-
-[node name="Bush_007" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(-1840, -3061)
-
-[node name="Bush_008" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(-1024, -1890)
-
-[node name="Bush_009" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(-1338, -1851)
-
-[node name="Bush_010" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(-946, -1589)
-
-[node name="Bush_011" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(-1071, -1710)
-
-[node name="Bush_012" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(-579, -1823)
-
-[node name="Bush_013" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(-606, -1968)
-
-[node name="Bush_014" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(-690, -1882)
-
-[node name="Bush_015" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(-953, -1908)
-
-[node name="Bush_016" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(-528, -371)
-
-[node name="Bush_017" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(-706, -439)
-
-[node name="Bush_018" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(-610, -755)
-
-[node name="Bush_019" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(-586, -259)
-
-[node name="Bush_020" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(-678, -365)
-
-[node name="Bush_021" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(-904, -412)
-
-[node name="Bush_022" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(-609, -666)
-
-[node name="Bush_023" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(-816, -556)
-
-[node name="Bush_024" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(790, -3854)
-
-[node name="Bush_025" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(673, -4118)
-
-[node name="Bush_026" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(284, -4280)
-
-[node name="Bush_027" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(539, -3931)
-
-[node name="Bush_028" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(272, -4086)
-
-[node name="Bush_029" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(175, -3942)
-
-[node name="Bush_030" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(121, -4227)
-
-[node name="Bush_031" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(478, -4444)
-
-[node name="Bush_032" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(1862, -4074)
-
-[node name="Bush_033" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(1961, -3900)
-
-[node name="Bush_034" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(1684, -4007)
-
-[node name="Bush_035" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(1928, -4033)
-
-[node name="Bush_036" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(1606, -3892)
-
-[node name="Bush_037" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(2072, -3897)
-
-[node name="Bush_038" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(1717, -3806)
-
-[node name="Bush_039" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(2097, -4045)
-
-[node name="Bush_040" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(3977, -4268)
-
-[node name="Bush_041" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(3182, -4565)
-
-[node name="Bush_042" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(3901, -4478)
-
-[node name="Bush_043" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(3494, -4247)
-
-[node name="Bush_044" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(3939, -4377)
-
-[node name="Bush_045" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(3478, -4469)
-
-[node name="Bush_046" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(3226, -4212)
-
-[node name="Bush_047" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(3690, -4035)
-
-[node name="Bush_048" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(4613, -4117)
-
-[node name="Bush_049" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(4786, -4002)
-
-[node name="Bush_050" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(4701, -4112)
-
-[node name="Bush_051" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(4406, -3913)
-
-[node name="Bush_052" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(4762, -4232)
-
-[node name="Bush_053" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(4502, -4290)
-
-[node name="Bush_054" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(4554, -3899)
-
-[node name="Bush_055" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(4830, -4110)
-
-[node name="Bush_056" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(6225, -4056)
-
-[node name="Bush_057" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(6605, -4017)
-
-[node name="Bush_058" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(6349, -3942)
-
-[node name="Bush_059" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(6255, -4159)
-
-[node name="Bush_060" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(6292, -4266)
-
-[node name="Bush_061" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(6439, -3948)
-
-[node name="Bush_062" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(6493, -4033)
-
-[node name="Bush_063" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(6123, -4157)
-
-[node name="Bush_064" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(6758, -2912)
-
-[node name="Bush_065" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(6383, -2954)
-
-[node name="Bush_066" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(7047, -2910)
-
-[node name="Bush_067" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(6830, -2948)
-
-[node name="Bush_068" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(6987, -2959)
-
-[node name="Bush_069" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(6897, -2906)
-
-[node name="Bush_070" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(6842, -2852)
-
-[node name="Bush_071" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(6702, -2963)
-
-[node name="Bush_072" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(6567, -436)
-
-[node name="Bush_073" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(6452, -16)
-
-[node name="Bush_074" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(6604, -371)
-
-[node name="Bush_075" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(6508, -340)
-
-[node name="Bush_076" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(6955, -179)
-
-[node name="Bush_077" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(6592, -143)
-
-[node name="Bush_078" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(6558, -79)
-
-[node name="Bush_079" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(6850, -453)
-
-[node name="Bush_080" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(5089, 888)
-
-[node name="Bush_081" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(5019, 625)
-
-[node name="Bush_082" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(5148, 759)
-
-[node name="Bush_083" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(5395, 796)
-
-[node name="Bush_084" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(5213, 817)
-
-[node name="Bush_085" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(5401, 722)
-
-[node name="Bush_086" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(5019, 701)
-
-[node name="Bush_087" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(4985, 1048)
-
-[node name="Bush_088" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(3553, 1112)
-
-[node name="Bush_089" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(3090, 931)
-
-[node name="Bush_090" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(3305, 896)
-
-[node name="Bush_091" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(3357, 766)
-
-[node name="Bush_092" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(3399, 1075)
-
-[node name="Bush_093" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(3216, 882)
-
-[node name="Bush_094" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(3695, 925)
-
-[node name="Bush_095" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(3403, 869)
-
-[node name="Bush_096" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(1894, 678)
-
-[node name="Bush_097" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(1878, 1062)
-
-[node name="Bush_098" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(1782, 543)
-
-[node name="Bush_099" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(1844, 626)
-
-[node name="Bush_100" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(1800, 724)
-
-[node name="Bush_101" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(1985, 821)
-
-[node name="Bush_102" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(2099, 973)
-
-[node name="Bush_103" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(2088, 659)
-
-[node name="Bush_104" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(-758, 568)
-
-[node name="Bush_105" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(-946, 395)
-
-[node name="Bush_106" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(-906, 569)
-
-[node name="Bush_107" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(-876, 482)
-
-[node name="Bush_108" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(-1098, 336)
-
-[node name="Bush_109" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(-1293, 508)
-
-[node name="Bush_110" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(-1384, 357)
-
-[node name="Bush_111" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(-961, 221)
-
-[node name="Bush_112" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(1698, -1650)
-
-[node name="Bush_113" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(1245, -1487)
-
-[node name="Bush_114" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(1625, -1545)
-
-[node name="Bush_115" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(1701, -1499)
-
-[node name="Bush_116" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(1266, -1564)
-
-[node name="Bush_117" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(1342, -1587)
-
-[node name="Bush_118" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(1385, -1336)
-
-[node name="Bush_119" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(1264, -1332)
-
-[node name="Bush_120" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(3815, -1384)
-
-[node name="Bush_121" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(3943, -1307)
-
-[node name="Bush_122" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(3687, -1253)
-
-[node name="Bush_123" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(4176, -1505)
-
-[node name="Bush_124" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_4")]
-position = Vector2(4287, -1527)
-
-[node name="Bush_125" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_1")]
-position = Vector2(3862, -1565)
-
-[node name="Bush_126" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_2")]
-position = Vector2(3970, -1382)
-
-[node name="Bush_127" parent="Resources/Bushes" instance=ExtResource("res_bushes_bush_3")]
-position = Vector2(4126, -1269)
+[node name="StaticBody2D" parent="." unique_id=410752070 instance=ExtResource("44_wauw2")]
+position = Vector2(1499, -2303)

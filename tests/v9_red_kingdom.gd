@@ -1,0 +1,36 @@
+extends SceneTree
+func _initialize():
+	call_deferred("run")
+	create_timer(35).timeout.connect(func():quit(2))
+func run():
+	var game = load("res://scenes/world/original_kingdom.tscn").instantiate()
+	root.add_child(game)
+	await process_frame
+	var rival = game.map_layout.get_node("EnemyIslands/RedKingdom")
+	assert(rival.get_meta("castle_level")==5)
+	assert(rival.get_meta("faction")=="red")
+	assert(rival.get_node("Terrain").get_used_cells().size()>350)
+	assert(rival.defenders.size()==53)
+	assert(not rival.is_visible_in_tree())
+	var count = game.troops.size()
+	game.open_world_map()
+	game.open_red_scout()
+	await process_frame
+	assert(game.red_scout.visible)
+	var scout = game.red_scout_view.get_node("RedKingdom")
+	assert(scout.defenders.size()==53)
+	assert(game.troops.size()==count)
+	for soldier in scout.defenders:
+		assert(soldier.get_meta("faction")=="red")
+		assert(soldier.sprite_frames.has_animation("idle"))
+		assert(soldier.sprite_frames.has_animation("run"))
+	game.recolor_building(game.castle,5)
+	assert(game.castle.get_node("Sprite2D").texture.resource_path.contains("/black/"))
+	game.recolor_building(game.castle,1)
+	assert(game.castle.get_node("Sprite2D").texture.resource_path.contains("/blue/"))
+	assert(game.RANK_LABELS==["Blue","Yellow","Purple","Black"])
+	game.red_scout.hide()
+	assert(not game.red_scout.visible)
+	game.map_overlay.hide()
+	print("PASS: Red island, independent 53 defenders, animated scout, player rank cap, level 5 black.")
+	quit()

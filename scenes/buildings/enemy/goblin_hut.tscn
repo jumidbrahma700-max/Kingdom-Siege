@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/buildings/enemy/goblin_hut.png" id="1"]
+
+[node name="GoblinHut" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(3.99, -150.50)
+scale = Vector2(0.249591, 0.249591)
+texture = ExtResource("1")

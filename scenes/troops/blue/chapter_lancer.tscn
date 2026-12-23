@@ -1,0 +1,144 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/chapter_actor.gd" id="script"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/lancer/blue/Lancer_Idle.png" id="t0"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/lancer/blue/Lancer_Run.png" id="t1"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/lancer/blue/Lancer_Right_Attack.png" id="t2"]
+
+[sub_resource type="AtlasTexture" id="f0_0"]
+atlas = ExtResource("t0")
+region = Rect2(0,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_1"]
+atlas = ExtResource("t0")
+region = Rect2(320,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_2"]
+atlas = ExtResource("t0")
+region = Rect2(640,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_3"]
+atlas = ExtResource("t0")
+region = Rect2(960,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_4"]
+atlas = ExtResource("t0")
+region = Rect2(1280,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_5"]
+atlas = ExtResource("t0")
+region = Rect2(1600,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_6"]
+atlas = ExtResource("t0")
+region = Rect2(1920,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_7"]
+atlas = ExtResource("t0")
+region = Rect2(2240,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_8"]
+atlas = ExtResource("t0")
+region = Rect2(2560,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_9"]
+atlas = ExtResource("t0")
+region = Rect2(2880,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_10"]
+atlas = ExtResource("t0")
+region = Rect2(3200,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_11"]
+atlas = ExtResource("t0")
+region = Rect2(3520,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_0"]
+atlas = ExtResource("t1")
+region = Rect2(0,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_1"]
+atlas = ExtResource("t1")
+region = Rect2(320,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_2"]
+atlas = ExtResource("t1")
+region = Rect2(640,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_3"]
+atlas = ExtResource("t1")
+region = Rect2(960,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_4"]
+atlas = ExtResource("t1")
+region = Rect2(1280,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_5"]
+atlas = ExtResource("t1")
+region = Rect2(1600,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_0"]
+atlas = ExtResource("t2")
+region = Rect2(0,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_1"]
+atlas = ExtResource("t2")
+region = Rect2(320,0,320,320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_2"]
+atlas = ExtResource("t2")
+region = Rect2(640,0,320,320)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="frames"]
+
+animations = [{"frames":[{"duration":1.0,"texture":SubResource("f0_0")},{"duration":1.0,"texture":SubResource("f0_1")},{"duration":1.0,"texture":SubResource("f0_2")},{"duration":1.0,"texture":SubResource("f0_3")},{"duration":1.0,"texture":SubResource("f0_4")},{"duration":1.0,"texture":SubResource("f0_5")},{"duration":1.0,"texture":SubResource("f0_6")},{"duration":1.0,"texture":SubResource("f0_7")},{"duration":1.0,"texture":SubResource("f0_8")},{"duration":1.0,"texture":SubResource("f0_9")},{"duration":1.0,"texture":SubResource("f0_10")},{"duration":1.0,"texture":SubResource("f0_11")}],"loop":true,"name":&"idle","speed":8.0},{"frames":[{"duration":1.0,"texture":SubResource("f1_0")},{"duration":1.0,"texture":SubResource("f1_1")},{"duration":1.0,"texture":SubResource("f1_2")},{"duration":1.0,"texture":SubResource("f1_3")},{"duration":1.0,"texture":SubResource("f1_4")},{"duration":1.0,"texture":SubResource("f1_5")}],"loop":true,"name":&"run","speed":10.0},{"frames":[{"duration":1.0,"texture":SubResource("f2_0")},{"duration":1.0,"texture":SubResource("f2_1")},{"duration":1.0,"texture":SubResource("f2_2")}],"loop":false,"name":&"attack","speed":10.0}]
+
+[sub_resource type="CircleShape2D" id="feet"]
+radius = 10.0
+
+[node name="Lancer" type="CharacterBody2D"]
+motion_mode = 1
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("script")
+unit_name = "Lancer"
+team = "ally"
+max_hp = 100
+speed = 115.0
+damage = 25
+reach = 95.0
+attack_duration = 0.55
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0,-25)
+scale = Vector2(0.36,0.36)
+sprite_frames = SubResource("frames")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("feet")

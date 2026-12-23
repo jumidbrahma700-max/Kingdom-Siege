@@ -1,0 +1,207 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/chapter_actor.gd" id="script"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/archer/blue/Archer_Idle.png" id="tex0"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/archer/blue/Archer_Run.png" id="tex1"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/archer/blue/Archer_Shoot.png" id="tex2"]
+
+[sub_resource type="AtlasTexture" id="f0_0"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(0, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_1"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(192, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_2"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(384, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_3"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(576, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_4"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(768, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_5"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(960, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_0"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(0, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_1"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(192, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_2"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(384, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_3"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(576, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_0"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(0, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_1"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(192, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_2"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(384, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_3"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(576, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_4"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(768, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_5"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(960, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_6"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(1152, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_7"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(1344, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="frames"]
+
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("f0_0")}, {"duration": 1.0, "texture": SubResource("f0_1")}, {"duration": 1.0, "texture": SubResource("f0_2")}, {"duration": 1.0, "texture": SubResource("f0_3")}, {"duration": 1.0, "texture": SubResource("f0_4")}, {"duration": 1.0, "texture": SubResource("f0_5")}], "loop": true, "name": &"idle", "speed": 8.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f1_0")}, {"duration": 1.0, "texture": SubResource("f1_1")}, {"duration": 1.0, "texture": SubResource("f1_2")}, {"duration": 1.0, "texture": SubResource("f1_3")}], "loop": true, "name": &"run", "speed": 10.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f2_0")}, {"duration": 1.0, "texture": SubResource("f2_1")}, {"duration": 1.0, "texture": SubResource("f2_2")}, {"duration": 1.0, "texture": SubResource("f2_3")}, {"duration": 1.0, "texture": SubResource("f2_4")}, {"duration": 1.0, "texture": SubResource("f2_5")}, {"duration": 1.0, "texture": SubResource("f2_6")}, {"duration": 1.0, "texture": SubResource("f2_7")}], "loop": false, "name": &"attack", "speed": 10.0}]
+
+[sub_resource type="CircleShape2D" id="feet"]
+
+radius = 10.26
+
+[node name="Archer" type="CharacterBody2D"]
+
+motion_mode = 1
+
+collision_layer = 2
+
+collision_mask = 1
+
+script = ExtResource("script")
+
+unit_name = "Archer"
+
+team = "ally"
+
+max_hp = 45
+
+speed = 110.0
+
+damage = 13
+
+reach = 210.0
+
+ranged = true
+
+attack_duration = 0.65
+
+attack_delay = 0.4
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+position = Vector2(0, -24.5455)
+
+scale = Vector2(0.61364, 0.61364)
+
+sprite_frames = SubResource("frames")
+
+animation = &"idle"
+
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+
+shape = SubResource("feet")

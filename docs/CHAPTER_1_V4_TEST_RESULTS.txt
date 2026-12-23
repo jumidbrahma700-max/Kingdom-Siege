@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+KINGDOM true display false timer 594.583333333338
+Aren 1 patrol (1776.0, 1046.096) to (1765.0, 1065.0)
+Borin 2 tower (2460.01, 939.7538) to (2480.0, 928.0)
+RETURN camp (1823.102, 729.9821) (1810.0, 740.0)
+DEPLOY patrol (1916.256, 891.8493)
+PASS: intro, tutorial transition, population, farm, 8 cards, recall, deploy, wave preview
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS all eight roles, card availability, water rejection, capacity, camera bounds

@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/buildings/enemy/dragon_volcano.png" id="1"]
+
+[node name="DragonVolcano" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(14.00, -415.90)
+scale = Vector2(0.700165, 0.700165)
+texture = ExtResource("1")

@@ -1,0 +1,144 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/chapter_actor.gd" id="script"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/monk/blue/Idle.png" id="t0"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/monk/blue/Run.png" id="t1"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/monk/blue/Heal.png" id="t2"]
+
+[sub_resource type="AtlasTexture" id="f0_0"]
+atlas = ExtResource("t0")
+region = Rect2(0,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_1"]
+atlas = ExtResource("t0")
+region = Rect2(192,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_2"]
+atlas = ExtResource("t0")
+region = Rect2(384,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_3"]
+atlas = ExtResource("t0")
+region = Rect2(576,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_4"]
+atlas = ExtResource("t0")
+region = Rect2(768,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_5"]
+atlas = ExtResource("t0")
+region = Rect2(960,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_0"]
+atlas = ExtResource("t1")
+region = Rect2(0,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_1"]
+atlas = ExtResource("t1")
+region = Rect2(192,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_2"]
+atlas = ExtResource("t1")
+region = Rect2(384,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_3"]
+atlas = ExtResource("t1")
+region = Rect2(576,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_0"]
+atlas = ExtResource("t2")
+region = Rect2(0,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_1"]
+atlas = ExtResource("t2")
+region = Rect2(192,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_2"]
+atlas = ExtResource("t2")
+region = Rect2(384,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_3"]
+atlas = ExtResource("t2")
+region = Rect2(576,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_4"]
+atlas = ExtResource("t2")
+region = Rect2(768,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_5"]
+atlas = ExtResource("t2")
+region = Rect2(960,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_6"]
+atlas = ExtResource("t2")
+region = Rect2(1152,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_7"]
+atlas = ExtResource("t2")
+region = Rect2(1344,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_8"]
+atlas = ExtResource("t2")
+region = Rect2(1536,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_9"]
+atlas = ExtResource("t2")
+region = Rect2(1728,0,192,192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_10"]
+atlas = ExtResource("t2")
+region = Rect2(1920,0,192,192)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="frames"]
+
+animations = [{"frames":[{"duration":1.0,"texture":SubResource("f0_0")},{"duration":1.0,"texture":SubResource("f0_1")},{"duration":1.0,"texture":SubResource("f0_2")},{"duration":1.0,"texture":SubResource("f0_3")},{"duration":1.0,"texture":SubResource("f0_4")},{"duration":1.0,"texture":SubResource("f0_5")}],"loop":true,"name":&"idle","speed":8.0},{"frames":[{"duration":1.0,"texture":SubResource("f1_0")},{"duration":1.0,"texture":SubResource("f1_1")},{"duration":1.0,"texture":SubResource("f1_2")},{"duration":1.0,"texture":SubResource("f1_3")}],"loop":true,"name":&"run","speed":10.0},{"frames":[{"duration":1.0,"texture":SubResource("f2_0")},{"duration":1.0,"texture":SubResource("f2_1")},{"duration":1.0,"texture":SubResource("f2_2")},{"duration":1.0,"texture":SubResource("f2_3")},{"duration":1.0,"texture":SubResource("f2_4")},{"duration":1.0,"texture":SubResource("f2_5")},{"duration":1.0,"texture":SubResource("f2_6")},{"duration":1.0,"texture":SubResource("f2_7")},{"duration":1.0,"texture":SubResource("f2_8")},{"duration":1.0,"texture":SubResource("f2_9")},{"duration":1.0,"texture":SubResource("f2_10")}],"loop":false,"name":&"attack","speed":10.0}]
+
+[sub_resource type="CircleShape2D" id="feet"]
+radius = 10.0
+
+[node name="Monk" type="CharacterBody2D"]
+motion_mode = 1
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("script")
+unit_name = "Monk"
+team = "ally"
+max_hp = 60
+speed = 110.0
+damage = 16
+reach = 110.0
+attack_duration = 1.1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0,-25)
+scale = Vector2(0.6,0.6)
+sprite_frames = SubResource("frames")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("feet")

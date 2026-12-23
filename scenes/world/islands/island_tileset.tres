@@ -1,0 +1,80 @@
+[gd_resource type="TileSet" format=3 uid="uid://cn3t0ebxp3rcr"]
+
+[ext_resource type="Texture2D" uid="uid://c2pa1falqcbby" path="res://assets/spritesheets/terrain/Tileset/Tilemap_color1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c3hvf47m3u38a" path="res://assets/spritesheets/terrain/Tileset/Tilemap_color2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d3cnoby2srwca" path="res://assets/spritesheets/terrain/Tileset/Tilemap_color3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://moiqccuxw3e0" path="res://assets/spritesheets/terrain/Tileset/Tilemap_color4.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://csobxj7djwgmr" path="res://assets/spritesheets/terrain/Tileset/Tilemap_color5.png" id="5"]
+
+[sub_resource type="TileSetAtlasSource" id="Atlas1"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="Atlas2"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="Atlas3"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="Atlas4"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="Atlas5"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[resource]
+tile_size = Vector2i(64, 64)
+sources/1 = SubResource("Atlas1")
+sources/2 = SubResource("Atlas2")
+sources/3 = SubResource("Atlas3")
+sources/4 = SubResource("Atlas4")
+sources/5 = SubResource("Atlas5")

@@ -1,0 +1,293 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/chapter_actor.gd" id="script"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Idle.png" id="tex0"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Run.png" id="tex1"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Attack1.png" id="tex2"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Guard.png" id="tex3"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Attack2.png" id="tex4"]
+
+[sub_resource type="AtlasTexture" id="f0_0"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(0, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_1"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(192, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_2"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(384, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_3"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(576, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_4"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(768, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_5"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(960, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_6"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(1152, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f0_7"]
+
+atlas = ExtResource("tex0")
+
+region = Rect2(1344, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_0"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(0, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_1"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(192, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_2"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(384, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_3"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(576, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_4"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(768, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f1_5"]
+
+atlas = ExtResource("tex1")
+
+region = Rect2(960, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_0"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(0, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_1"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(192, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_2"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(384, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f2_3"]
+
+atlas = ExtResource("tex2")
+
+region = Rect2(576, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f3_0"]
+
+atlas = ExtResource("tex3")
+
+region = Rect2(0, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f3_1"]
+
+atlas = ExtResource("tex3")
+
+region = Rect2(192, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f3_2"]
+
+atlas = ExtResource("tex3")
+
+region = Rect2(384, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f3_3"]
+
+atlas = ExtResource("tex3")
+
+region = Rect2(576, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f3_4"]
+
+atlas = ExtResource("tex3")
+
+region = Rect2(768, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f3_5"]
+
+atlas = ExtResource("tex3")
+
+region = Rect2(960, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f4_0"]
+
+atlas = ExtResource("tex4")
+
+region = Rect2(0, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f4_1"]
+
+atlas = ExtResource("tex4")
+
+region = Rect2(192, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f4_2"]
+
+atlas = ExtResource("tex4")
+
+region = Rect2(384, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="f4_3"]
+
+atlas = ExtResource("tex4")
+
+region = Rect2(576, 0, 192, 192)
+
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="frames"]
+
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("f0_0")}, {"duration": 1.0, "texture": SubResource("f0_1")}, {"duration": 1.0, "texture": SubResource("f0_2")}, {"duration": 1.0, "texture": SubResource("f0_3")}, {"duration": 1.0, "texture": SubResource("f0_4")}, {"duration": 1.0, "texture": SubResource("f0_5")}, {"duration": 1.0, "texture": SubResource("f0_6")}, {"duration": 1.0, "texture": SubResource("f0_7")}], "loop": true, "name": &"idle", "speed": 8.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f1_0")}, {"duration": 1.0, "texture": SubResource("f1_1")}, {"duration": 1.0, "texture": SubResource("f1_2")}, {"duration": 1.0, "texture": SubResource("f1_3")}, {"duration": 1.0, "texture": SubResource("f1_4")}, {"duration": 1.0, "texture": SubResource("f1_5")}], "loop": true, "name": &"run", "speed": 10.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f2_0")}, {"duration": 1.0, "texture": SubResource("f2_1")}, {"duration": 1.0, "texture": SubResource("f2_2")}, {"duration": 1.0, "texture": SubResource("f2_3")}], "loop": false, "name": &"attack1", "speed": 10.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f4_0")}, {"duration": 1.0, "texture": SubResource("f4_1")}, {"duration": 1.0, "texture": SubResource("f4_2")}, {"duration": 1.0, "texture": SubResource("f4_3")}], "loop": false, "name": &"attack2", "speed": 10.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f3_0")}, {"duration": 1.0, "texture": SubResource("f3_1")}, {"duration": 1.0, "texture": SubResource("f3_2")}, {"duration": 1.0, "texture": SubResource("f3_3")}, {"duration": 1.0, "texture": SubResource("f3_4")}, {"duration": 1.0, "texture": SubResource("f3_5")}], "loop": true, "name": &"guard", "speed": 10.0}]
+
+[sub_resource type="CircleShape2D" id="feet"]
+
+radius = 10.64
+
+[node name="Commander" type="CharacterBody2D"]
+
+motion_mode = 1
+
+collision_layer = 2
+
+collision_mask = 1
+
+script = ExtResource("script")
+
+unit_name = "Commander"
+
+team = "hero"
+
+max_hp = 120
+
+speed = 190.0
+
+damage = 34
+
+reach = 82.0
+
+combo_enabled = true
+attack_animation = &"attack1"
+attack_duration = 0.4
+
+attack_delay = 0.2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+position = Vector2(0, -25.7978)
+
+scale = Vector2(0.62921, 0.62921)
+
+sprite_frames = SubResource("frames")
+
+animation = &"idle"
+
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+
+shape = SubResource("feet")
