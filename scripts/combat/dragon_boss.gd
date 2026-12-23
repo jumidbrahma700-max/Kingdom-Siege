@@ -30,6 +30,7 @@ var defeat_elapsed := 0.0
 var attack_hits := 0
 var facing_direction := "down"
 var visual_forward := Vector2.DOWN
+var shadow: Sprite2D
 
 func _ready() -> void:
 	super._ready()
@@ -41,6 +42,12 @@ func _ready() -> void:
 	collision_mask=0
 	z_index=6
 	terrain_step=Callable()
+	shadow=Sprite2D.new()
+	shadow.name="GroundShadow"
+	shadow.z_as_relative=false
+	shadow.z_index=2
+	shadow.texture=preload("res://assets/spritesheets/effects/DragonShadow.tres")
+	add_child(shadow)
 	set_altitude(FLIGHT_HEIGHT)
 	play_anim("idle")
 
@@ -50,6 +57,10 @@ func configure(game: Node2D) -> void:
 func set_altitude(value: float) -> void:
 	altitude=value
 	sprite.position.y=base_sprite_y-altitude
+	if is_instance_valid(shadow):
+		var fade:=clampf(altitude/180.0,0.0,1.0)
+		shadow.scale=Vector2(lerpf(1.08,1.42,fade),lerpf(0.40,0.50,fade))
+		shadow.modulate.a=lerpf(0.57,0.30,fade) if alive else maxf(0.0,0.35*(1.0-defeat_elapsed/1.5))
 
 func state_label() -> String:
 	match mode:
@@ -315,11 +326,6 @@ func draw_cone(active: bool) -> void:
 			draw_texture_rect_region(FLAMES,Rect2(center-Vector2.ONE*side*0.5,Vector2.ONE*side),Rect2(frame*64,0,64,64),Color(1,0.82,0.63,0.95))
 
 func _draw() -> void:
-	# Pixel-style elliptical ground shadow remains directly under the body.
-	if not alive and defeat_elapsed>=1.5: return
-	draw_set_transform(Vector2.ZERO,0,Vector2(1.0,0.34))
-	draw_circle(Vector2.ZERO,lerpf(66.0,48.0,clampf(altitude/FLIGHT_HEIGHT,0,1)),Color(0.06,0.06,0.08,0.35))
-	draw_set_transform(Vector2.ZERO)
 	if not alive: return
 	if enraged:
 		draw_arc(Vector2.ZERO,66,0,TAU,32,Color(1.0,0.24,0.06,0.60+0.2*sin(flight_clock*8)),3,true)

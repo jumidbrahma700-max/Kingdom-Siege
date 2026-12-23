@@ -16,3 +16,12 @@ exports/
 *.tmp
 .env
 export_credentials.cfg
+
+# Original project assets needed by the V25 features (not raw asset pack).
+!assets/spritesheets/buildings/decorations/FireStand.png
+!assets/spritesheets/buildings/decorations/FireStand.png.import
+!assets/spritesheets/effects/DragonShadow.tres
+!assets/spritesheets/characters/enemies/organized/ElementalDragons/Ember.png
+!assets/spritesheets/characters/enemies/organized/ElementalDragons/Ember.png.import
+!assets/spritesheets/characters/enemies/organized/ElementalDragons/Ember_Ground.png
+!assets/spritesheets/characters/enemies/organized/ElementalDragons/Ember_Ground.png.import

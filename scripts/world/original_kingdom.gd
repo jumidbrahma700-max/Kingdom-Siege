@@ -86,7 +86,10 @@ const FARM = preload("res://scenes/buildings/house3.tscn")
 const MONASTERY = preload("res://scenes/buildings/monastery.tscn")
 const LANCER = preload("res://scenes/troops/blue/chapter_lancer.tscn")
 const MONK = preload("res://scenes/troops/blue/chapter_monk.tscn")
+const FIRE_STAND = preload("res://scenes/buildings/fire_stand.tscn")
+const DAY_NIGHT = preload("res://scripts/world/day_night_cycle.gd")
 const SHOP = {
+ "fire_stand":{"scene":FIRE_STAND,"title":"Fire stand","gold":8,"wood":15,"stone":5,"desc":"Warm light at night"},
  "house":{"scene":HOUSE,"title":"House","gold":20,"wood":45,"stone":0,"desc":"+20 housing"},
  "tower":{"scene":TOWER,"title":"Tower","gold":35,"wood":55,"stone":15,"desc":"Deploy an archer onto the tower"},
  "barracks":{"scene":BARRACKS,"title":"Barracks","gold":45,"wood":60,"stone":20,"desc":"Warriors and lancers"},
@@ -110,7 +113,7 @@ const VILLAGE_VIEW = Vector2(2304,-2310)
 const NPC_HOUSE = Vector2(1856,-2520)
 const TOWER_PLATFORM_Y = -128.0
 const INVALID_CELL = Vector2i(999999,999999)
-const BUILD_UNLOCK = {"house":1,"tower":1,"barracks":1,"archery":1,"farm":1,"lumber":1,"warehouse":2,"quarry":2,"monastery":3}
+const BUILD_UNLOCK = {"house":1,"tower":1,"barracks":1,"archery":1,"farm":1,"lumber":1,"warehouse":2,"quarry":2,"monastery":3,"fire_stand":1}
 const TROOP_UNLOCK = {"warrior":1,"archer":1,"lancer":2,"monk":3,"axe":3,"heavy":4,"cavalry":3,"siege":4}
 const CASTLE_COST = {1:[160,120,0],2:[240,180,90],3:[380,280,180],4:[550,400,280]}
 const RESOURCE_YIELD = {"wood":20,"gold":25,"stone":20,"wheat":15,"milk":10,"wool":10,"meat":10}
@@ -128,7 +131,7 @@ const RESOURCE_VARIANTS = {
 const WORKER_CONTACT_GAP := 9.0
 const RANK_COLORS = [Color("347bcb"),Color("c7a23e"),Color("8755b8"),Color("363f50")]
 const RANK_LABELS = ["Blue","Yellow","Purple","Black"]
-const BUILD_SECONDS = {"house":15.0,"farm":20.0,"warehouse":25.0,"barracks":30.0,"archery":30.0,"tower":35.0,"lumber":20.0,"quarry":25.0,"monastery":30.0}
+const BUILD_SECONDS = {"house":15.0,"farm":20.0,"warehouse":25.0,"barracks":30.0,"archery":30.0,"tower":35.0,"lumber":20.0,"quarry":25.0,"monastery":30.0,"fire_stand":6.0}
 var rank_filter := 1
 var card_portraits: Dictionary = {}
 var requested_resources: Array[Dictionary] = []
@@ -285,6 +288,11 @@ var goblin_entry := Vector2(-1850,-2430)
 var king_arrival := false
 var troop_icon: Button
 var strategic_ready := false
+var day_cycle: Node
+var daylight_label: Label
+var fire_stands: Array[Node2D]=[]
+var fire_clock:=0.0
+var fire_update_clock:=0.0
 const TREES = [preload("res://scenes/tree1.tscn"),preload("res://scenes/tree2.tscn"),preload("res://scenes/tree3.tscn"),preload("res://scenes/tree4.tscn")]
 const GOLD = preload("res://scenes/resources/gold/gold_stone_2.tscn")
 const STONE = preload("res://scenes/resources/stone/rock_2.tscn")
@@ -411,6 +419,9 @@ func _ready() -> void:
 	right_goblin.sprite.flip_h=true
 	dialogue.visible = false
 	dialogue.get_node("%ContinueButton").pressed.connect(advance_dialogue)
+	day_cycle=DAY_NIGHT.new()
+	day_cycle.name="DayNightCycle"
+	add_child(day_cycle)
 	build_hud()
 	pause_menu=preload("res://scripts/ui/pause_menu.gd").new()
 	add_child(pause_menu)
@@ -657,7 +668,14 @@ func place_building(scene: PackedScene, at: Vector2) -> Node2D:
 	return node
 
 func register_building(kind: String, at: Vector2) -> Node2D:
-	var n := place_building(SHOP[kind].scene,at)
+	var n: Node2D
+	if kind=="fire_stand":
+		n=place_scene(FIRE_STAND,at)
+		n.set_meta("collision",block_at(at + Vector2(0,-5),Vector2(24,18)))
+		n.set_meta("level",1)
+		obstacles.append(at)
+		fire_stands.append(n)
+	else: n=place_building(SHOP[kind].scene,at)
 	n.set_meta("built",true)
 	n.set_meta("kind",kind)
 	buildings.append(n)
@@ -1976,6 +1994,7 @@ func footprint_cells(rect: Rect2) -> Rect2i:
 
 func building_nav_rect(n: Node2D) -> Rect2i:
 	if n==castle: return footprint_cells(Rect2(CASTLE_POS-Vector2(140,65),Vector2(280,95)))
+	if n.get_meta("kind","")=="fire_stand": return footprint_cells(Rect2(n.position-Vector2(18,18),Vector2(36,34)))
 	return footprint_cells(Rect2(n.position-Vector2(48,45),Vector2(96,72)))
 
 func resource_nav_rect(item: Dictionary) -> Rect2i:
@@ -3016,14 +3035,20 @@ func can_place(pos: Vector2, ignore: Node2D=null) -> bool:
 		if not base.captured and is_instance_valid(base.node) and pos.distance_to(base.node.global_position)<100+25*float(base.level): return false
 	var elevation:=elevation_type(pos)
 	if elevation<0 or elevation>=10: return false
-	for offset in [Vector2(-40,-35),Vector2(40,-35),Vector2(-40,35),Vector2(40,35)]:
+	var small: bool=placing=="fire_stand" or (is_instance_valid(ignore) and ignore.get_meta("kind","")=="fire_stand")
+	var margin:=Vector2(18,18) if small else Vector2(40,35)
+	for offset in [Vector2(-margin.x,-margin.y),Vector2(margin.x,-margin.y),Vector2(-margin.x,margin.y),margin]:
 		if not is_land(pos+offset) or elevation_type(pos+offset)!=elevation: return false
 	for b in buildings:
-		if b!=ignore and b.position.distance_to(pos)<115: return false
+		if b!=ignore:
+			var other_small: bool=b.get_meta("kind","")=="fire_stand"
+			var spacing:=48.0 if small and other_small else (85.0 if small or other_small else 115.0)
+			if b.position.distance_to(pos)<spacing: return false
 	for item in nearby_resources(pos,75):
 		if not item.get("farm",false) and item.ready and pos.distance_squared_to(item.position)<75.0*75.0: return false
 	# Do not close a worker's short contact corridor while they are inside it.
-	if worker_docks_intersect(footprint_cells(Rect2(pos-Vector2(48,45),Vector2(96,72)))): return false
+	var reserve:=Rect2(pos-Vector2(18,18),Vector2(36,34)) if small else Rect2(pos-Vector2(48,45),Vector2(96,72))
+	if worker_docks_intersect(footprint_cells(reserve)): return false
 	return true
 
 func free_builder() -> Dictionary:
@@ -3545,8 +3570,13 @@ func _unhandled_input(event: InputEvent) -> void:
 			if castle.position.distance_to(pos+Vector2(0,100))<145:
 				open_building(castle)
 				return
+			# Small decorations use their actual visible area before larger building hitboxes.
+			for n in fire_stands:
+				if is_instance_valid(n) and Rect2(n.global_position-Vector2(24,68),Vector2(48,75)).has_point(pos):
+					open_building(n)
+					return
 			for n in buildings:
-				if is_instance_valid(n) and n.global_position.distance_to(pos+Vector2(0,35))<75:
+				if is_instance_valid(n) and n.get_meta("kind","")!="fire_stand" and n.global_position.distance_to(pos+Vector2(0,35))<75:
 					open_building(n)
 					return
 			for sheep in sheep_nodes:
@@ -3626,6 +3656,7 @@ func _process(delta: float) -> void:
 				dialogue_tick=0
 				play_ui_sound("dialogue")
 	status_time=maxf(0.0,status_time-delta)
+	update_day_night(delta)
 	animate_tree_sprites(delta)
 	animate_shore_foam(delta)
 	update_garrisons(delta)
@@ -3640,6 +3671,32 @@ func _process(delta: float) -> void:
 	world_overlay_was_visible=overlay_visible
 	update_placement_indicators(get_global_mouse_position())
 	update_perf_monitor(delta)
+
+func update_day_night(delta: float) -> void:
+	if strategic_ready and phase in [Phase.PREPARE,Phase.WAVE] and not kingdom_cinematic_active:
+		if day_cycle.advance(delta) and is_instance_valid(daylight_label):
+			var label_text:String=day_cycle.clock_text()
+			if daylight_label.text!=label_text: daylight_label.text=label_text
+	fire_clock+=delta
+	fire_update_clock+=delta
+	if fire_update_clock<0.083: return
+	fire_update_clock=0.0
+	# Only the closest visible lights are active, even if the village fills with torches.
+	var nearby: Array[Node2D]=[]
+	var center: Vector2=camera.get_screen_center_position()
+	var extent: Vector2=get_viewport_rect().size/(camera.zoom*2.0)+Vector2(180,180)
+	var visible_area:=Rect2(center-extent,extent*2.0)
+	for i in range(fire_stands.size()-1,-1,-1):
+		var stand:=fire_stands[i]
+		if not is_instance_valid(stand):
+			fire_stands.remove_at(i)
+		elif stand.is_visible_in_tree() and visible_area.has_point(stand.global_position):
+			nearby.append(stand)
+		else:
+			stand.update_fire(day_cycle.darkness,fire_clock,false)
+	nearby.sort_custom(func(a,b):return a.global_position.distance_squared_to(center)<b.global_position.distance_squared_to(center))
+	for i in range(nearby.size()):
+		nearby[i].update_fire(day_cycle.darkness,fire_clock,i<12)
 
 func setup_world_overlays() -> void:
 	effect_overlay=Node2D.new()
@@ -3890,6 +3947,7 @@ func open_building(n: Node2D) -> void:
 	elif kind in ["barracks","archery","monastery"]:
 		training_queue_label=stats
 		stats.text="Training queue: %d/4\n%s" % [recruit_queue.size(),", ".join(recruit_queue)]
+	elif kind=="fire_stand": stats.text="Animated flame • illuminates nearby ground at dusk and night"
 	else: stats.text="Level %d • Next level %d" % [lv,lv+1] if lv<castle_level else "Upgrade castle to unlock next level"
 	building_column.add_child(stats)
 	if n==castle:
@@ -3933,7 +3991,7 @@ func open_building(n: Node2D) -> void:
 				building_column.add_child(btn)
 		if kind in ["barracks","archery","monastery"]:
 			building_column.add_child(make_button("Troop cards • deploy",func():building_panel.hide();card_panel.show();refresh_cards()))
-		building_column.add_child(make_button("Upgrade (50g / 40w)",func():upgrade_building(n)))
+		if kind!="fire_stand": building_column.add_child(make_button("Upgrade (50g / 40w)",func():upgrade_building(n)))
 		building_column.add_child(make_button("Relocate",func():
 			if building_safe_to_change(n):
 				move_building=n
@@ -4005,6 +4063,7 @@ func recolor_building(n: Node2D, level: int) -> void:
 	if ResourceLoader.exists(path): sprite.texture=load(path)
 
 func upgrade_building(n: Node2D) -> void:
+	if n.get_meta("kind","")=="fire_stand": return
 	var level: int=n.get_meta("level",1)
 	if phase==Phase.WAVE or level>=castle_level or gold<50 or wood<40 or n.get_meta("under_construction",false) or free_builder().is_empty():
 		notice("Needs higher castle level, free builder, peace and sufficient supplies.");return
@@ -4129,7 +4188,7 @@ func open_enemy_scout(faction: String) -> void:
 	if not actual_islands.has(faction): return
 	red_scout.hide()
 	scout_land=actual_islands[faction]
-	scout_title.text=ENEMY_TITLES[faction]+" • "+str(island_garrisons[faction].size())+" visible defenders"
+	scout_title.text=ENEMY_TITLES[faction]+(" • Volcanic Dragon" if faction=="dragon" else " • "+str(island_garrisons[faction].size())+" visible defenders")
 	scout_camera.position=scout_land.global_position
 	scout_camera.zoom=Vector2.ONE*0.33
 	scout_camera.make_current()
@@ -4230,6 +4289,9 @@ func build_hud() -> void:
 	farm_label=make_label(12)
 	farm_label.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
 	res_col.add_child(farm_label)
+	daylight_label=make_label(14,Color("f1c776"))
+	daylight_label.text=day_cycle.clock_text()
+	res_col.add_child(daylight_label)
 	var upper:=hud_panel(root,Vector2(850,15),Vector2(415,74))
 	objective_label=make_label(16)
 	objective_label.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
@@ -4351,13 +4413,17 @@ func build_hud() -> void:
 	shop_col.add_child(shop_title)
 	var categories:=HBoxContainer.new()
 	shop_col.add_child(categories)
-	for category in ["All","Homes","Economy","Military"]:
+	for category in ["All","Homes","Economy","Military","Decorations"]:
 		categories.add_child(make_button(category,func():filter_shop(category)))
 	var grid:=GridContainer.new()
 	grid.columns=3
 	grid.add_theme_constant_override("h_separation",8)
 	grid.add_theme_constant_override("v_separation",8)
-	shop_col.add_child(grid)
+	var shop_scroll:=ScrollContainer.new()
+	shop_scroll.custom_minimum_size=Vector2(650,332)
+	shop_scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED
+	shop_col.add_child(shop_scroll)
+	shop_scroll.add_child(grid)
 	for kind in SHOP:
 		var item: Dictionary=SHOP[kind]
 		var text: String="%s\n%dg  %dw  %ds\n%s" % [item.title,item.gold,item.wood,item.stone,item.desc]
@@ -4516,7 +4582,8 @@ func update_hud() -> void:
 		resource_labels[i].text="%s  %d / %d" % [names[i],amounts[i],caps[i]]
 		resource_bars[i].max_value=caps[i]
 		resource_bars[i].value=amounts[i]
-	resource_panel.size=Vector2(250,278 if strategic else 45)
+	resource_panel.size=Vector2(250,300 if strategic else 45)
+	daylight_label.visible=strategic
 	storage_icon.visible=strategic
 	worker_icon_row.visible=strategic
 	timer_icon.visible=strategic
@@ -4571,9 +4638,9 @@ func build_guide(root: Control) -> void:
 		"Controls":"[b]Forest rescue[/b]\nWASD or arrows to move. Space attacks, Q guards. E or Continue reveals and advances dialogue. Follow Elara to the castle.\n\n[b]Kingdom view[/b]\nEdge pan or hold middle mouse and drag. Pinch or use mouse wheel to zoom. Use diagonal slopes to change elevation. Cliff walls are blocked both uphill and downhill, for all walking units. Click a building, soldier, tree, deposit or sheep. P pauses or resumes. F1 opens this guide. F5 saves a peaceful checkpoint (no pending jobs). Continue from the title menu.",
 		"Tutorial":"Gather 10 units, construct a building, relocate it, train a soldier, deploy a rank-specific card, open the map. Then automatically face a practice invasion of five goblins. Position a patrol and archers first; after victory the ten-minute invasion timer begins.",
 		"Resources":"Workers harvest and drop supplies, carry full loads to the castle doorway, stay inside one second and exit. Warehouses expand storage only. Click a tree, gold or stone deposit and assign a specific worker or nearest available worker. Click sheep to collect milk or wool. Workers button opens individual orders and priorities. Trees regrow in 180s if the land remains clear. Gold and stone deposits disappear when mined; visible sizes yield different quantities. Trees yield different amounts by size and regrow. Farm food shares storage; sheep produce wool and milk and reproduce with food. Wool is tracked separately. Shepherds gather the flock, lead them to grass, graze for 60 seconds, and return to the farm for 30 seconds. Grazing improves wool harvests.",
-		"Buildings":"Use Shop and click clear green ground. One worker per project; construction and upgrade timers begin immediately. Builders choose nearby reachable perimeter tiles. Hover progress text above a building. Attacks pause jobs. Relocate finished buildings, upgrade to castle level, demolish by assigning a builder to dismantle the building; half base cost is refunded after work finishes. Houses list assigned inhabitants. Residents explore the kingdom and return home to shelter. Starter castle, camp, range and farm are protected from relocation/demolition.",
+		"Buildings":"Use Shop and click clear green ground. One worker per project; construction and upgrade timers begin immediately. Builders choose nearby reachable perimeter tiles. Hover progress text above a building. Attacks pause jobs. Relocate finished buildings, upgrade to castle level, demolish by assigning a builder to dismantle the building; half base cost is refunded after work finishes. Houses list assigned inhabitants. Residents explore the kingdom and return home to shelter. Starter castle, camp, range and farm are protected from relocation/demolition. Buy Fire stands in Shop → Decorations. They animate after construction and illuminate the village at dusk and night. The four-minute day/night cycle pauses with the game.",
 		"Troops":"Train with gold and food at a barracks or range. Requires an adult villager and free camp slots. Rank tabs split Blue R1, Yellow R2, Purple R3 and Black R4. Drag a card to assign a post; click a soldier and Recall to return to camp. Rank consumes that many camp slots. Archers may deploy onto finished towers, with one slot per tower level.",
-		"Combat":"Defend the village from goblins (west), orcs (east), elves (north) and dragons (south). The southern Volcanic Dragon is a boss: archers and siege can hit it in flight; melee can attack during its grounded phase. Orange circles and cones warn of fireballs, breath, dives and gusts. Fire patches burn for a few seconds. Spread your ranged guards; repair damaged buildings. Ground factions establish growing camps; select a camp to attack it and reclaim territory. Place heavy troops nearby, archers behind, guard farm and castle. Soldiers earn XP from victories and survival. Low-morale soldiers retreat. Use Rally formation on a rank tab to place a front line and ranged support. Injured camp soldiers recover with food when a monastery is operating. Workers shelter during raids.",
+		"Combat":"Defend the village from goblins (west), orcs (east), elves (north) and the Volcanic Dragon (south). The southern Volcanic Dragon is a boss: archers and siege can hit it in flight; melee can attack during its grounded phase. Orange circles and cones warn of fireballs, breath, dives and gusts. Fire patches burn for a few seconds. Spread your ranged guards; repair damaged buildings. Ground factions establish growing camps; select a camp to attack it and reclaim territory. Place heavy troops nearby, archers behind, guard farm and castle. Soldiers earn XP from victories and survival. Low-morale soldiers retreat. Use Rally formation on a rank tab to place a front line and ranged support. Injured camp soldiers recover with food when a monastery is operating. Workers shelter during raids.",
 		"Castle & map":"Upgrade the castle to unlock troop types and construction. Level 2 unlocks quarry, warehouse and more workers. Higher levels unlock cavalry, axe warriors and siege troops. Red Kingdom is the final campaign rival (future chapter). Open Map and Scout Red Kingdom to inspect its independent level-five garrison. Red is never a player upgrade.",
 		"Missions":"Tasks opens optional objectives and claimed rewards. The tutorial rewards are automatic. After four faction waves Chapter I ends. After the tutorial, scout a western goblin outpost via Tasks, deploy troops, defeat the guards and claim it. A one-time merchant trade helps if short of gold. Couriers deliver resource-for-troop offers to LETTERS. Accept or decline at your discretion."
 	}
@@ -4965,6 +5032,7 @@ func save_checkpoint() -> void:
 	for w in worker_nodes:
 		if int(w.get("carry",0))>0: drop_data.append({"kind":w.carry_kind,"position":castle_approach() if w.has("delivery_state") else w.node.position,"amount":w.carry})
 	var state: Dictionary={"format":1,"gold":gold,"wood":wood,"stone":stone,"food":food,"castle_level":castle_level,"castle_hp":castle_hp,"castle_max":castle_max,"reputation":reputation,"workers":workers,"civilians":civilians,"sheep_count":sheep_nodes.size(),"wave":wave,"countdown":countdown,"tutorial_step":tutorial_step,"tutorial_done":tutorial_done,"gathered":gathered,"placed":placed_count,"relocated":relocated_count,"trained":trained_count,"deployed":deployed_count,"map_seen":map_seen,"farm_stock":farm_stock,"missions":mission_claimed,"outpost_captured":outpost_captured,"merchant_used":merchant_used,"letter_index":letter_index,"letter_pending":letter_pending,"letter_clock":letter_clock,"buildings":buildings_data,"troops":troop_data,"resources":resource_data,"drops":drop_data}
+	state["world_time"]=day_cycle.elapsed
 	var f:=FileAccess.open(SAVE_FILE,FileAccess.WRITE)
 	if f==null:
 		notice("Could not save checkpoint.")
@@ -4982,6 +5050,8 @@ func load_checkpoint() -> void:
 	var data: Variant=f.get_var(false)
 	f.close()
 	if not data is Dictionary or data.get("format",0)!=1: return
+	day_cycle.set_elapsed(float(data.get("world_time",0.0)))
+	daylight_label.text=day_cycle.clock_text()
 	var originals: Dictionary={}
 	for b in buildings: originals[str(b.name)]=b
 	var kept: Array[Node2D]=[]
@@ -5311,7 +5381,7 @@ func fly_resource_icon(kind: String, amount: int) -> void:
 
 func filter_shop(category: String) -> void:
 	for kind in shop_items:
-		shop_items[kind].visible=category=="All" or (category=="Homes" and kind=="house") or (category=="Economy" and kind in ["farm","warehouse","lumber","quarry"]) or (category=="Military" and kind in ["tower","barracks","archery","monastery"])
+		shop_items[kind].visible=category=="All" or (category=="Homes" and kind=="house") or (category=="Economy" and kind in ["farm","warehouse","lumber","quarry"]) or (category=="Military" and kind in ["tower","barracks","archery","monastery"]) or (category=="Decorations" and kind=="fire_stand")
 
 func bounce_building(n: Node2D) -> void:
 	var sprite:Sprite2D=n.get_node_or_null("Sprite2D")
@@ -5396,7 +5466,7 @@ func initialize_garrisons(islands: Node2D) -> void:
 				if Rect2(-350,-50,700,400).has_point(at): points.append(at)
 		points.sort_custom(func(a,b):return a.distance_squared_to(Vector2(0,130))<b.distance_squared_to(Vector2(0,130)))
 		var scene:PackedScene=GOBLIN if faction=="goblin" else (ORC if faction=="orc" else (ELF if faction=="elf" else DRAGON))
-		var count:=2 if faction=="dragon" else 8
+		var count:=1 if faction=="dragon" else 8
 		var guard_list:Array=[]
 		for i in range(count):
 			if points.is_empty(): break
@@ -5408,7 +5478,26 @@ func initialize_garrisons(islands: Node2D) -> void:
 			guard.position=home
 			guard.activity=false;guard.collision_layer=0;guard.collision_mask=0
 			island.add_child(guard)
-			guard_list.append({"actor":guard,"home":home,"goal":goal,"clock":float(i)*0.63})
+			var entry: Dictionary={"actor":guard,"home":home,"goal":goal,"clock":float(i)*0.63}
+			if faction=="dragon":
+				guard.shadow.z_index=-3
+				# Route begins and ends at a clear perch. Fit the whole ellipse on land.
+				var radii:=Vector2(580,360)
+				var center:=home-Vector2(radii.x,0)
+				for attempt in range(10):
+					var all_land:=true
+					for sample in range(48):
+						var angle:=TAU*float(sample)/48.0
+						var at:=center+Vector2(cos(angle),sin(angle))*radii
+						if terrain.get_cell_source_id(terrain.local_to_map(at))<0: all_land=false;break
+					if all_land: break
+					radii*=0.82
+					center=home-Vector2(radii.x,0)
+				entry["orbit_center"]=center
+				entry["orbit_radii"]=radii
+				entry["clock"]=5.0
+				entry["flight_state"]=""
+			guard_list.append(entry)
 		island_garrisons[faction]=guard_list
 
 func update_garrisons(delta: float) -> void:
@@ -5420,17 +5509,46 @@ func update_garrisons(delta: float) -> void:
 		for p in island_garrisons[faction]:
 			var a:Actor=p.actor
 			p.clock+=elapsed
+			if a is DRAGON_BOSS:
+				update_volcanic_patrol(a,p)
+				continue
 			var t:=fmod(float(p.clock),6.0)
 			var blend:=clampf(t/2.0,0,1) if t<3.0 else 1.0-clampf((t-3.0)/2.0,0,1)
 			a.position=Vector2(p.home).lerp(p.goal,blend)
 			var moving:=t<2.0 or (t>=3.0 and t<5.0)
-			if a is DRAGON_BOSS:
-				a.face(a.global_position+(Vector2(p.goal)-Vector2(p.home))*(1.0 if t<3.0 else -1.0))
-				a.set_altitude(a.FLIGHT_HEIGHT+sin(float(p.clock)*4.0)*9.0)
-			else:
-				a.sprite.flip_h=(Vector2(p.goal).x<Vector2(p.home).x)!=(t>=3.0 and t<5.0)
+			a.sprite.flip_h=(Vector2(p.goal).x<Vector2(p.home).x)!=(t>=3.0 and t<5.0)
 			a.play_anim("run" if moving and p.home!=p.goal else "idle")
 
+
+func update_volcanic_patrol(a: Actor,p: Dictionary) -> void:
+	var t:=fposmod(float(p.clock),32.0)
+	var before:=a.position
+	var height:=0.0
+	var state:="ground"
+	if t<4.0:
+		a.position=p.home
+	elif t<6.0:
+		state="fly"
+		a.position=p.home
+		height=lerpf(0.0,170.0,smoothstep(4.0,6.0,t))
+	elif t<28.0:
+		state="fly"
+		var angle:=TAU*(t-6.0)/22.0
+		a.position=Vector2(p.orbit_center)+Vector2(cos(angle),sin(angle))*Vector2(p.orbit_radii)
+		height=170.0+sin(angle*3.0)*12.0
+	elif t<30.0:
+		state="fly"
+		a.position=p.home
+		height=lerpf(170.0,0.0,smoothstep(28.0,30.0,t))
+	else:
+		a.position=p.home
+	if a.position.distance_squared_to(before)>0.1:
+		a.face(a.global_position+a.position-before)
+	a.set_altitude(height)
+	a.set_meta("airborne",height>1.0)
+	a.z_index=6 if height>1.0 else 0
+	a.play_anim(state)
+	p.flight_state=state
 
 func sync_island_visibility() -> void:
 	var group:Node2D=map_layout.get_node("EnemyIslands")

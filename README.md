@@ -1,4 +1,4 @@
-# Kingdom Siege — Chapter I V24
+# Kingdom Siege — Chapter I V25
 Import project.godot in Godot 4.8 and run. Begin Chapter starts directly with the forest-rescue dialogue. F1 opens the field manual, and F5 during gameplay saves a peaceful checkpoint.
 
 Map → Scout Red Kingdom opens the independent level-five rival island. Its garrison is not a rank or recruitment option. Player building colors cap at black even at level 5. Red conquest combat is reserved for a later chapter.
@@ -30,3 +30,5 @@ V22: workers approach the actual object collision edge using a checked local con
 V23: the southern Volcanic Dragon is a full boss with a new aligned sprite atlas, flight, fireballs, fire breath, dive, vulnerable landing, wing gust, takeoff and defeat. At 30% HP it enrages. Burn zones and building damage create new defensive decisions; repair damaged buildings using wood. See docs/CHAPTER_1_V23.md.
 
 V24: merged the user-supplied V21 project without replacing their elf archer, goblin warrior or world scenes. Includes V22 close-contact resource work and V23 boss combat. The Volcanic Dragon uses the redesigned six-flight/four-breath-frame atlas with four-way facing, separate matching ground, gust, takeoff and defeat poses. See docs/CHAPTER_1_V24.md.
+
+V25: the old generic dragon scene and atlas are removed. One Volcanic Dragon patrols the southern island in four directions, with independent ground shadow and periodic landing. A smooth 4-minute daylight cycle affects the world. Build animated fire stands from Shop → Decorations for warm PointLight2D lighting at night. See docs/CHAPTER_1_V25.md.

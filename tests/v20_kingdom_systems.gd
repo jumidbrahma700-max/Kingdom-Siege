@@ -93,7 +93,7 @@ func run():
 		var total:=0
 		for child in g.scout_land.get_children():
 			if child is CharacterBody2D: total+=1
-		assert(total== (2 if faction=="dragon" else 8))
+		assert(total== (1 if faction=="dragon" else 8))
 	g.scout_overlay.hide()
 	print("PASS four separate live island scouts with their own defenders")
 	g.letter_pending=true;g.letter_index=0;g.wood=200
