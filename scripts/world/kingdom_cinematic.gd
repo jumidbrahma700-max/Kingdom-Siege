@@ -1,4 +1,5 @@
 extends Node
+signal completed
 ## Live in-engine cinematic. The simulation continues; only camera, HUD and
 ## music are overridden. Never plays a prerecorded gameplay video.
 const DURATION := 38.0
@@ -31,8 +32,7 @@ func page_path(page: int) -> String:
 func request_page(page: int) -> void:
 	if page > LAST_FRAME / PAGE_FRAMES or requested_pages.has(page): return
 	var path := page_path(page)
-	if ResourceLoader.exists(path):
-		ResourceLoader.load_threaded_request(path,"Texture2D")
+	if ResourceLoader.exists(path) and ResourceLoader.load_threaded_request(path,"Texture2D")==OK:
 		requested_pages[page] = true
 
 func start(g: Node2D) -> void:
@@ -64,14 +64,15 @@ func start(g: Node2D) -> void:
 	title_rect=TextureRect.new()
 	blocker.add_child(title_rect)
 	title_rect.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
-	title_rect.offset_left=-470
-	title_rect.offset_right=470
-	title_rect.offset_top=-264.5
-	title_rect.offset_bottom=264.5
+	title_rect.offset_left=-384
+	title_rect.offset_right=384
+	title_rect.offset_top=-216
+	title_rect.offset_bottom=216
 	title_rect.expand_mode=TextureRect.EXPAND_IGNORE_SIZE
 	title_rect.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	title_rect.texture_filter=CanvasItem.TEXTURE_FILTER_LINEAR
 	title_rect.mouse_filter=Control.MOUSE_FILTER_IGNORE
+	title_rect.modulate=Color(1.10,1.06,0.98,1.0)
 	title_rect.hide()
 	title_atlas.filter_clip=true
 	request_page(0)
@@ -99,18 +100,37 @@ func update_shot(t: float) -> void:
 	if t>=TITLE_START and t<TITLE_END:
 		var frame:=mini(LAST_FRAME,floori((t-TITLE_START)*TITLE_FPS))
 		var page:=floori(float(frame)/PAGE_FRAMES)
-		request_page(page)
-		request_page(page+1)
+		# Never block the render/physics thread waiting for a title atlas.
+		# Consume older completed requests so fast-forwarding does not retain pages.
+		for old_page in requested_pages.keys():
+			if old_page>=page: continue
+			var old_path:=page_path(old_page)
+			var old_status:=ResourceLoader.load_threaded_get_status(old_path)
+			if old_status==ResourceLoader.THREAD_LOAD_LOADED:
+				ResourceLoader.load_threaded_get(old_path)
+				requested_pages.erase(old_page)
+			elif old_status in [ResourceLoader.THREAD_LOAD_FAILED,ResourceLoader.THREAD_LOAD_INVALID_RESOURCE]:
+				requested_pages.erase(old_page)
 		if current_page!=page:
+			request_page(page)
 			var path:=page_path(page)
-			var texture: Texture2D=ResourceLoader.load_threaded_get(path) if requested_pages.has(page) else load(path)
-			if texture!=null:
-				title_atlas.atlas=texture
-				title_rect.texture=title_atlas
-				current_page=page
+			if requested_pages.has(page):
+				var status:=ResourceLoader.load_threaded_get_status(path)
+				if status==ResourceLoader.THREAD_LOAD_LOADED:
+					var texture:=ResourceLoader.load_threaded_get(path) as Texture2D
+					requested_pages.erase(page)
+					if texture!=null:
+						title_atlas.atlas=texture
+						title_rect.texture=title_atlas
+						current_page=page
+				elif status in [ResourceLoader.THREAD_LOAD_FAILED,ResourceLoader.THREAD_LOAD_INVALID_RESOURCE]:
+					requested_pages.erase(page)
+		request_page(page+1)
 		if current_page==page:
 			var cell:=frame%PAGE_FRAMES
 			title_atlas.region=Rect2(Vector2(cell%5,floori(float(cell)/5))*FRAME_SIZE,FRAME_SIZE)
+		# Hold the last valid title frame while waiting for a page, rather than freezing.
+		if current_page>=0:
 			title_rect.modulate.a=smoothstep(TITLE_START,TITLE_START+0.18,t)*(1.0-smoothstep(21.2,23.0,t))
 			title_rect.show()
 	else:
@@ -149,5 +169,18 @@ func finish() -> void:
 	game.wave_camera_locked=false
 	game.kingdom_cinematic_active=false
 	game.update_hud()
+	completed.emit()
 	title_layer.queue_free()
+	# Release consumed and pending image references without blocking on exit.
+	title_atlas.atlas=null
+	while not requested_pages.is_empty() and is_inside_tree():
+		for page in requested_pages.keys():
+			var path:=page_path(page)
+			var status:=ResourceLoader.load_threaded_get_status(path)
+			if status==ResourceLoader.THREAD_LOAD_LOADED:
+				ResourceLoader.load_threaded_get(path)
+				requested_pages.erase(page)
+			elif status!=ResourceLoader.THREAD_LOAD_IN_PROGRESS:
+				requested_pages.erase(page)
+		if not requested_pages.is_empty(): await get_tree().process_frame
 	queue_free()

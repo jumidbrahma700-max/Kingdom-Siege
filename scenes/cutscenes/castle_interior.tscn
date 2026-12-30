@@ -1,0 +1,491 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/cutscenes/castle_interior.gd" id="script"]
+
+[ext_resource type="Texture2D" path="res://assets/backgrounds/cutscenes/castle_interior.webp" id="room"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/royal_blue/King_Blue_Spritesheet_v2.png" id="king"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/npcs/Princess_Animations.png" id="princess"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Idle.png" id="soldier_idle"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/warrior/blue/Warrior_Run.png" id="soldier_run"]
+
+[ext_resource type="Texture2D" path="res://assets/spritesheets/characters/lancer/blue/Lancer_Idle.png" id="lancer"]
+
+[ext_resource type="PackedScene" path="res://scenes/buildings/fire_stand.tscn" id="fire"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/dialogue_panel.tscn" id="dialogue"]
+
+[ext_resource type="Shader" path="res://scripts/cutscenes/castle_clouds.gdshader" id="cloud_shader"]
+
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/dialogue.wav" id="voice"]
+
+[sub_resource type="AtlasTexture" id="king_idle_0"]
+atlas = ExtResource("king")
+region = Rect2(0, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="king_idle_1"]
+atlas = ExtResource("king")
+region = Rect2(256, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="king_idle_2"]
+atlas = ExtResource("king")
+region = Rect2(512, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="king_idle_3"]
+atlas = ExtResource("king")
+region = Rect2(768, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="king_idle_4"]
+atlas = ExtResource("king")
+region = Rect2(1024, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="king_idle_5"]
+atlas = ExtResource("king")
+region = Rect2(1280, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="king_frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("king_idle_0")}, {"duration": 1.0, "texture": SubResource("king_idle_1")}, {"duration": 1.0, "texture": SubResource("king_idle_2")}, {"duration": 1.0, "texture": SubResource("king_idle_3")}, {"duration": 1.0, "texture": SubResource("king_idle_4")}, {"duration": 1.0, "texture": SubResource("king_idle_5")}], "loop": true, "name": &"idle", "speed": 6.0}]
+
+[sub_resource type="AtlasTexture" id="princess_idle_0"]
+atlas = ExtResource("princess")
+region = Rect2(0, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_idle_1"]
+atlas = ExtResource("princess")
+region = Rect2(192, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_idle_2"]
+atlas = ExtResource("princess")
+region = Rect2(384, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_idle_3"]
+atlas = ExtResource("princess")
+region = Rect2(576, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_idle_4"]
+atlas = ExtResource("princess")
+region = Rect2(768, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_idle_5"]
+atlas = ExtResource("princess")
+region = Rect2(960, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_walk_0"]
+atlas = ExtResource("princess")
+region = Rect2(0, 192, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_walk_1"]
+atlas = ExtResource("princess")
+region = Rect2(192, 192, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_walk_2"]
+atlas = ExtResource("princess")
+region = Rect2(384, 192, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_walk_3"]
+atlas = ExtResource("princess")
+region = Rect2(576, 192, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_walk_4"]
+atlas = ExtResource("princess")
+region = Rect2(768, 192, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="princess_walk_5"]
+atlas = ExtResource("princess")
+region = Rect2(960, 192, 192, 192)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="princess_frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("princess_idle_0")}, {"duration": 1.0, "texture": SubResource("princess_idle_1")}, {"duration": 1.0, "texture": SubResource("princess_idle_2")}, {"duration": 1.0, "texture": SubResource("princess_idle_3")}, {"duration": 1.0, "texture": SubResource("princess_idle_4")}, {"duration": 1.0, "texture": SubResource("princess_idle_5")}], "loop": true, "name": &"idle", "speed": 4.0}, {"frames": [{"duration": 1.0, "texture": SubResource("princess_walk_0")}, {"duration": 1.0, "texture": SubResource("princess_walk_1")}, {"duration": 1.0, "texture": SubResource("princess_walk_2")}, {"duration": 1.0, "texture": SubResource("princess_walk_3")}, {"duration": 1.0, "texture": SubResource("princess_walk_4")}, {"duration": 1.0, "texture": SubResource("princess_walk_5")}], "loop": true, "name": &"walk", "speed": 9.0}]
+
+[sub_resource type="AtlasTexture" id="soldier_idle_0"]
+atlas = ExtResource("soldier_idle")
+region = Rect2(0, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_idle_1"]
+atlas = ExtResource("soldier_idle")
+region = Rect2(192, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_idle_2"]
+atlas = ExtResource("soldier_idle")
+region = Rect2(384, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_idle_3"]
+atlas = ExtResource("soldier_idle")
+region = Rect2(576, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_idle_4"]
+atlas = ExtResource("soldier_idle")
+region = Rect2(768, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_idle_5"]
+atlas = ExtResource("soldier_idle")
+region = Rect2(960, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_idle_6"]
+atlas = ExtResource("soldier_idle")
+region = Rect2(1152, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_idle_7"]
+atlas = ExtResource("soldier_idle")
+region = Rect2(1344, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_run_0"]
+atlas = ExtResource("soldier_run")
+region = Rect2(0, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_run_1"]
+atlas = ExtResource("soldier_run")
+region = Rect2(192, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_run_2"]
+atlas = ExtResource("soldier_run")
+region = Rect2(384, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_run_3"]
+atlas = ExtResource("soldier_run")
+region = Rect2(576, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_run_4"]
+atlas = ExtResource("soldier_run")
+region = Rect2(768, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="soldier_run_5"]
+atlas = ExtResource("soldier_run")
+region = Rect2(960, 0, 192, 192)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="soldier_frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("soldier_idle_0")}, {"duration": 1.0, "texture": SubResource("soldier_idle_1")}, {"duration": 1.0, "texture": SubResource("soldier_idle_2")}, {"duration": 1.0, "texture": SubResource("soldier_idle_3")}, {"duration": 1.0, "texture": SubResource("soldier_idle_4")}, {"duration": 1.0, "texture": SubResource("soldier_idle_5")}, {"duration": 1.0, "texture": SubResource("soldier_idle_6")}, {"duration": 1.0, "texture": SubResource("soldier_idle_7")}], "loop": true, "name": &"idle", "speed": 8.0}, {"frames": [{"duration": 1.0, "texture": SubResource("soldier_run_0")}, {"duration": 1.0, "texture": SubResource("soldier_run_1")}, {"duration": 1.0, "texture": SubResource("soldier_run_2")}, {"duration": 1.0, "texture": SubResource("soldier_run_3")}, {"duration": 1.0, "texture": SubResource("soldier_run_4")}, {"duration": 1.0, "texture": SubResource("soldier_run_5")}], "loop": true, "name": &"run", "speed": 10.0}]
+
+[sub_resource type="AtlasTexture" id="guard_idle_0"]
+atlas = ExtResource("lancer")
+region = Rect2(0, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_1"]
+atlas = ExtResource("lancer")
+region = Rect2(320, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_2"]
+atlas = ExtResource("lancer")
+region = Rect2(640, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_3"]
+atlas = ExtResource("lancer")
+region = Rect2(960, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_4"]
+atlas = ExtResource("lancer")
+region = Rect2(1280, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_5"]
+atlas = ExtResource("lancer")
+region = Rect2(1600, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_6"]
+atlas = ExtResource("lancer")
+region = Rect2(1920, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_7"]
+atlas = ExtResource("lancer")
+region = Rect2(2240, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_8"]
+atlas = ExtResource("lancer")
+region = Rect2(2560, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_9"]
+atlas = ExtResource("lancer")
+region = Rect2(2880, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_10"]
+atlas = ExtResource("lancer")
+region = Rect2(3200, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="guard_idle_11"]
+atlas = ExtResource("lancer")
+region = Rect2(3520, 0, 320, 320)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="guard_frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("guard_idle_0")}, {"duration": 1.0, "texture": SubResource("guard_idle_1")}, {"duration": 1.0, "texture": SubResource("guard_idle_2")}, {"duration": 1.0, "texture": SubResource("guard_idle_3")}, {"duration": 1.0, "texture": SubResource("guard_idle_4")}, {"duration": 1.0, "texture": SubResource("guard_idle_5")}, {"duration": 1.0, "texture": SubResource("guard_idle_6")}, {"duration": 1.0, "texture": SubResource("guard_idle_7")}, {"duration": 1.0, "texture": SubResource("guard_idle_8")}, {"duration": 1.0, "texture": SubResource("guard_idle_9")}, {"duration": 1.0, "texture": SubResource("guard_idle_10")}, {"duration": 1.0, "texture": SubResource("guard_idle_11")}], "loop": true, "name": &"idle", "speed": 8.0}]
+
+[sub_resource type="Gradient" id="shadow_gradient"]
+offsets = PackedFloat32Array(0, 0.4, 0.8, 1)
+colors = PackedColorArray(0.05, 0.04, 0.08, 0.42, 0.05, 0.04, 0.08, 0.29, 0.05, 0.04, 0.08, 0.1, 0.05, 0.04, 0.08, 0)
+
+[sub_resource type="GradientTexture2D" id="shadow_tex"]
+gradient = SubResource("shadow_gradient")
+width = 54
+height = 21
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="ShaderMaterial" id="cloud_mat"]
+resource_local_to_scene = true
+shader = ExtResource("cloud_shader")
+shader_parameter/cover = 1.0
+
+[sub_resource type="StyleBoxFlat" id="button_style"]
+content_margin_left = 16.0
+content_margin_right = 16.0
+content_margin_top = 9.0
+content_margin_bottom = 9.0
+bg_color = Color(0.075, 0.10, 0.15, 0.95)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.77, 0.61, 0.33, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[node name="CastleInterior" type="Node2D"]
+script = ExtResource("script")
+texture_filter = 1
+
+[node name="RoomBackground" type="Sprite2D" parent="."]
+z_index = -10
+texture = ExtResource("room")
+centered = false
+scale = Vector2(0.76555024, 0.76514346)
+
+[node name="AmbientLight" type="CanvasModulate" parent="."]
+color = Color(0.9, 0.89, 0.93, 1)
+
+[node name="Characters" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="King" type="Node2D" parent="Characters"]
+position = Vector2(640, 313)
+
+[node name="GroundShadow" type="Sprite2D" parent="Characters/King"]
+position = Vector2(0, 1)
+z_index = -1
+texture = SubResource("shadow_tex")
+light_mask = 0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/King"]
+position = Vector2(0, -60.4200)
+scale = Vector2(0.53, 0.53)
+sprite_frames = SubResource("king_frames")
+animation = &"idle"
+autoplay = "idle"
+flip_h = false
+
+[node name="GuardLeft" type="Node2D" parent="Characters"]
+position = Vector2(474, 303)
+
+[node name="GroundShadow" type="Sprite2D" parent="Characters/GuardLeft"]
+position = Vector2(0, 1)
+z_index = -1
+texture = SubResource("shadow_tex")
+light_mask = 0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/GuardLeft"]
+position = Vector2(0, -32.56)
+scale = Vector2(0.88, 0.88)
+sprite_frames = SubResource("guard_frames")
+animation = &"idle"
+autoplay = "idle"
+flip_h = false
+
+[node name="GuardRight" type="Node2D" parent="Characters"]
+position = Vector2(806, 303)
+
+[node name="GroundShadow" type="Sprite2D" parent="Characters/GuardRight"]
+position = Vector2(0, 1)
+z_index = -1
+texture = SubResource("shadow_tex")
+light_mask = 0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/GuardRight"]
+position = Vector2(0, -32.56)
+scale = Vector2(0.88, 0.88)
+sprite_frames = SubResource("guard_frames")
+animation = &"idle"
+autoplay = "idle"
+flip_h = true
+
+[node name="Soldier" type="Node2D" parent="Characters"]
+position = Vector2(593, 449)
+
+[node name="GroundShadow" type="Sprite2D" parent="Characters/Soldier"]
+position = Vector2(0, 1)
+z_index = -1
+texture = SubResource("shadow_tex")
+light_mask = 0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/Soldier"]
+position = Vector2(0, -28.8000)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("soldier_frames")
+animation = &"idle"
+autoplay = "idle"
+flip_h = false
+
+[node name="Princess" type="Node2D" parent="Characters"]
+position = Vector2(687, 449)
+
+[node name="GroundShadow" type="Sprite2D" parent="Characters/Princess"]
+position = Vector2(0, 1)
+z_index = -1
+texture = SubResource("shadow_tex")
+light_mask = 0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/Princess"]
+position = Vector2(0, -40.3200)
+scale = Vector2(0.48, 0.48)
+sprite_frames = SubResource("princess_frames")
+animation = &"idle"
+autoplay = "idle"
+flip_h = true
+
+[node name="Markers" type="Node2D" parent="."]
+
+
+[node name="Entrance" type="Marker2D" parent="Markers"]
+position = Vector2(640, 710)
+
+[node name="KingPosition" type="Marker2D" parent="Markers"]
+position = Vector2(640, 313)
+
+[node name="GuardLeftPosition" type="Marker2D" parent="Markers"]
+position = Vector2(474, 303)
+
+[node name="GuardRightPosition" type="Marker2D" parent="Markers"]
+position = Vector2(806, 303)
+
+[node name="SoldierEntrance" type="Marker2D" parent="Markers"]
+position = Vector2(593, 684)
+
+[node name="PrincessEntrance" type="Marker2D" parent="Markers"]
+position = Vector2(687, 684)
+
+[node name="SoldierPosition" type="Marker2D" parent="Markers"]
+position = Vector2(593, 449)
+
+[node name="PrincessPosition" type="Marker2D" parent="Markers"]
+position = Vector2(687, 449)
+
+[node name="ExitPosition" type="Marker2D" parent="Markers"]
+position = Vector2(640, 760)
+
+[node name="SoldierExit" type="Marker2D" parent="Markers"]
+position = Vector2(593, 760)
+
+[node name="PrincessExit" type="Marker2D" parent="Markers"]
+position = Vector2(687, 760)
+
+[node name="Torches" type="Node2D" parent="."]
+
+
+[node name="FireStandLeft" parent="Torches" instance=ExtResource("fire")]
+position = Vector2(456, 474)
+scale = Vector2(1.35, 1.35)
+metadata/built = true
+
+[node name="FireStandRight" parent="Torches" instance=ExtResource("fire")]
+position = Vector2(824, 474)
+scale = Vector2(1.35, 1.35)
+metadata/built = true
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(640, 360)
+position_smoothing_enabled = false
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+
+[node name="DialogueAudio" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("voice")
+volume_db = -20.0
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 40
+
+[node name="DialoguePanel" parent="UI" instance=ExtResource("dialogue")]
+visible = false
+layer = 41
+
+[node name="CloudTransition" type="ColorRect" parent="UI"]
+visible = false
+material = SubResource("cloud_mat")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="SkipDialogue" type="Button" parent="UI"]
+visible = false
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -166.0
+offset_right = -24.0
+offset_top = 18.0
+offset_bottom = 61.0
+theme_override_styles/normal = SubResource("button_style")
+text = "Skip dialogue"
+
+[node name="Replay" type="Button" parent="UI"]
+visible = false
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -108.0
+offset_right = 108.0
+offset_top = -85.0
+offset_bottom = -33.0
+theme_override_styles/normal = SubResource("button_style")
+text = "Replay cutscene"
+

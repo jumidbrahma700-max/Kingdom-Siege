@@ -1,5 +1,0 @@
-Four separate islands: Goblin west, Elf north, Orc east, Dragon south.
-Narrow forest-lined trails on the first three; barren rocky trail and decorative lava on Dragon.
-Terrain and resource scenes use the supplied Tiny Swords assets. Three original AI-generated concept sprites are included as replaceable placeholders; redraw them yourself if submission requires original student-made artwork.
-No new game scripts, enemy spawn logic, travel or lava damage implemented. Original map and player scripts retained.
-Each island is separately editable in scenes/world/islands.

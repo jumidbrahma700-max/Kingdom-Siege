@@ -6,6 +6,11 @@ var practice_page:=0
 var game: Node2D
 var panel: PanelContainer
 var heading: Label
+var official_portrait: TextureRect
+var official_name: Label
+var official_row: HBoxContainer
+var official_images: Dictionary={}
+const OFFICIAL_NAMES={"resources":"Rowan · Head of Resources","workers":"Garrick · Head of Workers","economy":"Mira · Head of Economy"}
 var body: Label
 var next_button: Button
 var headline := ""
@@ -57,6 +62,29 @@ func setup(g: Node2D) -> void:
 	heading.mouse_filter=Control.MOUSE_FILTER_IGNORE
 	heading.add_theme_color_override("font_color",Color("f2c96b"))
 	heading.add_theme_font_size_override("font_size",17)
+	official_row=HBoxContainer.new()
+	official_row.mouse_filter=Control.MOUSE_FILTER_IGNORE
+	column.add_child(official_row)
+	official_portrait=TextureRect.new()
+	official_portrait.custom_minimum_size=Vector2(48,54)
+	official_portrait.expand_mode=TextureRect.EXPAND_IGNORE_SIZE
+	official_portrait.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	official_portrait.mouse_filter=Control.MOUSE_FILTER_IGNORE
+	official_portrait.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
+	official_row.add_child(official_portrait)
+	official_name=Label.new()
+	official_name.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
+	official_name.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+	official_name.add_theme_color_override("font_color",Color("f2c96b"))
+	official_name.add_theme_font_size_override("font_size",15)
+	official_row.add_child(official_name)
+	official_row.hide()
+	official_images["resources"]=preload("res://scripts/ui/village_story.gd").face("resources",0)
+	official_images["economy"]=preload("res://scripts/ui/village_story.gd").face("economy",0)
+	var foreman:=AtlasTexture.new()
+	foreman.atlas=preload("res://assets/spritesheets/characters/worker/blue/Pawn_Idle Hammer.png")
+	foreman.region=Rect2(0,0,192,192)
+	official_images["workers"]=preload("res://scripts/ui/village_story.gd").face("workers",0)
 	column.add_child(heading)
 	body=Label.new()
 	body.mouse_filter=Control.MOUSE_FILTER_IGNORE
@@ -73,13 +101,13 @@ func setup(g: Node2D) -> void:
 func next_page() -> void:
 	if not game.tutorial_intro_seen:
 		intro_page+=1
-		if intro_page>=3:
+		if intro_page>=(5 if game.chapter_two_active() else 3):
 			game.tutorial_intro_seen=true
 			did_intro=true
 
 	else:
 		advanced_page+=1
-		if advanced_page>=4: advanced_finished=true
+		if advanced_page>=9: advanced_finished=true
 
 func button_rect(control: Control) -> Rect2:
 	if is_instance_valid(control) and control.is_visible_in_tree():
@@ -136,13 +164,21 @@ func can_suggest_relocation(n: Node2D) -> bool:
 		if is_instance_valid(t) and t.alive and t.has_meta("tower") and t.get_meta("tower")==n: return false
 	return true
 
-func show_hint(title: String, description: String, rect: Rect2=Rect2(), next:=false) -> void:
+func show_hint(title: String, description: String, rect: Rect2=Rect2(), next:=false, official:String="") -> void:
 	headline=title
 	message=description
 	target=rect
 	has_target=rect.has_area()
 	show()
-	var label_text: String="Done" if (not game.tutorial_intro_seen and intro_page==2) or (game.tutorial_done and advanced_page==3) else "Next"
+	var last_intro:=4 if game.chapter_two_active() else 2
+	var label_text: String="Done" if (not game.tutorial_intro_seen and intro_page==last_intro) or (game.tutorial_done and advanced_page==8) else "Next"
+	var use_official:=OFFICIAL_NAMES.has(official)
+	if official_row.visible!=use_official or (use_official and official_name.text!=OFFICIAL_NAMES[official]):
+		official_row.visible=use_official
+		if use_official:
+			official_name.text=OFFICIAL_NAMES[official]
+			official_portrait.texture=official_images[official]
+		panel.reset_size()
 	if heading.text!=title or body.text!=description or next_button.visible!=next or next_button.text!=label_text:
 		heading.text=title
 		body.text=description
@@ -164,7 +200,10 @@ func _process(delta: float) -> void:
 	if not is_instance_valid(game): return
 	clock+=delta
 	point_timer-=delta
-	if game.kingdom_cinematic_active or game.dialogue.visible or game.cinematic or game.guide_overlay.visible or game.mission_overlay.visible or game.menu.visible or (is_instance_valid(game.letter_panel) and game.letter_panel.visible):
+	if is_instance_valid(game.task_dialogue) and game.task_dialogue.owns_task_ui():
+		hide()
+		return
+	if game.village_story.panel.visible or game.kingdom_cinematic_active or game.dialogue.visible or game.cinematic or game.guide_overlay.visible or game.mission_overlay.visible or game.menu.visible or (is_instance_valid(game.letter_panel) and game.letter_panel.visible):
 		hide()
 		return
 	# Forest movement and encounter coaching.
@@ -176,14 +215,14 @@ func _process(delta: float) -> void:
 		return
 	if game.phase==game.Phase.ESCORT:
 		if game.escort_arrived:
-			show_hint("Meet King Aldren","Walk toward the king to begin the royal meeting.",world_rect(game.king.global_position))
+			show_hint("Enter the castle","Approach Princess Elara. Both characters will walk through the castle door automatically.",world_rect(game.castle_approach()))
 		else:
 			show_hint("Follow the princess","Stay close to Elara on the road. She waits if you fall behind and finds a safe route around obstacles.",world_rect(game.princess.global_position))
 		return
 	if game.practice_active and game.phase==game.Phase.WAVE:
-		show_hint("Practice invasion","Five goblins are attacking. Use Troops to deploy patrols near the castle. Place archers on towers, and recall units after the attack.")
+		show_hint("Practice invasion","Five goblins are attacking. Select soldiers and click clear ground to deploy patrols near the castle. Place archers on towers, and recall units after the attack.")
 		return
-	if game.phase!=game.Phase.PREPARE or not game.strategic_ready or game.wave_preview:
+	if game.phase!=game.Phase.PREPARE or not game.strategic_ready or game.wave_preview or not game.overview:
 		hide()
 		return
 	if game.map_overlay.visible:
@@ -195,27 +234,60 @@ func _process(delta: float) -> void:
 		else: hide()
 		return
 	if not game.tutorial_intro_seen:
+		if game.chapter_two_active():
+			match intro_page:
+				0:
+					show_hint("Understand your supplies","Commander, I oversee gold, wood, stone and food. Use the resource bars to check your supplies and storage limits. Farms supply food for your villagers and soldiers.",button_rect(game.resource_panel),true,"resources")
+				1:
+					show_hint("Assign your workers","I lead our builders and workers. Open WORKERS to select a worker, then click a tree, gold deposit, stone or farm. Assigned workers finish their jobs even at night.",bottom_rect(3),true,"workers")
+				2:
+					show_hint("Build the village","Open SHOP, choose a building and place it on clear land. Construction begins immediately while a builder travels to the site. Upgrade or relocate completed buildings by selecting them.",button_rect(game.shop_button),true,"workers")
+				3:
+					show_hint("Grow a strong economy","Gold Mines, Woodcutters and Quarries produce resources. Tap a resource icon to collect all matching ready buildings. Farm food icons collect food from all three farms. Warehouses and food storage increase capacity. Build houses to support a growing population.",button_rect(game.resource_panel),true,"economy")
+				_:
+					show_hint("Royal objectives","Upgrade the Castle to Level 4, complete all required buildings, train the listed soldiers and complete the royal exchange. Open STORY for the checklist. There is no deadline or invasion.",world_rect(game.castle.global_position+Vector2(0,-100)),true,"economy")
+			return
 		match intro_page:
 			0: show_hint("Your kingdom resources","Gold, wood, stone and food are used to build and train. Bars show storage limits; houses provide population space.",button_rect(game.resource_panel),true)
 			1: show_hint("Your builders","Two workers gather supplies and deliver them to storage. Click deposits to assign a worker, or Workers to assign individual tasks. Builders construct and demolish.",bottom_rect(3),true)
-			_: show_hint("Move around the kingdom","Pan by moving the pointer to the screen edge or dragging with the middle mouse button. Pinch or scroll to zoom. Click buildings to inspect them. Only ramps connect different elevations.",Rect2(),true)
+			_: show_hint("Move around the kingdom","Pan using WASD. Pinch or scroll to zoom around the screen centre. Click buildings to inspect them. Only ramps connect different elevations.",Rect2(),true)
 		return
 	if game.tutorial_done:
 		if did_intro and not advanced_finished:
 			match advanced_page:
 				0: show_hint("Upgrade your castle","Click the castle to inspect upgrade costs, recruit workers or repair it. Upgrade levels unlock stronger troops and buildings.",world_rect(game.castle.global_position+Vector2(0,-100)),true)
 				1: show_hint("Manage your army","Select a deployed soldier to Recall them; returning troops patrol at camp. Surviving troops gain XP and can be upgraded. Archers can be assigned to towers.",bottom_rect(4),true)
-				2: show_hint("Missions and raids","Tasks lists rewards and scout missions. The invasion timer is now running: guard the farm and castle before the first faction arrives.",bottom_rect(7),true)
+				2: show_hint("Group orders","Drag-select soldiers with the right mouse button or Shift-click to add soldiers. Select Defend or Patrol and click accessible ground. Keep guards near the castle and farm.",Rect2(),true)
+				3: show_hint("Tower defence","Select an available archer and click a completed tower. Upgrade towers for extra slots. Recall soldiers when you need them elsewhere.",Rect2(),true)
+				4: show_hint("Open army formations","Click the castle, then Army formations. Train troops first; only available trained ranks can be placed.",world_rect(game.castle.global_position),true)
+				5: show_hint("Arrange your formation","Choose a troop rank, click to place, drag to reposition and right-click to remove. Put durable troops in front and archers behind. Name and save the formation.",Rect2(),true)
+				6: show_hint("Deploy your formation","Use Deploy formation and click clear ground to defend. Recall the troops before another deployment.",Rect2(),true)
+				7: show_hint("Story expeditions","Open STORY and follow the chapter objectives to deploy your army in the scripted battles. Survivors return after the expedition.",Rect2(),true)
 				_: show_hint("You are ready, Chief","Open GUIDE or press F1 any time to review all controls, resources, buildings, troops, combat and the world map.",bottom_rect(6),true)
 		else: hide()
+		return
+	if game.chapter_two_active():
+		# Highlight the next real task without imposing a timed tutorial.
+		var missing:String=game.chapter_two_next_missing_building()
+		if game.shop_overlay.visible or game.placing!="" or game.building_panel.visible:
+			hide()
+			return
+		if not missing.is_empty():
+			show_hint("Chapter II · Build the Kingdom","Build "+str(game.SHOP[missing].title)+". Open STORY to see every building and army target.",bottom_rect(0),false,"workers")
+		elif game.castle_level<4:
+			show_hint("Chapter II · Upgrade the castle","Reach Castle Level 4. Upgrade storage and gather resources as needed.",world_rect(game.castle.global_position+Vector2(0,-100)),false,"resources")
+		elif not game.chapter_two_trade_done:
+			show_hint("Chapter II · Royal exchange","Open LETTERS. Pay 10 gold to receive five allied warriors. If you never accept, a scout will report a northern encounter after the other requirements are complete.",button_rect(game.letter_button),false,"economy")
+		else:
+			show_hint("Chapter II · Assemble the army","Train the required living troops. Upgrade barracks for 64+ army space. See STORY for the exact roster.",Rect2(),false,"economy")
 		return
 	if game.tutorial_step==6:
 		var total:=ceili(game.practice_countdown)
 		var tower:Node2D=game.tower_nodes[0] if not game.tower_nodes.is_empty() else null
 		if total>13:
-			show_hint("7 / 7 · Tower defence","Archer cards can be dropped onto towers. Each tower upgrade adds one slot. Goblins arrive automatically in %ds." % total,world_rect(tower.global_position+Vector2(0,-100)) if tower!=null else Rect2())
+			show_hint("7 / 7 · Tower defence","Select an archer and click a tower. Each tower upgrade adds one slot. Goblins arrive automatically in %ds." % total,world_rect(tower.global_position+Vector2(0,-100)) if tower!=null else Rect2())
 		else:
-			show_hint("7 / 7 · Patrol positions","Deploy a warrior card to clear ground for patrol duty. Five goblins are leaving the western island in %ds. Defeat them to finish the tutorial." % total,bottom_rect(1))
+			show_hint("7 / 7 · Patrol positions","Select a warrior and click clear ground for patrol duty. Five goblins are leaving the western island in %ds. Defeat them to finish the tutorial." % total,bottom_rect(1))
 		return
 
 	match game.tutorial_step:
@@ -255,16 +327,12 @@ func _process(delta: float) -> void:
 		4:
 			if not game.recruit_queue.is_empty() and game.available_troop("warrior",1)==null:
 				show_hint("5 / 7 · Training in progress","Wait a few seconds until your new warrior reaches the camp.",world_rect(game.TRAIN_CAMP+Vector2(0,90)))
-			elif game.armed_card!="" and not game.card_panel.visible:
+			elif not game.command_group.is_empty():
 				var at:=suggested_point("deploy")
-				show_hint("5 / 7 · Deploy here","Click the indicated clear land, or drop the selected card there. Your warrior runs to the post and patrols it.",world_rect(at) if at!=Vector2.INF else Rect2())
-			elif game.card_panel.visible:
-				if game.rank_filter!=1:
-					show_hint("5 / 7 · Blue recruits","Select the Blue R1 tab to see your newly trained soldier.",button_rect(game.rank_tabs[0]))
-				else:
-					show_hint("5 / 7 · Choose a troop card","Click the Warrior card then click a clear position, or drag the card onto the map.",button_rect(game.card_buttons["warrior"]))
+				show_hint("5 / 7 · Deploy here","Click clear ground to move your selected soldiers to their post.",world_rect(at) if at!=Vector2.INF else Rect2())
 			else:
-				show_hint("5 / 7 · Open troops","Click TROOPS to open your cards. Each rank is kept separate.",bottom_rect(1))
+				var warrior: Node2D=game.available_troop("warrior",1)
+				show_hint("5 / 7 · Select your warrior","Click your trained warrior in the camp, then click clear ground to deploy.",world_rect(warrior.global_position) if is_instance_valid(warrior) else Rect2())
 		_:
 			show_hint("6 / 7 · Scout the world","Click MAP to inspect the six islands and scout the independent Red Kingdom. Close the atlas to learn about towers and fight five practice goblins.",bottom_rect(2))
 

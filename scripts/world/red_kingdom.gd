@@ -19,6 +19,7 @@ var workers: Array[AnimatedSprite2D] = []
 var frames_cache: Dictionary = {}
 var actors: Node2D
 var royal_material: ShaderMaterial
+var united:=false
 
 func _ready() -> void:
 	set_meta("faction", FACTION)
@@ -151,6 +152,8 @@ func building(kind: String, filename: String, at: Vector2, size: float) -> Sprit
 	s.scale = Vector2.ONE*size
 	s.set_meta("faction",FACTION)
 	s.set_meta("level",CASTLE_LEVEL)
+	s.set_meta("building_kind",kind)
+	s.set_meta("building_file",filename)
 	actors.add_child(s,true)
 	return s
 
@@ -193,8 +196,34 @@ func add_row(frames: SpriteFrames, tex: Texture2D, anim: String, row: int, cell:
 		frame.filter_clip = true
 		frames.add_frame(anim,frame)
 
+# Capture changes only the decorative capital, never the player's troop
+# roster. Both palettes remain available for replaying earlier chapters.
+func set_united(value:bool)->void:
+	if united==value:return
+	united=value
+	var palette:="blue" if united else "red"
+	set_meta("faction",palette)
+	for n in actors.get_children():
+		if not n.has_meta("faction"):continue
+		n.set_meta("faction",palette)
+		if n is Sprite2D and n.has_meta("building_kind"):
+			var path:=ASSETS+"buildings/"+str(n.get_meta("building_kind"))+"/"+palette+"/"+str(n.get_meta("building_file"))+".png"
+			if ResourceLoader.exists(path):
+				n.texture=load(path)
+				n.offset=Vector2(0,-n.texture.get_height()*0.39)
+		elif n is AnimatedSprite2D:
+			var role:String=n.get_meta("role","")
+			if role.is_empty():continue
+			var anim:StringName=n.animation
+			n.sprite_frames=get_frames(role)
+			n.material=royal_material if not united and (ROYAL_FILES.has(role) or VILLAGER_FILES.has(role)) else null
+			n.play(anim if n.sprite_frames.has_animation(anim) else &"idle")
+			if role=="king":n.visible=not united
+
 func get_frames(role: String) -> SpriteFrames:
-	if frames_cache.has(role): return frames_cache[role]
+	var palette:="blue" if united else "red"
+	var cache_key:=role+":"+palette
+	if frames_cache.has(cache_key): return frames_cache[cache_key]
 	var frames := SpriteFrames.new()
 	frames.remove_animation("default")
 	if ROYAL_FILES.has(role):
@@ -210,9 +239,9 @@ func get_frames(role: String) -> SpriteFrames:
 		var prefix: String = {"warrior":"Warrior_","archer":"Archer_","lancer":"Lancer_","monk":"","worker":"Pawn_"}[role]
 		var size := 320 if role=="lancer" else 192
 		for anim in ["idle","run"]:
-			var tex: Texture2D = load(ASSETS+"characters/"+role+"/red/"+prefix+anim.capitalize()+".png")
+			var tex: Texture2D = load(ASSETS+"characters/"+role+"/"+palette+"/"+prefix+anim.capitalize()+".png")
 			add_row(frames,tex,anim,0,size,tex.get_width()/size,8.0 if anim=="idle" else 10.0)
-	frames_cache[role] = frames
+	frames_cache[cache_key] = frames
 	return frames
 
 func _process(delta: float) -> void:

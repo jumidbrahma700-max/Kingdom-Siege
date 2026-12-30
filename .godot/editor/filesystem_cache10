@@ -1,0 +1,897 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1798654048
+export_presets.cfg::TextFile::-1::1798654048::0::1::::<><><>0<>0<><>::
+::res://assets/::1798654022
+building_name_ribbon.png::CompressedTexture2D::5644230150480653541::1798654022::1798654065::1::::<><><>0<>0<>be3bd6db3bcd7353faca44d2e402de2d<>res://.godot/imported/building_name_ribbon.png-25ee4bb9cc30ae1c96f7d6e47352c825.ctex::
+goblin_barge.png::CompressedTexture2D::2146176447387063584::1798654022::1798654065::1::::<><><>0<>0<>562465b129a979f0a93f91d10e144d8d<>res://.godot/imported/goblin_barge.png-05b9393c26315cf6d9d14e9362eb3dcf.ctex::
+green_ore_drop.png::CompressedTexture2D::2784379835108238443::1798654022::1798654065::1::::<><><>0<>0<>348fd601b92fa80bfb53613ad88a8c1b<>res://.godot/imported/green_ore_drop.png-aed79bb14bbb1c8aba7200dadf3dc50b.ctex::
+house_smoke_puff.png::CompressedTexture2D::4525380591570683374::1798654022::1798654065::1::::<><><>0<>0<>45f8194515198a43ea45781b67182ffb<>res://.godot/imported/house_smoke_puff.png-69d1c0dfa031c98f88f38804a6109934.ctex::
+::res://assets/audio/::1798621519
+::res://assets/audio/music/::1798654022
+battle_theme.ogg::AudioStreamOggVorbis::9105435364789721046::1798654022::1798654022::1::::<><><>0<>0<>a54c2461a3fcb0528c5385429c1112d6<>res://.godot/imported/battle_theme.ogg-31e3557b8007b34cb4cbcb6c99a91af7.oggvorbisstr::
+kingdom_theme.ogg::AudioStreamOggVorbis::5691448243733922014::1798654022::1798654022::1::::<><><>0<>0<>fe25b1752f933c22b47802c430347e7e<>res://.godot/imported/kingdom_theme.ogg-5a5b35a97e77d33e52c84291204b66b0.oggvorbisstr::
+::res://assets/audio/sfx/::1798654022
+alarm.wav::AudioStreamWAV::5943702824903718310::1798654022::1798654022::1::::<><><>0<>0<>6d22c0048068362625a70b4fc52d8894<>res://.godot/imported/alarm.wav-589c100d04a693cabf5ec98e0362100d.sample::
+bell.wav::AudioStreamWAV::1466197667713830853::1798654022::1798654022::1::::<><><>0<>0<>67efa9a2d16bb4a0006294ce67f0c186<>res://.godot/imported/bell.wav-9199917aa9efad4947b615fc77a13307.sample::
+bow.wav::AudioStreamWAV::7946567625926873010::1798654022::1798654022::1::::<><><>0<>0<>a52a1cdce78de208a53add1c2b8c773f<>res://.godot/imported/bow.wav-d46be71c17f10e410bf66885e7c9b21c.sample::
+build.wav::AudioStreamWAV::786781532123782568::1798654022::1798654022::1::::<><><>0<>0<>0a820febbd3c199e7e101fbaf17f4c72<>res://.godot/imported/build.wav-e90f7139bd78c788e531ac7c8991e69d.sample::
+click.wav::AudioStreamWAV::1508542323177597228::1798654022::1798654022::1::::<><><>0<>0<>519937565a4609e6964c750d8fc23270<>res://.godot/imported/click.wav-f07625b3f1bdf9c432f2cbe728e402c7.sample::
+dialogue.wav::AudioStreamWAV::7298109819697902923::1798654022::1798654022::1::::<><><>0<>0<>7f9b7c909ae4245144ca4cd797f13bd8<>res://.godot/imported/dialogue.wav-040afe254f6940be78b46bfe623e185b.sample::
+dragon_fire.wav::AudioStreamWAV::4191286152861879094::1798654022::1798654022::1::::<><><>0<>0<>bc1f7c629a49494826ffb3b2da7ff894<>res://.godot/imported/dragon_fire.wav-3db78d9f89673826c99e23291813288b.sample::
+dragon_roar.wav::AudioStreamWAV::6315697743961533604::1798654022::1798654022::1::::<><><>0<>0<>116c0a544a7478f08fd29b1d50eade4e<>res://.godot/imported/dragon_roar.wav-d486f4e843afa1ac7ed4cd63875473f7.sample::
+impact.wav::AudioStreamWAV::6559941192311044291::1798654022::1798654022::1::::<><><>0<>0<>2ecbc276b4d8f72c5f0fa33fb16c6990<>res://.godot/imported/impact.wav-b81449e1cb910996a78a7a83a5da0f1a.sample::
+rooster.wav::AudioStreamWAV::4556389958708840663::1798654022::1798654022::1::::<><><>0<>0<>8c221f34438f1dc6c44b633c37bf5888<>res://.godot/imported/rooster.wav-dbb93dea09cbc7076b6bf28f4569f392.sample::
+step.wav::AudioStreamWAV::8165902449046148535::1798654022::1798654022::1::::<><><>0<>0<>d49f69ea54c4e3e3ecbdc1461fdb4d59<>res://.godot/imported/step.wav-e00804de73c2ffef8d860615dbda46a4.sample::
+sword.wav::AudioStreamWAV::6345200943067874003::1798654022::1798654022::1::::<><><>0<>0<>6bedce9e522b321572237571a63e9cfd<>res://.godot/imported/sword.wav-663a568b33bbfdadf569fa9c28585f89.sample::
+train.wav::AudioStreamWAV::9202913659145626044::1798654022::1798654022::1::::<><><>0<>0<>9f04b8dc54bf0614ad223a33a93fabaa<>res://.godot/imported/train.wav-248912d23faa7c05efd8007d2849bc8b.sample::
+trumpet.wav::AudioStreamWAV::5629727327535647887::1798654022::1798654022::1::::<><><>0<>0<>c500609a304d4bbc0d15021dab547b27<>res://.godot/imported/trumpet.wav-970ea0c64c8beb3585c13c5ae38b3dc4.sample::
+::res://assets/backgrounds/::1798621520
+::res://assets/backgrounds/cutscenes/::1798654043
+castle_interior.webp::CompressedTexture2D::1520608812830841024::1798654043::1798654066::1::::<><><>0<>0<>74db10a8869d175ca649b6abec9dc575<>res://.godot/imported/castle_interior.webp-5da099a6cbdbf65854ddefa9f5edd4d6.ctex::
+::res://assets/cinematic/::1798654044
+reference_audio.ogg::AudioStreamOggVorbis::8576744700866155298::1798654044::1798654043::1::::<><><>0<>0<>ce14d1615c538b21125600a6d9b99198<>res://.godot/imported/reference_audio.ogg-9e007781d230b5a10c252d3e5d7e05bd.oggvorbisstr::
+title_00.png::CompressedTexture2D::1213593724546097437::1798654044::1798654067::1::::<><><>0<>0<>dcd7d273de7b9878e3d6242fb46ffe68<>res://.godot/imported/title_00.png-50fa2c06288de072f4e91c4aaed39238.ctex::
+title_01.png::CompressedTexture2D::7584319174257156138::1798654043::1798654067::1::::<><><>0<>0<>3483e60cda2f47200c8c2226454349ed<>res://.godot/imported/title_01.png-817e28a36bffafa21de8be9a30f7dab4.ctex::
+title_02.png::CompressedTexture2D::6788880769163182063::1798654044::1798654067::1::::<><><>0<>0<>7b4078fa8e341ff825ef9edcef609e9d<>res://.godot/imported/title_02.png-fc34b07244268659d40e8c8364c02d81.ctex::
+title_03.png::CompressedTexture2D::6998191602145659148::1798654044::1798654067::1::::<><><>0<>0<>0f66622c435d55ce72fb983af5c6a146<>res://.godot/imported/title_03.png-21e53f8ad8f8ae01ea797287333bf496.ctex::
+title_04.png::CompressedTexture2D::2893788991297628535::1798654044::1798654067::1::::<><><>0<>0<>12664138b3268d25f041a27ec755b8d1<>res://.godot/imported/title_04.png-83e702c91672a0926b089a7aa0a6aea2.ctex::
+title_05.png::CompressedTexture2D::1519390007266442834::1798654044::1798654068::1::::<><><>0<>0<>307e8c8d342c8cabbc45cf61016c8d4a<>res://.godot/imported/title_05.png-1af1df499a95f479e464550968725e77.ctex::
+title_06.png::CompressedTexture2D::2530470411761209686::1798654044::1798654069::1::::<><><>0<>0<>207957eb5389128174e2bf1567496a44<>res://.godot/imported/title_06.png-aeae3ac644684021001128fc6155387b.ctex::
+title_07.png::CompressedTexture2D::5165837650007824037::1798654043::1798654069::1::::<><><>0<>0<>0fed05711076c2f84490bb499856fb19<>res://.godot/imported/title_07.png-3f55ebde77b6cee8a89851215a2ad989.ctex::
+title_08.png::CompressedTexture2D::2319602794058857181::1798654044::1798654069::1::::<><><>0<>0<>7d5372b045ab382877d89c2b0101c285<>res://.godot/imported/title_08.png-4517a3e33d0e19cbcb7639f7a9983f7b.ctex::
+title_09.png::CompressedTexture2D::653209506276087432::1798654044::1798654070::1::::<><><>0<>0<>6fecf86654f159c51e0c675d7e250267<>res://.godot/imported/title_09.png-93c5b9501f7701a77eb19bf01889adb6.ctex::
+title_10.png::CompressedTexture2D::999586044814844276::1798654044::1798654069::1::::<><><>0<>0<>b63055720425686da8f444228b824e01<>res://.godot/imported/title_10.png-7381900a8ed7c270188b2a6179533c8d.ctex::
+title_11.png::CompressedTexture2D::7158462565897666641::1798654044::1798654069::1::::<><><>0<>0<>22d352c76ad69485474798974a51e51e<>res://.godot/imported/title_11.png-0190fa1030f22f36a52bd2b2bfbfef3c.ctex::
+title_12.png::CompressedTexture2D::2559378027807138639::1798654043::1798654067::1::::<><><>0<>0<>3f37905e4634a1c9c996b572a499e761<>res://.godot/imported/title_12.png-79309bc28c1d410e2e666645ed598b52.ctex::
+title_13.png::CompressedTexture2D::2750992661436503861::1798654044::1798654067::1::::<><><>0<>0<>f435e08891019847d4ec3196c6667329<>res://.godot/imported/title_13.png-f3fd95a529cb40b1f33eb8530c0f9312.ctex::
+title_14.png::CompressedTexture2D::1872364641855497013::1798654044::1798654067::1::::<><><>0<>0<>d761928ce922ef3b834c97388628a8fc<>res://.godot/imported/title_14.png-755a1ba6d97cf3ced53f08aa77afda67.ctex::
+::res://assets/cinematic/chapters/::1798654044
+chapter_1_5s.ogv::VideoStreamTheora::2675217489557180355::1798654044::0::1::::<><><>0<>0<><>::
+chapter_serif.ttf::FontFile::7558243086643460653::1798654044::1798654044::1::::<><><>0<>0<>56994c83269d02cdd077e7c2a4307336<>res://.godot/imported/chapter_serif.ttf-ebfa2926520b9e33ff27f481f264b804.fontdata::
+FONT_LICENSE.txt::TextFile::-1::1798654044::0::1::::<><><>0<>0<><>::
+::res://assets/cinematic/chapters/backgrounds/::1798654045
+chapter_01.png::CompressedTexture2D::4623503293635164041::1798654045::1798654065::1::::<><><>0<>0<>9c39b930c2b9d5fcac25497c9684c795<>res://.godot/imported/chapter_01.png-0c0cee66906839de0177448cea15589e.ctex::
+chapter_02.png::CompressedTexture2D::735230554827043543::1798654045::1798654065::1::::<><><>0<>0<>363dc17ff0c52c75260ed8402e9a025f<>res://.godot/imported/chapter_02.png-bede9f27b43eddd3a8f4fed6c12c4f21.ctex::
+chapter_03.png::CompressedTexture2D::3577649953810315242::1798654044::1798654065::1::::<><><>0<>0<>a8953484d9093bdec24a8e01b57f3110<>res://.godot/imported/chapter_03.png-801871e3822359d6bb58ef5fc6b24eb9.ctex::
+chapter_04.png::CompressedTexture2D::5736568156522897904::1798654044::1798654065::1::::<><><>0<>0<>ac41d0e22572226af0a7210d7cb393a5<>res://.godot/imported/chapter_04.png-6b4287d1bf5cdc3f2a0e8c1b49c4a8d8.ctex::
+chapter_05.png::CompressedTexture2D::6427278707560905390::1798654045::1798654065::1::::<><><>0<>0<>1c24363c4ce1cf810c1005e30f41a053<>res://.godot/imported/chapter_05.png-a759f4f32a96300bd2d6203a536b234f.ctex::
+chapter_06.png::CompressedTexture2D::1452899693123207689::1798654044::1798654065::1::::<><><>0<>0<>0a6ffb74be4fbbe0be7895453ef9cb03<>res://.godot/imported/chapter_06.png-c39d2037c859ee65ae3ec9875440a275.ctex::
+chapter_07.png::CompressedTexture2D::3670847616361358782::1798654045::1798654065::1::::<><><>0<>0<>1fe277059fc358cc5519173972757331<>res://.godot/imported/chapter_07.png-f027c2b5a0b90c157e1ae4eda5ca7d71.ctex::
+chapter_08.png::CompressedTexture2D::2313622229734414335::1798654044::1798654065::1::::<><><>0<>0<>1d1c464013e5fb10a51758089c3429a1<>res://.godot/imported/chapter_08.png-51f67f862479119b9753e8cf1f0be819.ctex::
+chapter_09.png::CompressedTexture2D::1069531287186086274::1798654045::1798654065::1::::<><><>0<>0<>a399befb61980d9c42e7e31f5d7b42d7<>res://.godot/imported/chapter_09.png-971007ca7767ff740f44802a745c6eae.ctex::
+chapter_10.png::CompressedTexture2D::6667403862651974113::1798654044::1798654065::1::::<><><>0<>0<>469e6d3a1668275da562fbee97dca06e<>res://.godot/imported/chapter_10.png-8f65a666ebf7af96c45247c0a4a09ddd.ctex::
+::res://assets/cinematic/chapters/music/::1798654045
+chapter_02.ogg::AudioStreamOggVorbis::4573263245891215589::1798654045::1798654045::1::::<><><>0<>0<>75a5d0e7af4997bfbc65ea1eb8a14fcd<>res://.godot/imported/chapter_02.ogg-fb2ed73b7eab31ff19eb57d2c6ae4e60.oggvorbisstr::
+chapter_03.ogg::AudioStreamOggVorbis::981958119558725537::1798654045::1798654045::1::::<><><>0<>0<>a9cb620ebf4a120a672960ab494622fa<>res://.godot/imported/chapter_03.ogg-ed8eed7e34b0afec986a6068fe0e8f43.oggvorbisstr::
+chapter_04.ogg::AudioStreamOggVorbis::7657901248355972155::1798654045::1798654045::1::::<><><>0<>0<>acf3a8c408d6082d06aa05452de1227b<>res://.godot/imported/chapter_04.ogg-d7674803c902927859d23ec3b65d338a.oggvorbisstr::
+chapter_05.ogg::AudioStreamOggVorbis::1027774547531264133::1798654045::1798654045::1::::<><><>0<>0<>a2d5ea6a846cd9322548f59c6a8ff2cf<>res://.godot/imported/chapter_05.ogg-c555fce1e4ad7776a113cbaef3995138.oggvorbisstr::
+chapter_06.ogg::AudioStreamOggVorbis::8089771305746642875::1798654045::1798654045::1::::<><><>0<>0<>ecba5b843d3150fe9a1d2d917e28bdc9<>res://.godot/imported/chapter_06.ogg-166535d7535d32967d2dc7b981174872.oggvorbisstr::
+chapter_07.ogg::AudioStreamOggVorbis::1727812318125235279::1798654045::1798654045::1::::<><><>0<>0<>59312358b17140a35dab445fb4fd0793<>res://.godot/imported/chapter_07.ogg-e60b1a109ef56c9a0984013a3da14df1.oggvorbisstr::
+chapter_08.ogg::AudioStreamOggVorbis::1905956082251109191::1798654045::1798654045::1::::<><><>0<>0<>0ac15132aeaa832c8c052da13a17e3ae<>res://.godot/imported/chapter_08.ogg-0a31c294f509ffb6b8fdca5ee1973443.oggvorbisstr::
+chapter_09.ogg::AudioStreamOggVorbis::3702454060952256648::1798654045::1798654045::1::::<><><>0<>0<>32d06e0e832246372194e385a79bdb10<>res://.godot/imported/chapter_09.ogg-b441799c94d19c041b39bf7624fe003e.oggvorbisstr::
+chapter_10.ogg::AudioStreamOggVorbis::8654964263914373278::1798654045::1798654045::1::::<><><>0<>0<>60f0acebf609f749a41ea38c34df7e6a<>res://.godot/imported/chapter_10.ogg-42b9aa725de065645e32e24f3dd2320e.oggvorbisstr::
+::res://assets/shaders/::1798654022
+animal_soft_shadow.gdshader::Shader::2345541863128767830::1798654022::0::1::::<><><>0<>0<><>::
+hit_flash.gdshader::Shader::935066128279998120::1798654022::0::1::::<><><>0<>0<><>::
+red_royal_palette.gdshader::Shader::7728082552832238354::1798654022::0::1::::<><><>0<>0<><>::
+::res://assets/spritesheets/::1798621551
+::res://assets/spritesheets/buildings/::1798621526
+::res://assets/spritesheets/buildings/archery/::1798621523
+::res://assets/spritesheets/buildings/archery/black/::1798654042
+Archery.png::CompressedTexture2D::8780159717410340526::1798654042::1798654065::1::::<><><>0<>0<>97fa087011728857717df0211728d133<>res://.godot/imported/Archery.png-566b42bb4b505524935ca6d728bb3dce.ctex::
+::res://assets/spritesheets/buildings/archery/blue/::1798654042
+Archery.png::CompressedTexture2D::171410632681339662::1798654042::1798654065::1::::<><><>0<>0<>34275261efb1eef4bd00a439a93ffde6<>res://.godot/imported/Archery.png-45bde1dbd41a1943f5edca73457fadcb.ctex::
+::res://assets/spritesheets/buildings/archery/purple/::1798654042
+Archery.png::CompressedTexture2D::7670882393032569104::1798654042::1798654065::1::::<><><>0<>0<>6cab5e40b3e77279ed9944a599c02ef8<>res://.godot/imported/Archery.png-310ac3444c716a7ebb2f3bb5b54dc780.ctex::
+::res://assets/spritesheets/buildings/archery/red/::1798654042
+Archery.png::CompressedTexture2D::6098316956453594041::1798654042::1798654068::1::::<><><>0<>0<>4c248b922a83663516fe4b82c7d3ff15<>res://.godot/imported/Archery.png-e9a7cfcc8cd48e23fdc0c259a3a489bd.ctex::
+::res://assets/spritesheets/buildings/archery/yellow/::1798654042
+Archery.png::CompressedTexture2D::9122920168268681115::1798654042::1798654068::1::::<><><>0<>0<>fbbc1ef6498a508a13e740a01f5cab72<>res://.godot/imported/Archery.png-85cbd09bde3c1809c832a42bbbe7f7d0.ctex::
+::res://assets/spritesheets/buildings/barracks/::1798621524
+::res://assets/spritesheets/buildings/barracks/black/::1798654043
+Barracks.png::CompressedTexture2D::5954340813173594399::1798654043::1798654068::1::::<><><>0<>0<>ba50165e413c060e60df01b1d91ebce2<>res://.godot/imported/Barracks.png-e10b1e0e6079b581104ce727226a9d6e.ctex::
+::res://assets/spritesheets/buildings/barracks/blue/::1798654043
+Barracks.png::CompressedTexture2D::9145414648478612635::1798654043::1798654068::1::::<><><>0<>0<>b2e891b5a349cada0e91836ce1432b7a<>res://.godot/imported/Barracks.png-b6a017261677f4d286ec2605c3091f8d.ctex::
+::res://assets/spritesheets/buildings/barracks/purple/::1798654043
+Barracks.png::CompressedTexture2D::806135903275436240::1798654043::1798654068::1::::<><><>0<>0<>c9ed476c31dacbf801d7ddfefc321f77<>res://.godot/imported/Barracks.png-824e10b09163659ce9c93030cc6f2512.ctex::
+::res://assets/spritesheets/buildings/barracks/red/::1798654043
+Barracks.png::CompressedTexture2D::4646074964215755310::1798654043::1798654068::1::::<><><>0<>0<>26b9ad7894beed75ff72dedff0a94926<>res://.godot/imported/Barracks.png-d7bea09340e0582a193d648ee540c288.ctex::
+::res://assets/spritesheets/buildings/barracks/yellow/::1798654043
+Barracks.png::CompressedTexture2D::4973235023744113211::1798654043::1798654068::1::::<><><>0<>0<>ef5e3e323d11c778572abe514c528a62<>res://.godot/imported/Barracks.png-6fefd36899de53b5a4fa3d6404ae0373.ctex::
+::res://assets/spritesheets/buildings/castle/::1798621524
+::res://assets/spritesheets/buildings/castle/black/::1798654042
+Castle.png::CompressedTexture2D::8296146130335566043::1798654042::1798654068::1::::<><><>0<>0<>21e1bb5a5c48e20f330198d6e2efc51b<>res://.godot/imported/Castle.png-ac473427e5ad9a121cbdc1a2e59bbe3f.ctex::
+::res://assets/spritesheets/buildings/castle/blue/::1798654042
+Castle.png::CompressedTexture2D::8835716920573432765::1798654042::1798654068::1::::<><><>0<>0<>ddb21096574ab77a0e460226cab42c99<>res://.godot/imported/Castle.png-569b2139d98141fd06574a5b71db6177.ctex::
+::res://assets/spritesheets/buildings/castle/purple/::1798654042
+Castle.png::CompressedTexture2D::6475181932376704117::1798654042::1798654068::1::::<><><>0<>0<>9e825e95fa73ab106376700e75fcded9<>res://.godot/imported/Castle.png-a126c42a81a6a12d6fc65dd11d3f6bc6.ctex::
+::res://assets/spritesheets/buildings/castle/red/::1798654042
+Castle.png::CompressedTexture2D::8230753792988708038::1798654042::1798654068::1::::<><><>0<>0<>57aa51f62cca1b638650a9927be86fca<>res://.godot/imported/Castle.png-a2d885c9ba47feae888477506ded3de2.ctex::
+::res://assets/spritesheets/buildings/castle/yellow/::1798654042
+Castle.png::CompressedTexture2D::1717587737387059028::1798654042::1798654068::1::::<><><>0<>0<>d148a936a20517c0be104019482493d8<>res://.godot/imported/Castle.png-441a80c7d658d6bbd980adabc64a9f37.ctex::
+::res://assets/spritesheets/buildings/decorations/::1798654043
+FireStand.png::CompressedTexture2D::6367454660844608236::1798654043::1798654068::1::::<><><>0<>0<>87ecceae579ca159d9e5bf2db9f001d8<>res://.godot/imported/FireStand.png-d645fa701500ddaec50c372648f53c85.ctex::
+::res://assets/spritesheets/buildings/enemy/::1798654043
+dragon_volcano.png::CompressedTexture2D::7319318343260447452::1798654043::1798654069::1::::<><><>0<>0<>fba0c31c9a9a8d27364376b8d516f65d<>res://.godot/imported/dragon_volcano.png-bdbcd9c2c5599e7ddae9add9ff9fbacd.ctex::
+goblin_hut.png::CompressedTexture2D::5660846053379424610::1798654043::1798654069::1::::<><><>0<>0<>4fe6ee8d2f190eab53eaed823b4c09b7<>res://.godot/imported/goblin_hut.png-8f72ad03391b3a6917ec2daff5255bd6.ctex::
+orc_cave.png::CompressedTexture2D::4522476079743165942::1798654043::1798654069::1::::<><><>0<>0<>31648824cf7369257d7ee71e93d8c7ac<>res://.godot/imported/orc_cave.png-2883a4fff308a9b94aa735bd8fea922b.ctex::
+::res://assets/spritesheets/buildings/house1/::1798621525
+::res://assets/spritesheets/buildings/house1/black/::1798654042
+House1.png::CompressedTexture2D::4331324994595501961::1798654042::1798654069::1::::<><><>0<>0<>674eec278fa260ef8f1bacc636850ac3<>res://.godot/imported/House1.png-9d55f68e35bdb1a7095a781920e4d438.ctex::
+::res://assets/spritesheets/buildings/house1/blue/::1798654042
+House1.png::CompressedTexture2D::6537214284193956640::1798654042::1798654068::1::::<><><>0<>0<>6d612d9b3effdc4b3ad361ec381c9607<>res://.godot/imported/House1.png-cf90daa5bfca9fbf92922159cc066e1a.ctex::
+::res://assets/spritesheets/buildings/house1/purple/::1798654042
+House1.png::CompressedTexture2D::2625213342753480683::1798654042::1798654068::1::::<><><>0<>0<>bd4b9ce1795f2580802f2ce538b2eee7<>res://.godot/imported/House1.png-782d1ebb01e61eed5f69c3b611b30381.ctex::
+::res://assets/spritesheets/buildings/house1/red/::1798654042
+House1.png::CompressedTexture2D::8798402571644982137::1798654042::1798654068::1::::<><><>0<>0<>e49851e9112104084e6cc2b3f62b2bb0<>res://.godot/imported/House1.png-e4355019ab49828c4fbd0a463ecd7e72.ctex::
+::res://assets/spritesheets/buildings/house1/yellow/::1798654043
+House1.png::CompressedTexture2D::1465046016484608627::1798654042::1798654068::1::::<><><>0<>0<>331ed0d772a4eb6d0c59dd03750c017b<>res://.godot/imported/House1.png-f0643e1cdaf5c3a3104b1d19772931b6.ctex::
+::res://assets/spritesheets/buildings/house2/::1798621525
+::res://assets/spritesheets/buildings/house2/black/::1798654042
+House2.png::CompressedTexture2D::2049939957642046647::1798654042::1798654068::1::::<><><>0<>0<>2f10e06f42961b54ccdfdee5ab5cea5b<>res://.godot/imported/House2.png-57fbe51bab235591e388161640518406.ctex::
+::res://assets/spritesheets/buildings/house2/blue/::1798654042
+House2.png::CompressedTexture2D::2414365896527039453::1798654042::1798654068::1::::<><><>0<>0<>00a80cc3c6ee94bee297229615b3165f<>res://.godot/imported/House2.png-0abe07d872090f47e7ce7adffaefd220.ctex::
+::res://assets/spritesheets/buildings/house2/purple/::1798654042
+House2.png::CompressedTexture2D::8851035205079846527::1798654042::1798654068::1::::<><><>0<>0<>b60ea5656e7a176f069cd4d51523c8c4<>res://.godot/imported/House2.png-64674b103bd2dbec6b89974199362332.ctex::
+::res://assets/spritesheets/buildings/house2/red/::1798654042
+House2.png::CompressedTexture2D::9113202921720418990::1798654042::1798654068::1::::<><><>0<>0<>8c14bbc0411aab25178528267e5f919c<>res://.godot/imported/House2.png-daef0dadcf26e857a9e0ce97f8ee012e.ctex::
+::res://assets/spritesheets/buildings/house2/yellow/::1798654042
+House2.png::CompressedTexture2D::6333799251672966660::1798654042::1798654068::1::::<><><>0<>0<>2dca06f54295777751ddc83f0d5b9a11<>res://.godot/imported/House2.png-56f28656ab3cbcf309db1fd01d05bd5a.ctex::
+::res://assets/spritesheets/buildings/house3/::1798621526
+::res://assets/spritesheets/buildings/house3/black/::1798654043
+House3.png::CompressedTexture2D::5308678741103509327::1798654043::1798654068::1::::<><><>0<>0<>500e21ab2eda2fed0df4f04fe5ff457d<>res://.godot/imported/House3.png-c9d77fa9d3b0f68bd2f0f7672ad6fc28.ctex::
+::res://assets/spritesheets/buildings/house3/blue/::1798654043
+House3.png::CompressedTexture2D::6983209374822645031::1798654043::1798654068::1::::<><><>0<>0<>7cbce6eed4aad10bdd33f070bfed3a1b<>res://.godot/imported/House3.png-513c223b11fe40a2f886174ccaafdd5d.ctex::
+::res://assets/spritesheets/buildings/house3/purple/::1798654043
+House3.png::CompressedTexture2D::6325018164646779144::1798654043::1798654068::1::::<><><>0<>0<>050f5fbbf3a4e1320bdfbd754ebe4043<>res://.godot/imported/House3.png-8a6804f33ff90c3bfa8c53104d13918a.ctex::
+::res://assets/spritesheets/buildings/house3/red/::1798654043
+House3.png::CompressedTexture2D::4791935711078238160::1798654043::1798654067::1::::<><><>0<>0<>5043e2910a4e2f15f781c74c0ebe2652<>res://.godot/imported/House3.png-4df634355bbcb3bac23afcd59acdbf1b.ctex::
+::res://assets/spritesheets/buildings/house3/yellow/::1798654043
+House3.png::CompressedTexture2D::4000170232302746395::1798654043::1798654067::1::::<><><>0<>0<>fc78dc1029d4d50323ea1d39f9d626b2<>res://.godot/imported/House3.png-e2d3dac88801b32c0c79da4b7c820702.ctex::
+::res://assets/spritesheets/buildings/monastery/::1798621526
+::res://assets/spritesheets/buildings/monastery/black/::1798654042
+Monastery.png::CompressedTexture2D::1782360719065056305::1798654042::1798654067::1::::<><><>0<>0<>44aa4d24e0f559e51fc180a5d487d691<>res://.godot/imported/Monastery.png-02bf6752ba8e83e0f18671c268ce82a0.ctex::
+::res://assets/spritesheets/buildings/monastery/blue/::1798654042
+Monastery.png::CompressedTexture2D::7488879328527974655::1798654042::1798654067::1::::<><><>0<>0<>771ed4cf6149a8c796126628a3d28c6c<>res://.godot/imported/Monastery.png-2f093e65f20c2d85d7019f8adcda1ca1.ctex::
+::res://assets/spritesheets/buildings/monastery/purple/::1798654042
+Monastery.png::CompressedTexture2D::8647593956744671681::1798654042::1798654063::1::::<><><>0<>0<>fb137c1ec47030f59f815387986fbb18<>res://.godot/imported/Monastery.png-dac36389d0bbb95fa31af303cb0ba177.ctex::
+::res://assets/spritesheets/buildings/monastery/red/::1798654042
+Monastery.png::CompressedTexture2D::3205034315781353533::1798654042::1798654063::1::::<><><>0<>0<>ca63514ace10e263c09c848ce0e20ff4<>res://.godot/imported/Monastery.png-42d3d4c4fed52684c43ee70fb3b3081c.ctex::
+::res://assets/spritesheets/buildings/monastery/yellow/::1798654042
+Monastery.png::CompressedTexture2D::2221795109254876360::1798654042::1798654063::1::::<><><>0<>0<>80fd20b121dcf559857ffc7f362e9dab<>res://.godot/imported/Monastery.png-cbb7bd3d6eb38ceeebcd39e8f6c0b46c.ctex::
+::res://assets/spritesheets/buildings/tower/::1798621527
+::res://assets/spritesheets/buildings/tower/black/::1798654043
+Tower.png::CompressedTexture2D::8296631957768427138::1798654043::1798654063::1::::<><><>0<>0<>2775e2d96681822f33da3f94fc428919<>res://.godot/imported/Tower.png-cf1d3b947613226a7ebd3abbae4d6669.ctex::
+::res://assets/spritesheets/buildings/tower/blue/::1798654043
+Tower.png::CompressedTexture2D::1535354922509514448::1798654043::1798654063::1::::<><><>0<>0<>9ea114d6e2ae87e10e5b157123413dee<>res://.godot/imported/Tower.png-c51ccdaf24dcc1aa0d9f515c10cba788.ctex::
+::res://assets/spritesheets/buildings/tower/purple/::1798654043
+Tower.png::CompressedTexture2D::8166059076252017192::1798654043::1798654063::1::::<><><>0<>0<>5901fee4428f814f34f451c19be36d40<>res://.godot/imported/Tower.png-637025b1a98c9e25618f4c080c93688a.ctex::
+::res://assets/spritesheets/buildings/tower/red/::1798654043
+Tower.png::CompressedTexture2D::185686351097020892::1798654043::1798654063::1::::<><><>0<>0<>34b18920bc67f62cfc17ee17e56c0a63<>res://.godot/imported/Tower.png-a3b88591583f55b5ad913bb93a9be452.ctex::
+::res://assets/spritesheets/buildings/tower/yellow/::1798654043
+Tower.png::CompressedTexture2D::8331287899167087643::1798654043::1798654063::1::::<><><>0<>0<>de571ed78d55afeec20a53bec59c79a6<>res://.godot/imported/Tower.png-2e4a3702a2ea04266c349f18d3f4b771.ctex::
+::res://assets/spritesheets/characters/::1798621539
+::res://assets/spritesheets/characters/archer/::1798621528
+::res://assets/spritesheets/characters/archer/black/::1798654040
+Archer_Idle.png::CompressedTexture2D::6313952016958871537::1798654040::1798654063::1::::<><><>0<>0<>aa6e77e90ddd68489a49fb36246cb9cd<>res://.godot/imported/Archer_Idle.png-b55e3d49480a66735ea0ff4c01175ead.ctex::
+Archer_Run.png::CompressedTexture2D::2530247577360229606::1798654040::1798654063::1::::<><><>0<>0<>3b0d4e776b1257b77ab4081e7d7401bd<>res://.godot/imported/Archer_Run.png-9b6a90af9777444c48901c5b68877cc4.ctex::
+Archer_Shoot.png::CompressedTexture2D::8470312151234919644::1798654040::1798654063::1::::<><><>0<>0<>7e23121b52484f7f7edeb21a04f30a7d<>res://.godot/imported/Archer_Shoot.png-ef8335241b8d7c56e3676c0288b2f712.ctex::
+Arrow.png::CompressedTexture2D::7286533647905253622::1798654040::1798654063::1::::<><><>0<>0<>0c6d0f8548d1dc8f7b7a3f1bb2403962<>res://.godot/imported/Arrow.png-342929c084fc607b434198f9b63e591b.ctex::
+::res://assets/spritesheets/characters/archer/blue/::1798654040
+Archer_Idle.png::CompressedTexture2D::7830336053716423207::1798654040::1798654063::1::::<><><>0<>0<>092b8cce32aa044cdb3298d60feec081<>res://.godot/imported/Archer_Idle.png-92b269010621b1824a54e5ad0ba8532d.ctex::
+Archer_Run.png::CompressedTexture2D::61118175489255045::1798654040::1798654063::1::::<><><>0<>0<>3a2dd92e3da7bd42b40aef445e16a0d8<>res://.godot/imported/Archer_Run.png-1a600624decc1efd66095993d095fa95.ctex::
+Archer_Shoot.png::CompressedTexture2D::7927850245488229079::1798654040::1798654063::1::::<><><>0<>0<>bc507091ad9292fbb1eb3fa3696012cf<>res://.godot/imported/Archer_Shoot.png-5eec8b5993208dce3b3125709147470b.ctex::
+Arrow.png::CompressedTexture2D::4464776763069336046::1798654040::1798654063::1::::<><><>0<>0<>4e58960b67fe1dc962a0586345bf7314<>res://.godot/imported/Arrow.png-67c7e4a63b60aab0165c3cd3169f8466.ctex::
+::res://assets/spritesheets/characters/archer/purple/::1798654040
+Archer_Idle.png::CompressedTexture2D::1638388112566814275::1798654040::1798654063::1::::<><><>0<>0<>86668f6af02db0e01cdf01006fd60066<>res://.godot/imported/Archer_Idle.png-05f0b7be4c973dab2f813d50fda96333.ctex::
+Archer_Run.png::CompressedTexture2D::1750848582907042875::1798654040::1798654063::1::::<><><>0<>0<>57d61793d1544498219959a8db6fc1a6<>res://.godot/imported/Archer_Run.png-4ad9cb1e590bde45f9100faa8b3b62be.ctex::
+Archer_Shoot.png::CompressedTexture2D::1352278996433647136::1798654040::1798654063::1::::<><><>0<>0<>4d0f571bcb43ffb53339ad479624a4ee<>res://.godot/imported/Archer_Shoot.png-83a212ad368ec8072b18bd04857de919.ctex::
+Arrow.png::CompressedTexture2D::6199771776432886701::1798654040::1798654063::1::::<><><>0<>0<>a10da5001006e4a7b1405b091b179eec<>res://.godot/imported/Arrow.png-2ea4400f390c2eb4907ecbd4a55cf20c.ctex::
+::res://assets/spritesheets/characters/archer/red/::1798654040
+Archer_Idle.png::CompressedTexture2D::2213474176055909231::1798654040::1798654063::1::::<><><>0<>0<>4015350b5e531c5cf2dcb7344dfb483e<>res://.godot/imported/Archer_Idle.png-9d8518e06809863acac6012bcb88bc66.ctex::
+Archer_Run.png::CompressedTexture2D::3938559221095567059::1798654040::1798654063::1::::<><><>0<>0<>571732b7b9757a397f932790aff90d72<>res://.godot/imported/Archer_Run.png-472005c5297bf04e21dbf860b5c50295.ctex::
+Archer_Shoot.png::CompressedTexture2D::3263692126048777992::1798654040::1798654063::1::::<><><>0<>0<>6368bb0d9e773a57cb5eaa864a286781<>res://.godot/imported/Archer_Shoot.png-3e4b6b5e3fac97ccb29bc78e2759e9ee.ctex::
+Arrow.png::CompressedTexture2D::2551020667267497118::1798654040::1798654063::1::::<><><>0<>0<>f86ad50b2f315a590aaeebbe3f77acff<>res://.godot/imported/Arrow.png-f82ca09ef1110f9f51a767d32259a762.ctex::
+::res://assets/spritesheets/characters/archer/yellow/::1798654040
+Archer_Idle.png::CompressedTexture2D::5436083886871011235::1798654040::1798654063::1::::<><><>0<>0<>5862d305ad88a91907d27e602adb1667<>res://.godot/imported/Archer_Idle.png-9c44ac7926da8135da1af3edf9b78fc2.ctex::
+Archer_Run.png::CompressedTexture2D::673424135025035839::1798654040::1798654063::1::::<><><>0<>0<>f900170d6192f48e2729d3af3f76846a<>res://.godot/imported/Archer_Run.png-9faf4728321a980a6b2a841753971186.ctex::
+Archer_Shoot.png::CompressedTexture2D::3848322751146251909::1798654040::1798654063::1::::<><><>0<>0<>bb78d2b9bdb45f8853a071625b408f8e<>res://.godot/imported/Archer_Shoot.png-399c59e2e96da3e21bf515ff98eba00b.ctex::
+Arrow.png::CompressedTexture2D::3676243468683511495::1798654040::1798654063::1::::<><><>0<>0<>9b6884f3c41dced0859d7e559a5b7022<>res://.godot/imported/Arrow.png-b9afee2f42b635ca736a684cccbc791d.ctex::
+::res://assets/spritesheets/characters/enemies/::1798621528
+::res://assets/spritesheets/characters/enemies/organized/::1798654039
+Elf_Spritesheet.png::CompressedTexture2D::8042765161563399188::1798654039::1798654063::1::::<><><>0<>0<>c0198d50be2e584d34865244cc553c86<>res://.godot/imported/Elf_Spritesheet.png-9601c26e7accbce8e0d9077fbc873d3c.ctex::
+Goblin_Archer_Spritesheet.png::CompressedTexture2D::269814613757213440::1798654039::1798654063::1::::<><><>0<>0<>4a65ff067561105024d6b5eaab91dd97<>res://.godot/imported/Goblin_Archer_Spritesheet.png-bc50d36033abe9995b1719a126492405.ctex::
+Goblin_Warrior_Spritesheet.png::CompressedTexture2D::2470949183545441457::1798654039::1798654063::1::::<><><>0<>0<>780aef3b1f31cce35ce6b744dcd8a31d<>res://.godot/imported/Goblin_Warrior_Spritesheet.png-dc5338f25492b324a497284dbdc0f872.ctex::
+Orc_Spritesheet.png::CompressedTexture2D::6807154255497058168::1798654039::1798654063::1::::<><><>0<>0<>a4e6eced42ac29dee6db51807c0dfd9e<>res://.godot/imported/Orc_Spritesheet.png-0ac7bcf6d0647e2ff623f574aadbd626.ctex::
+Slime_Down_Spritesheet.png::CompressedTexture2D::2480847612247044164::1798654039::1798654063::1::::<><><>0<>0<>4b1ba36a42b2cda2bbb4dcfc9c7cc322<>res://.godot/imported/Slime_Down_Spritesheet.png-052588934183ca7b8354c933cf1f26a5.ctex::
+Slime_Right_Spritesheet.png::CompressedTexture2D::6139075810810964362::1798654039::1798654064::1::::<><><>0<>0<>ab16e77df03dccdb37fb688caf6e16d9<>res://.godot/imported/Slime_Right_Spritesheet.png-e0f927b156e18a561bee14143e65017b.ctex::
+Slime_Up_Spritesheet.png::CompressedTexture2D::922686803802990726::1798654039::1798654064::1::::<><><>0<>0<>2e1e4294df8dd3dba5faa0cc893373ea<>res://.godot/imported/Slime_Up_Spritesheet.png-e75bfd1c9c068e9655bdc56ef821d8e0.ctex::
+Volcanic_Dragon_Boss.png::CompressedTexture2D::3199324519856588501::1798654039::1798654064::1::::<><><>0<>0<>3275281d8f95607a051617cc69cf150a<>res://.godot/imported/Volcanic_Dragon_Boss.png-8f0b31a4eddf9c043534a737feedb05f.ctex::
+::res://assets/spritesheets/characters/enemies/organized/ElementalDragons/::1798654040
+Aurum.png::CompressedTexture2D::7761028638990337302::1798654039::1798654064::1::::<><><>0<>0<>d272df09d756453dfb68075397cc2fe7<>res://.godot/imported/Aurum.png-5981600da6b69980c2e66277042747b6.ctex::
+Ember.png::CompressedTexture2D::8229125695982424962::1798654040::1798654065::1::::<><><>0<>0<>73faa79769fe0209ca9403d0e9e41e52<>res://.godot/imported/Ember.png-a50871b9cc5be16ab287baa7794f9e0b.ctex::
+Ember_Ground.png::CompressedTexture2D::1583603267419526584::1798654039::1798654064::1::::<><><>0<>0<>95cd7394777d4084e931f57302eb2eec<>res://.godot/imported/Ember_Ground.png-4e866aba6c2a724355bda89c52c63812.ctex::
+Frost.png::CompressedTexture2D::5160110575071085569::1798654039::1798654065::1::::<><><>0<>0<>8b3ab52628f0de58acb6eb021d3e706c<>res://.godot/imported/Frost.png-4d1b867439b894014583e5393eb2489b.ctex::
+Storm.png::CompressedTexture2D::7218271356062970802::1798654040::1798654064::1::::<><><>0<>0<>625c7e34250870556a30fca9a4b2ece3<>res://.godot/imported/Storm.png-86bd6752e026f68a347d858ca1cbcda7.ctex::
+Thorn.png::CompressedTexture2D::9064875601464880863::1798654039::1798654065::1::::<><><>0<>0<>fc9a6b0017e83fa3cac329029b0fdbef<>res://.godot/imported/Thorn.png-bbbe0b3a92e9841d73ef8d2db3300061.ctex::
+Umbra.png::CompressedTexture2D::501764720861049969::1798654039::1798654065::1::::<><><>0<>0<>2bfea84c88df46d1c2f60180f50f4823<>res://.godot/imported/Umbra.png-bd4b96ab75dac9dafea7e0c634498821.ctex::
+::res://assets/spritesheets/characters/lancer/::1798621533
+::res://assets/spritesheets/characters/lancer/black/::1798654031
+Lancer_DownRight_Attack.png::CompressedTexture2D::7777143636158357455::1798654031::1798654064::1::::<><><>0<>0<>e7af587e5e7e376d885417ce7b976f4f<>res://.godot/imported/Lancer_DownRight_Attack.png-9d742f11d56c81b31f8e84d04e16d5f6.ctex::
+Lancer_DownRight_Defence.png::CompressedTexture2D::6037074476241638498::1798654031::1798654064::1::::<><><>0<>0<>1a31d650d032151190e4feba971d1b0a<>res://.godot/imported/Lancer_DownRight_Defence.png-f75ac20217c20eaace0962dff710bc42.ctex::
+Lancer_Down_Attack.png::CompressedTexture2D::5759713599158101612::1798654031::1798654064::1::::<><><>0<>0<>4d51b19f7d46abc2eba54a4c0489296d<>res://.godot/imported/Lancer_Down_Attack.png-480114b87389d55672d45c08544b1006.ctex::
+Lancer_Down_Defence.png::CompressedTexture2D::4824314956822375717::1798654031::1798654065::1::::<><><>0<>0<>65dcc055c7ecd5b39ef1c385d0ce1a01<>res://.godot/imported/Lancer_Down_Defence.png-d1545abe8f53eb580b50d9e3343a8644.ctex::
+Lancer_Idle.png::CompressedTexture2D::804364176272666686::1798654031::1798654065::1::::<><><>0<>0<>f95ebf10b42cb6142f16471c0be3f9ce<>res://.godot/imported/Lancer_Idle.png-dfd41d26130413f03c5b1a70ba42a877.ctex::
+Lancer_Right_Attack.png::CompressedTexture2D::1913738762535583189::1798654031::1798654065::1::::<><><>0<>0<>acf5c870929bf181ef893f0b5faf7629<>res://.godot/imported/Lancer_Right_Attack.png-f34b5e89c5d253770e3dcbd22731ba22.ctex::
+Lancer_Right_Defence.png::CompressedTexture2D::3241774787457433185::1798654031::1798654065::1::::<><><>0<>0<>ab2ae43c98f363f5a72e64f6f8fde8f9<>res://.godot/imported/Lancer_Right_Defence.png-9956b8b40f659ff1a29a6b5f13032570.ctex::
+Lancer_Run.png::CompressedTexture2D::8764487059619106630::1798654031::1798654063::1::::<><><>0<>0<>4bece39206782a4865da709c2a66a57b<>res://.godot/imported/Lancer_Run.png-904bba60298d5e6ac2228a7efcd31691.ctex::
+Lancer_UpRight_Attack.png::CompressedTexture2D::665444814589649044::1798654031::1798654063::1::::<><><>0<>0<>916ebdd1aed0da560764aac0f5834604<>res://.godot/imported/Lancer_UpRight_Attack.png-60018fd68c7a71a83c106749722b8897.ctex::
+Lancer_UpRight_Defence.png::CompressedTexture2D::5414940905371421779::1798654031::1798654063::1::::<><><>0<>0<>8109686e55add47bb789eb45f99afcbf<>res://.godot/imported/Lancer_UpRight_Defence.png-16097d562cb63af9ec1b6db3f59cd237.ctex::
+Lancer_Up_Attack.png::CompressedTexture2D::8692410151241413449::1798654031::1798654063::1::::<><><>0<>0<>58a3ce002cca15a71fab321dc2f3298d<>res://.godot/imported/Lancer_Up_Attack.png-fb9c89016965870df9a628080cba59f1.ctex::
+Lancer_Up_Defence.png::CompressedTexture2D::8731582057371898075::1798654031::1798654063::1::::<><><>0<>0<>ec035900de54d0c79e0b454b1565c026<>res://.godot/imported/Lancer_Up_Defence.png-00fa4277709b09268eae804e897aeceb.ctex::
+::res://assets/spritesheets/characters/lancer/blue/::1798654031
+Lancer_DownRight_Attack.png::CompressedTexture2D::5114938618539581570::1798654030::1798654063::1::::<><><>0<>0<>163f17d089aca4d0f0c4f5a447fbb9f4<>res://.godot/imported/Lancer_DownRight_Attack.png-7a7225543bdb4edf8d9ad7a97838d709.ctex::
+Lancer_DownRight_Defence.png::CompressedTexture2D::5378443172820238321::1798654031::1798654063::1::::<><><>0<>0<>8593f762cb56aecb4e9d0c80dbbd72bf<>res://.godot/imported/Lancer_DownRight_Defence.png-7cf350119c95148a9a6840ec93d6b015.ctex::
+Lancer_Down_Attack.png::CompressedTexture2D::1527842516811062552::1798654031::1798654063::1::::<><><>0<>0<>832832fe92ecf5c833694d28b7c08321<>res://.godot/imported/Lancer_Down_Attack.png-03ed310b8c327452268d45904f71cde5.ctex::
+Lancer_Down_Defence.png::CompressedTexture2D::3715516835280501813::1798654031::1798654063::1::::<><><>0<>0<>f75519469ce8e92439b98c4df4e61bc2<>res://.godot/imported/Lancer_Down_Defence.png-13c959a20f2814fa78f7e958e0bcc20e.ctex::
+Lancer_Idle.png::CompressedTexture2D::5615270764875358092::1798654031::1798654063::1::::<><><>0<>0<>f8390e102fe4f357d494beb1060211ae<>res://.godot/imported/Lancer_Idle.png-14829d0a6b75da1e4ae259bd1da8b21f.ctex::
+Lancer_Right_Attack.png::CompressedTexture2D::4279276814864454478::1798654031::1798654063::1::::<><><>0<>0<>0e55d55d77b0c1d162051e2096a59e02<>res://.godot/imported/Lancer_Right_Attack.png-9f5bd185821b21aeb3f8a7e645740c06.ctex::
+Lancer_Right_Defence.png::CompressedTexture2D::1938291555492215313::1798654031::1798654063::1::::<><><>0<>0<>431c7f2fe7bc7bcc80ef00d701f61f82<>res://.godot/imported/Lancer_Right_Defence.png-a0f40c8f5ffffa4990863a51c0946f70.ctex::
+Lancer_Run.png::CompressedTexture2D::4387480958192019022::1798654031::1798654063::1::::<><><>0<>0<>f21425fe101bf2f2c10f7fcf98ea97db<>res://.godot/imported/Lancer_Run.png-ef30b0824d1e8ab79f32c35a9a339856.ctex::
+Lancer_UpRight_Attack.png::CompressedTexture2D::1397290433496315505::1798654031::1798654063::1::::<><><>0<>0<>3b0e473aae44755233aef7b83d592586<>res://.godot/imported/Lancer_UpRight_Attack.png-ddc006914dde6255c7402692a70a7d18.ctex::
+Lancer_UpRight_Defence.png::CompressedTexture2D::2456869479415670206::1798654031::1798654063::1::::<><><>0<>0<>f9e9ba53c43536bb774cb3e9a6006046<>res://.godot/imported/Lancer_UpRight_Defence.png-f7ba9fda991264712b40f2a17b5187ae.ctex::
+Lancer_Up_Attack.png::CompressedTexture2D::6099255606482952742::1798654031::1798654063::1::::<><><>0<>0<>0b228a3cf5b4cd419c839e765a106324<>res://.godot/imported/Lancer_Up_Attack.png-98c40e08796ab8448292da595d4882ca.ctex::
+Lancer_Up_Defence.png::CompressedTexture2D::4327571361548531477::1798654031::1798654071::1::::<><><>0<>0<>d5dcb379c0eb7efb82c15c7947001332<>res://.godot/imported/Lancer_Up_Defence.png-c5e0e7910d9edde8f01b634adad35fa4.ctex::
+::res://assets/spritesheets/characters/lancer/purple/::1798654032
+Lancer_DownRight_Attack.png::CompressedTexture2D::5898272197806556463::1798654031::1798654071::1::::<><><>0<>0<>bc3c790c5440d65b039dcfd56a771c49<>res://.godot/imported/Lancer_DownRight_Attack.png-446c28a7405df01a7ffc03105ef9263f.ctex::
+Lancer_DownRight_Defence.png::CompressedTexture2D::1598934846878943035::1798654032::1798654071::1::::<><><>0<>0<>6c0612efbb22323db39e63141894764b<>res://.godot/imported/Lancer_DownRight_Defence.png-541d8818ef43e0115f993744efc85de9.ctex::
+Lancer_Down_Attack.png::CompressedTexture2D::8481387059314091957::1798654032::1798654071::1::::<><><>0<>0<>cf68dbbddd59cd7da83241fb3a5681f6<>res://.godot/imported/Lancer_Down_Attack.png-08b6a2ddcf3f2e181f99e31891cecd7b.ctex::
+Lancer_Down_Defence.png::CompressedTexture2D::5449492109077567925::1798654031::1798654071::1::::<><><>0<>0<>1300141bc8cd356c6857e9feff8d9b64<>res://.godot/imported/Lancer_Down_Defence.png-089e6e06b6d84cb649428a182d2ff88e.ctex::
+Lancer_Idle.png::CompressedTexture2D::7911378757178707136::1798654032::1798654071::1::::<><><>0<>0<>88014a536c60bcc89cca41a2a9729159<>res://.godot/imported/Lancer_Idle.png-5b7115032843d155d2670dcad0e5c772.ctex::
+Lancer_Right_Attack.png::CompressedTexture2D::2013674071851369426::1798654032::1798654071::1::::<><><>0<>0<>4f712ed0ad28ebb3a3177ac4799d9d7c<>res://.godot/imported/Lancer_Right_Attack.png-0cc110726cb3939de0c4a2f3ae7ee69f.ctex::
+Lancer_Right_Defence.png::CompressedTexture2D::4100672280559681638::1798654031::1798654071::1::::<><><>0<>0<>1d5f4e957afc4df59e3815d605198198<>res://.godot/imported/Lancer_Right_Defence.png-ddee8ec1edbea285e601bbddb73649f1.ctex::
+Lancer_Run.png::CompressedTexture2D::8532580671653799951::1798654031::1798654071::1::::<><><>0<>0<>ce9e9d4e4b546d60fc2d937be674a397<>res://.godot/imported/Lancer_Run.png-64721177d1dc8a129d3c6ae5f962a29c.ctex::
+Lancer_UpRight_Attack.png::CompressedTexture2D::5068742137008304372::1798654032::1798654071::1::::<><><>0<>0<>5db5747097105f33ddaa3389fb98791f<>res://.godot/imported/Lancer_UpRight_Attack.png-ae451a9124f9e3bbdec9661bde0f4b0a.ctex::
+Lancer_UpRight_Defence.png::CompressedTexture2D::6121985163559966388::1798654031::1798654071::1::::<><><>0<>0<>6347fd10477f18de500f9353b89217d2<>res://.godot/imported/Lancer_UpRight_Defence.png-8488754b102837c53b8998c39a6b858c.ctex::
+Lancer_Up_Attack.png::CompressedTexture2D::6407824907652594365::1798654032::1798654071::1::::<><><>0<>0<>e1aa9896bbfab1aa80e304991617704a<>res://.godot/imported/Lancer_Up_Attack.png-60ee949d229ad51205df96ec73c150d6.ctex::
+Lancer_Up_Defence.png::CompressedTexture2D::4098009249379803466::1798654031::1798654071::1::::<><><>0<>0<>50f66bdbc222918745ca7d1507e3ab2b<>res://.godot/imported/Lancer_Up_Defence.png-51872d0d762adbe4a01b240db7659beb.ctex::
+::res://assets/spritesheets/characters/lancer/red/::1798654032
+Lancer_DownRight_Attack.png::CompressedTexture2D::5860080155053933037::1798654032::1798654071::1::::<><><>0<>0<>6afff14ed4a8045886133cdac116f954<>res://.godot/imported/Lancer_DownRight_Attack.png-97c2aabc59b5e95f828f4e293277c129.ctex::
+Lancer_DownRight_Defence.png::CompressedTexture2D::5653417801696735086::1798654032::1798654071::1::::<><><>0<>0<>4cd0546cd7e9aa2d4977b3288bf5e6bb<>res://.godot/imported/Lancer_DownRight_Defence.png-d003df274f75bf261f957c6cf0ae8945.ctex::
+Lancer_Down_Attack.png::CompressedTexture2D::5874752007036083818::1798654032::1798654071::1::::<><><>0<>0<>45b0a765020aff3e6d4e8304b501d1eb<>res://.godot/imported/Lancer_Down_Attack.png-eda43d88792e9b1e50c1287caeb4985f.ctex::
+Lancer_Down_Defence.png::CompressedTexture2D::5005358306225695440::1798654032::1798654071::1::::<><><>0<>0<>112192577de138f62838a0fe22988938<>res://.godot/imported/Lancer_Down_Defence.png-d73378add56ca9fedef546d3e48d750a.ctex::
+Lancer_Idle.png::CompressedTexture2D::45017366616550788::1798654032::1798654071::1::::<><><>0<>0<>0e3af811820ae8aa81d986358cd390ac<>res://.godot/imported/Lancer_Idle.png-e896d3608cbcb193e72b305def0ad4f8.ctex::
+Lancer_Right_Attack.png::CompressedTexture2D::145993473608706802::1798654032::1798654071::1::::<><><>0<>0<>7c313f26901a1aca95f8d722ceb7eb88<>res://.godot/imported/Lancer_Right_Attack.png-7d25fca01869ce937cf4beb301c6cf85.ctex::
+Lancer_Right_Defence.png::CompressedTexture2D::6214472828520465513::1798654032::1798654071::1::::<><><>0<>0<>72ae858cb74ac1063ed461fa8a1945e8<>res://.godot/imported/Lancer_Right_Defence.png-05fc991745838339a0aa48fc70edd3df.ctex::
+Lancer_Run.png::CompressedTexture2D::5019429705007304275::1798654032::1798654071::1::::<><><>0<>0<>ad2a73d10ec22ff019632b6b0429fc11<>res://.godot/imported/Lancer_Run.png-6b1f0658631c804762bfda575c7cd961.ctex::
+Lancer_UpRight_Attack.png::CompressedTexture2D::1845180460087887586::1798654032::1798654071::1::::<><><>0<>0<>202a43082fdf0142bb07847a66d68644<>res://.godot/imported/Lancer_UpRight_Attack.png-e85e9c7332d5a977e7663d9819964beb.ctex::
+Lancer_UpRight_Defence.png::CompressedTexture2D::5469931699790115979::1798654032::1798654071::1::::<><><>0<>0<>833cdedb392e3a92ec26c214dcfd6d61<>res://.godot/imported/Lancer_UpRight_Defence.png-10357475b8d583277fff4fe110c13111.ctex::
+Lancer_Up_Attack.png::CompressedTexture2D::6876969574067015964::1798654032::1798654071::1::::<><><>0<>0<>5e0eb8df188233ffa1c87427750d798a<>res://.godot/imported/Lancer_Up_Attack.png-6369642c23b6ca41c4cb99bf614f22ee.ctex::
+Lancer_Up_Defence.png::CompressedTexture2D::4592507873654100582::1798654032::1798654071::1::::<><><>0<>0<>ad3c2ec026341b3538eb87ce729d4673<>res://.godot/imported/Lancer_Up_Defence.png-c26359b4cbcf6ba0e0f248291022e76e.ctex::
+::res://assets/spritesheets/characters/lancer/yellow/::1798654033
+Lancer_DownRight_Attack.png::CompressedTexture2D::8231198621298103713::1798654032::1798654071::1::::<><><>0<>0<>22ec7649536cfa3f75c33c79c20f26e1<>res://.godot/imported/Lancer_DownRight_Attack.png-822e604804d1d95a61c5208142abfdc2.ctex::
+Lancer_DownRight_Defence.png::CompressedTexture2D::7747584719535682538::1798654033::1798654071::1::::<><><>0<>0<>64544288ee1be9c4a3ee4134e702f0de<>res://.godot/imported/Lancer_DownRight_Defence.png-877ffea9d0b586a027dd2cc7b9c1dc24.ctex::
+Lancer_Down_Attack.png::CompressedTexture2D::5057345478329294758::1798654032::1798654071::1::::<><><>0<>0<>548d0b8dce6c48a2c2682808844c5eda<>res://.godot/imported/Lancer_Down_Attack.png-c5669c783ea804a108247980c6ef3e07.ctex::
+Lancer_Down_Defence.png::CompressedTexture2D::2407205672854697178::1798654032::1798654071::1::::<><><>0<>0<>a8f6fa2cee5a4a6952210e15b5aaedc1<>res://.godot/imported/Lancer_Down_Defence.png-443fc685afebef74aaf24b8a38ac7e10.ctex::
+Lancer_Idle.png::CompressedTexture2D::1183708135529232764::1798654033::1798654071::1::::<><><>0<>0<>abb3e7e7f26386729c280611d9d81d67<>res://.godot/imported/Lancer_Idle.png-ace8db884d01791b473a48217b7894bf.ctex::
+Lancer_Right_Attack.png::CompressedTexture2D::7533529736769326114::1798654033::1798654071::1::::<><><>0<>0<>8779134c5a38f4dacc67802ea922c843<>res://.godot/imported/Lancer_Right_Attack.png-289451a75e2c3ef7df195de25194df57.ctex::
+Lancer_Right_Defence.png::CompressedTexture2D::5646733418393004432::1798654032::1798654071::1::::<><><>0<>0<>cc9850dac150f07e17f9cb3a0a3b4ad3<>res://.godot/imported/Lancer_Right_Defence.png-c5d83104e67218cd2c3753a46dbe8e4d.ctex::
+Lancer_Run.png::CompressedTexture2D::815295809923249505::1798654032::1798654071::1::::<><><>0<>0<>12acace3ad43f88d763b9fa8adaef576<>res://.godot/imported/Lancer_Run.png-8aaa4385d65541a5c26f5144f3350137.ctex::
+Lancer_UpRight_Attack.png::CompressedTexture2D::6120971823219519760::1798654033::1798654071::1::::<><><>0<>0<>a12cd7ffd4cdfd5521e11e521a3642a2<>res://.godot/imported/Lancer_UpRight_Attack.png-e5d0c4d0d0a9cc4116031f3d6fdd475e.ctex::
+Lancer_UpRight_Defence.png::CompressedTexture2D::2791450259370515295::1798654032::1798654071::1::::<><><>0<>0<>b0c4f56610e278c99d0d173d3fd4d261<>res://.godot/imported/Lancer_UpRight_Defence.png-a3ab6dc57e3268212633da36617930dd.ctex::
+Lancer_Up_Attack.png::CompressedTexture2D::6684528149058926744::1798654032::1798654071::1::::<><><>0<>0<>fcd72aef3a87600b418ff2da8c34542f<>res://.godot/imported/Lancer_Up_Attack.png-c9cb09a4518130ce1cf53f1e02333299.ctex::
+Lancer_Up_Defence.png::CompressedTexture2D::2419632371497455194::1798654032::1798654071::1::::<><><>0<>0<>949a21f183112ee8543c7f1b472eb7f0<>res://.godot/imported/Lancer_Up_Defence.png-93d736d9a30b2a839d6f373d3b409fe0.ctex::
+::res://assets/spritesheets/characters/monk/::1798621535
+::res://assets/spritesheets/characters/monk/black/::1798654030
+Heal.png::CompressedTexture2D::4634825018871845731::1798654030::1798654071::1::::<><><>0<>0<>7b97e58a91e0b8370e3c2cf8b0abb786<>res://.godot/imported/Heal.png-2e5d148f51b819a97dabb3b470f91467.ctex::
+Heal_Effect.png::CompressedTexture2D::6210669204609687441::1798654030::1798654071::1::::<><><>0<>0<>bfc8919a808cdb56c38fc5d8fbf89213<>res://.godot/imported/Heal_Effect.png-178db7ffe8441f580b6bc999a3f7ee8f.ctex::
+Idle.png::CompressedTexture2D::9017365648174127211::1798654030::1798654071::1::::<><><>0<>0<>79251bb9882a99ea18cb7ecb80da5eb0<>res://.godot/imported/Idle.png-39c15a46c975d5425b8799a33dfde4d5.ctex::
+Run.png::CompressedTexture2D::3976269070580635481::1798654030::1798654071::1::::<><><>0<>0<>86c11d41b252a40794607684982dd85f<>res://.godot/imported/Run.png-a693857b38e8a62e5abd0893cf009cf4.ctex::
+::res://assets/spritesheets/characters/monk/blue/::1798654030
+Heal.png::CompressedTexture2D::5291931381262451498::1798654030::1798654071::1::::<><><>0<>0<>1dc8d54eaf0d57089dbbe223d8dc9710<>res://.godot/imported/Heal.png-a2d27d66dee510bbb952723b0bb4ca3c.ctex::
+Heal_Effect.png::CompressedTexture2D::8015868727107303332::1798654029::1798654072::1::::<><><>0<>0<>2c098a244c2fa3c505b94424f0c58b07<>res://.godot/imported/Heal_Effect.png-8a585186fc0ed9a8c20f7614526536ac.ctex::
+Idle.png::CompressedTexture2D::7875718226281911581::1798654029::1798654071::1::::<><><>0<>0<>05687b5f803ae99d9a6618a0fbbe67be<>res://.godot/imported/Idle.png-bdaada74f47118c9f039348e436e8249.ctex::
+Run.png::CompressedTexture2D::2043949392467024366::1798654030::1798654071::1::::<><><>0<>0<>5fd3b48d6c4007c6f9e7775666f519f2<>res://.godot/imported/Run.png-ca6fdee740de68a4b391bc58e2ee2fe9.ctex::
+::res://assets/spritesheets/characters/monk/purple/::1798654030
+Heal.png::CompressedTexture2D::8455301702616132666::1798654030::1798654072::1::::<><><>0<>0<>c1a493d871d54ad38ac216351c7ad5fe<>res://.godot/imported/Heal.png-5a5ad0ebb326b11313d5fbb0848e0fc2.ctex::
+Heal_Effect.png::CompressedTexture2D::8462434582579771244::1798654030::1798654072::1::::<><><>0<>0<>1f53a6f1e219f19da24afd4c582613ba<>res://.godot/imported/Heal_Effect.png-be75f5bff97137be3ae33567a80ce7fc.ctex::
+Idle.png::CompressedTexture2D::4155296901139136902::1798654030::1798654072::1::::<><><>0<>0<>26e1d68fe810b99854103b359d216066<>res://.godot/imported/Idle.png-61b960a2b229e4ac4a17fc6c7fe08e99.ctex::
+Run.png::CompressedTexture2D::6912501625455579191::1798654030::1798654072::1::::<><><>0<>0<>00cf280e1b540f0a34a3ace4cb03cc53<>res://.godot/imported/Run.png-6cfee95b232b37ec492a9a95010e572b.ctex::
+::res://assets/spritesheets/characters/monk/red/::1798654030
+Heal.png::CompressedTexture2D::6292716271841144953::1798654030::1798654072::1::::<><><>0<>0<>b2d848918fe050dc73a02653f0c6a872<>res://.godot/imported/Heal.png-d9bcd81d2adfd0bb6da78f645e4b291d.ctex::
+Heal_Effect.png::CompressedTexture2D::7891075801733353244::1798654030::1798654071::1::::<><><>0<>0<>7edb02c2bc4b7a084c82945d1f98297e<>res://.godot/imported/Heal_Effect.png-b96245477492acd3e34add5ffd89db55.ctex::
+Idle.png::CompressedTexture2D::6954088328614510089::1798654030::1798654071::1::::<><><>0<>0<>601a72a00c73fd83cf85cb39e1565419<>res://.godot/imported/Idle.png-89c68d9bd21854b4e59e0fefe8448372.ctex::
+Run.png::CompressedTexture2D::903474494169230822::1798654030::1798654071::1::::<><><>0<>0<>c408f43c99545c9c5b4dd537fd2b8239<>res://.godot/imported/Run.png-a72c960f2d1a81d9b8420e62ca880efe.ctex::
+::res://assets/spritesheets/characters/monk/yellow/::1798654030
+Heal.png::CompressedTexture2D::7241342631956088218::1798654030::1798654071::1::::<><><>0<>0<>871aa16976a8e5212364cff411faf130<>res://.godot/imported/Heal.png-d174a190b80545e08c14ff5c191152ab.ctex::
+Heal_Effect.png::CompressedTexture2D::5372655995228366178::1798654030::1798654071::1::::<><><>0<>0<>a2715da166ff09c5737d72a6fe0e70cd<>res://.godot/imported/Heal_Effect.png-89b5736a66b37bf2405290b0f0702f0f.ctex::
+Idle.png::CompressedTexture2D::895915138291886886::1798654030::1798654071::1::::<><><>0<>0<>781331376aac70f584f54e04374ff4cd<>res://.godot/imported/Idle.png-eb3374c11c77019f2fbb7764fc8eb886.ctex::
+Run.png::CompressedTexture2D::8259024101547654563::1798654030::1798654071::1::::<><><>0<>0<>a580940d387c2414d6d8b5a7e61fdca8<>res://.godot/imported/Run.png-b4e2b1918f8613f2f61eb1a1b56c812b.ctex::
+::res://assets/spritesheets/characters/npcs/::1798654029
+King.png::CompressedTexture2D::7858021998074582196::1798654029::1798654071::1::::<><><>0<>0<>ee799c2026365496437d61eacf21809c<>res://.godot/imported/King.png-54ab843a1478d298a8ddd6e5dbcd7447.ctex::
+King_Animations.png::CompressedTexture2D::4316448276216802072::1798654029::1798654071::1::::<><><>0<>0<>9e0a2f27a805c9029cf237c8152fd6d7<>res://.godot/imported/King_Animations.png-781b1bf44165d96c15595f938041a921.ctex::
+Princess.png::CompressedTexture2D::267835688440236347::1798654029::1798654071::1::::<><><>0<>0<>d90d2a513ff348c44c2638701c7b3504<>res://.godot/imported/Princess.png-6a9dcea7f06578afe08db3672efd593f.ctex::
+Princess_Animations.png::CompressedTexture2D::2465975514353995029::1798654029::1798654071::1::::<><><>0<>0<>8a5212bb5fdd7504340c24900c68f346<>res://.godot/imported/Princess_Animations.png-98d7f1ece3ffbf4a0f80e0ce980a57b0.ctex::
+VillagerChild.png::CompressedTexture2D::4277744850638261563::1798654029::1798654071::1::::<><><>0<>0<>29117e870e7fe451f75c3e6d28838ef5<>res://.godot/imported/VillagerChild.png-d06fbb744d851121781cd74fcc2fc0f1.ctex::
+VillagerChild_Animations.png::CompressedTexture2D::2542781212953022426::1798654029::1798654071::1::::<><><>0<>0<>415c23b2789184f99618cce06cd30d7d<>res://.godot/imported/VillagerChild_Animations.png-b6266bbfe30d68b33abe6ad385319313.ctex::
+VillagerMan.png::CompressedTexture2D::2397782705052359482::1798654029::1798654071::1::::<><><>0<>0<>8b994e8363f1617ad9f60bb34f1568c5<>res://.godot/imported/VillagerMan.png-ee74123dd36448dd425da2566465d0c8.ctex::
+VillagerMan_Animations.png::CompressedTexture2D::3946563463413288365::1798654029::1798654071::1::::<><><>0<>0<>0123da32343afb5470a528e6e0f370a6<>res://.godot/imported/VillagerMan_Animations.png-c7dcc598a4adcdf48250dc7f976474c3.ctex::
+VillagerWoman.png::CompressedTexture2D::3286379300688173803::1798654029::1798654071::1::::<><><>0<>0<>723bf39c6b65f2865f2d23f88be48904<>res://.godot/imported/VillagerWoman.png-193835d47e4eb79003cde64bd2fb8f41.ctex::
+VillagerWoman_Animations.png::CompressedTexture2D::4351492226747479446::1798654029::1798654070::1::::<><><>0<>0<>009106ad9d58dd67b355da7a3024f4d3<>res://.godot/imported/VillagerWoman_Animations.png-40dd38150ca9e18ecf333935892cf66b.ctex::
+::res://assets/spritesheets/characters/royal_blue/::1798654030
+Armoured_Swordsman_Blue_Spritesheet_v2.png::CompressedTexture2D::331803517143759408::1798654030::1798654070::1::::<><><>0<>0<>0cf9483d54c9d463ef78b0f43eff0439<>res://.godot/imported/Armoured_Swordsman_Blue_Spritesheet_v2.png-2adcf2a71169792184b193570d404d47.ctex::
+Axe_Warrior_Blue_Spritesheet_v2.png::CompressedTexture2D::1972985800921382035::1798654030::1798654070::1::::<><><>0<>0<>82bf094deb5c8437bc703baf0f1d56b0<>res://.godot/imported/Axe_Warrior_Blue_Spritesheet_v2.png-0272a4ce5cc6e35343a3e95bd214cb7e.ctex::
+King_Blue_Spritesheet_v2.png::CompressedTexture2D::7076347196660196406::1798654030::1798654070::1::::<><><>0<>0<>6649a8b502a9d67e58fab751804ebf86<>res://.godot/imported/King_Blue_Spritesheet_v2.png-49053cf627c964de036093250c6dad2d.ctex::
+Mounted_Knight_Blue_Spritesheet_v2.png::CompressedTexture2D::4444407341608440284::1798654030::1798654070::1::::<><><>0<>0<>01c21930541022c1f816b7c15195db69<>res://.godot/imported/Mounted_Knight_Blue_Spritesheet_v2.png-e541cd7330bada331cbd18dcc6990c01.ctex::
+Siege_Cart_Blue_Spritesheet_v2.png::CompressedTexture2D::3167443982993102604::1798654030::1798654070::1::::<><><>0<>0<>7d4279122918a8bd45e1214dc52da3d5<>res://.godot/imported/Siege_Cart_Blue_Spritesheet_v2.png-d332f3e023bffa10a479acfb42b5c95f.ctex::
+::res://assets/spritesheets/characters/warrior/::1798621539
+::res://assets/spritesheets/characters/warrior/black/::1798654037
+Warrior_Attack1.png::CompressedTexture2D::4758976949658401143::1798654037::1798654070::1::::<><><>0<>0<>57c8307d1a5d3cfff0a807709e2784a3<>res://.godot/imported/Warrior_Attack1.png-ba35b03ba8fd4140b1b6db0d804c3fb3.ctex::
+Warrior_Attack2.png::CompressedTexture2D::7014858296195949243::1798654037::1798654070::1::::<><><>0<>0<>02a2a8f8f103f158953821ab1b3b1c35<>res://.godot/imported/Warrior_Attack2.png-c0ff6fe197fb4aad6d37172c8ceaf65e.ctex::
+Warrior_Guard.png::CompressedTexture2D::2990414720212851694::1798654037::1798654070::1::::<><><>0<>0<>63ebc32b18313532e24f2602fe6e2cb2<>res://.godot/imported/Warrior_Guard.png-ed32025816409f4581ce64a9e440593e.ctex::
+Warrior_Idle.png::CompressedTexture2D::3985205340091010380::1798654037::1798654070::1::::<><><>0<>0<>4a278d8b1103a212767ffbe05a5a3fa0<>res://.godot/imported/Warrior_Idle.png-80d6cbcef66a914b326d7246d3a4632c.ctex::
+Warrior_Run.png::CompressedTexture2D::3375239426067894483::1798654037::1798654070::1::::<><><>0<>0<>eade2eeaf95366dfe73a1f3667b3ba05<>res://.godot/imported/Warrior_Run.png-61bc741164914ba97712cea550cf6270.ctex::
+::res://assets/spritesheets/characters/warrior/black/archer/::1798621538
+::res://assets/spritesheets/characters/warrior/black/archer/black/::1798654038
+Archer_Idle.png::CompressedTexture2D::7349533837303173176::1798654037::1798654070::1::::<><><>0<>0<>465aea2cd07c10b5a982ca0e34274890<>res://.godot/imported/Archer_Idle.png-fea9a649655d8378cf6fe70f0c41fd67.ctex::
+Archer_Run.png::CompressedTexture2D::5142314372144800448::1798654037::1798654070::1::::<><><>0<>0<>9403f4d43cc8be2ffab0d9b17117d2dc<>res://.godot/imported/Archer_Run.png-8a9935c32a2fe20b3a13fc25e9daa35d.ctex::
+Archer_Shoot.png::CompressedTexture2D::6564274876499593521::1798654037::1798654070::1::::<><><>0<>0<>819c4c5d1b7d03e621a9ea32d3e91ba8<>res://.godot/imported/Archer_Shoot.png-a967a73b8e2e1566bea526b31d437c72.ctex::
+Arrow.png::CompressedTexture2D::1047234333522668954::1798654037::1798654070::1::::<><><>0<>0<>046bde8e2ceb63334018fbb8e3e632d7<>res://.godot/imported/Arrow.png-243a6fa288af8bda34573b7459c33063.ctex::
+::res://assets/spritesheets/characters/warrior/black/archer/blue/::1798654037
+Archer_Idle.png::CompressedTexture2D::7478944386000474015::1798654037::1798654070::1::::<><><>0<>0<>5a3e28eed046b8d4ff927d4195855bbb<>res://.godot/imported/Archer_Idle.png-082256a579b99c615aa9a6bc3b5971b9.ctex::
+Archer_Run.png::CompressedTexture2D::8158155717573727670::1798654037::1798654070::1::::<><><>0<>0<>d93fd3156413c4910683317ff52ce337<>res://.godot/imported/Archer_Run.png-bdacae87d370b263734cb6abf9de2c0d.ctex::
+Archer_Shoot.png::CompressedTexture2D::4442912493672213000::1798654037::1798654069::1::::<><><>0<>0<>cd5025312ce277c64d19043fe3010766<>res://.godot/imported/Archer_Shoot.png-74b635e8164f15b3634004a6f8670689.ctex::
+Arrow.png::CompressedTexture2D::8357825247384874524::1798654037::1798654069::1::::<><><>0<>0<>d297c602205a9c3703bef02797600ae6<>res://.godot/imported/Arrow.png-ceb0d209d821db16a945710f603267bf.ctex::
+::res://assets/spritesheets/characters/warrior/black/archer/purple/::1798654038
+Archer_Idle.png::CompressedTexture2D::8466918431515989283::1798654038::1798654069::1::::<><><>0<>0<>7c98c4b679a19888c9ac9cf4ec4f5af8<>res://.godot/imported/Archer_Idle.png-a386be1f6e51c00424d4c48f18102a1d.ctex::
+Archer_Run.png::CompressedTexture2D::928004460677150657::1798654038::1798654069::1::::<><><>0<>0<>7047dc6de9a22afb258217c8ae98d84e<>res://.godot/imported/Archer_Run.png-9d9963db8b7f6537c19949b11680b962.ctex::
+Archer_Shoot.png::CompressedTexture2D::543922996029540422::1798654038::1798654069::1::::<><><>0<>0<>9fd1d42d031ddc7d38ddf0c1ac342b10<>res://.godot/imported/Archer_Shoot.png-278534e76593049248ea975008d3e259.ctex::
+Arrow.png::CompressedTexture2D::5872721493174034943::1798654038::1798654069::1::::<><><>0<>0<>6e32ac3e74cd91879db72fbb55f20175<>res://.godot/imported/Arrow.png-01ea3e1140760407d57375d0b54c114f.ctex::
+::res://assets/spritesheets/characters/warrior/black/archer/red/::1798654038
+Archer_Idle.png::CompressedTexture2D::8755606293670333738::1798654038::1798654069::1::::<><><>0<>0<>4fbf361644da2ea43b2645d3894655fd<>res://.godot/imported/Archer_Idle.png-3d1911619981c001349ab9a2e2746a62.ctex::
+Archer_Run.png::CompressedTexture2D::7606870755934781999::1798654038::1798654069::1::::<><><>0<>0<>c444786fc185ce1bc01af3e0595c0471<>res://.godot/imported/Archer_Run.png-0844e68363ea9ccf3736082e348e6b22.ctex::
+Archer_Shoot.png::CompressedTexture2D::7090348815921530430::1798654038::1798654069::1::::<><><>0<>0<>f3aba20f129729315fb8a900fd0d9cb5<>res://.godot/imported/Archer_Shoot.png-ee66a9f061c7c77f38be6761e56e823c.ctex::
+Arrow.png::CompressedTexture2D::2245770886533663806::1798654038::1798654069::1::::<><><>0<>0<>766e1cb21eac89e2095994a71f52f2ac<>res://.godot/imported/Arrow.png-c6e4a493679282d4fdda123a90fca411.ctex::
+::res://assets/spritesheets/characters/warrior/black/archer/yellow/::1798654038
+Archer_Idle.png::CompressedTexture2D::33522889588734631::1798654038::1798654069::1::::<><><>0<>0<>a209c7c3419f02ee4c1cedfda6585bfd<>res://.godot/imported/Archer_Idle.png-427b5e4a8c0712ed13041374f1add6db.ctex::
+Archer_Run.png::CompressedTexture2D::3736992536290988714::1798654038::1798654069::1::::<><><>0<>0<>0e77b4d8be9f75a538dd8405dac500e7<>res://.godot/imported/Archer_Run.png-7cf226c1fcd74b3bc6fc4472203dbf6c.ctex::
+Archer_Shoot.png::CompressedTexture2D::981142757333298690::1798654038::1798654069::1::::<><><>0<>0<>fabad84a926425be377c233992fcde64<>res://.godot/imported/Archer_Shoot.png-fc308a02ad0e1ec57b3d8cc8a1b682c9.ctex::
+Arrow.png::CompressedTexture2D::2276648755941109145::1798654038::1798654069::1::::<><><>0<>0<>8e0b54f60540267a7bfaf6fbffa32f5f<>res://.godot/imported/Arrow.png-b707792e631191a49cf9a956b62e290c.ctex::
+::res://assets/spritesheets/characters/warrior/blue/::1798654037
+Warrior_Attack1.png::CompressedTexture2D::8351958503546555395::1798654037::1798654069::1::::<><><>0<>0<>ff924fcb30e8f7d9c3499acee87af0d7<>res://.godot/imported/Warrior_Attack1.png-815e61f2afe495634eafff10d92214f1.ctex::
+Warrior_Attack2.png::CompressedTexture2D::7884543916203396948::1798654037::1798654069::1::::<><><>0<>0<>c6eb5de416da265f8bd57e530c82cbbf<>res://.godot/imported/Warrior_Attack2.png-1261a4b3bb3981df9e979c828604d6d5.ctex::
+Warrior_Guard.png::CompressedTexture2D::37140965756854227::1798654037::1798654070::1::::<><><>0<>0<>fe41e1e97d1834bf3931f26d4cf202e5<>res://.godot/imported/Warrior_Guard.png-31bfcbd16c202ca28542f852b9140bc1.ctex::
+Warrior_Idle.png::CompressedTexture2D::6949389119522650159::1798654037::1798654070::1::::<><><>0<>0<>9158f90869eddc05c5aee70b4e97aa0a<>res://.godot/imported/Warrior_Idle.png-940556b3ff3590772c92efdd1adde586.ctex::
+Warrior_Run.png::CompressedTexture2D::7861826645069640844::1798654037::1798654070::1::::<><><>0<>0<>5c753e8789682d8d47520ca2a5c1e089<>res://.godot/imported/Warrior_Run.png-e558003e3f6f5bc835f5109258927afd.ctex::
+::res://assets/spritesheets/characters/warrior/purple/::1798654038
+Warrior_Attack1.png::CompressedTexture2D::6193607627224905684::1798654038::1798654070::1::::<><><>0<>0<>4ad081a67c045242c05cf37124be74d3<>res://.godot/imported/Warrior_Attack1.png-7fea382a48e23b5162f83769e95cf588.ctex::
+Warrior_Attack2.png::CompressedTexture2D::3533819709741782090::1798654038::1798654070::1::::<><><>0<>0<>50982ce62bf00d2e07aaf9bcdfcb08e3<>res://.godot/imported/Warrior_Attack2.png-e1eab0d2252dcdbb1e5c74f1dbcf4d94.ctex::
+Warrior_Guard.png::CompressedTexture2D::8079705560558576328::1798654038::1798654070::1::::<><><>0<>0<>b958d013ae517fbbcea917cad4f271f8<>res://.godot/imported/Warrior_Guard.png-8450ed6b9ccaf97f441201ebc37dd19e.ctex::
+Warrior_Idle.png::CompressedTexture2D::3399730057482796783::1798654038::1798654070::1::::<><><>0<>0<>0240eff972385498d41d8b06e012a9f1<>res://.godot/imported/Warrior_Idle.png-2f901238dc79f21a7d8a60ca4fd0ea30.ctex::
+Warrior_Run.png::CompressedTexture2D::1625860538817408152::1798654038::1798654070::1::::<><><>0<>0<>17aa6837bebd73be4c8570fbe106dec3<>res://.godot/imported/Warrior_Run.png-3abcf82cc3d5ba1124e7bcc13373aa91.ctex::
+::res://assets/spritesheets/characters/warrior/red/::1798654038
+Warrior_Attack1.png::CompressedTexture2D::163753648339557652::1798654038::1798654070::1::::<><><>0<>0<>120c5f846d4eba5193a3f96ef3a51645<>res://.godot/imported/Warrior_Attack1.png-c48c23436547b329ef95555bd72c8680.ctex::
+Warrior_Attack2.png::CompressedTexture2D::8841170989548301639::1798654038::1798654070::1::::<><><>0<>0<>b08cc0babe34234aca7567a8b200f1a0<>res://.godot/imported/Warrior_Attack2.png-29f2d646b90dda01a6f4a3b082718c93.ctex::
+Warrior_Guard.png::CompressedTexture2D::3470025504433518179::1798654038::1798654070::1::::<><><>0<>0<>1a8c0a4ea7e6c2a889225e4a440b95ad<>res://.godot/imported/Warrior_Guard.png-3caecc8bb30e9d6f21476b17e58b7c0a.ctex::
+Warrior_Idle.png::CompressedTexture2D::7241302344013109117::1798654038::1798654070::1::::<><><>0<>0<>0b91be7985c44d32f23eb26faeed5b04<>res://.godot/imported/Warrior_Idle.png-edde82811743a2e14142640473a9884d.ctex::
+Warrior_Run.png::CompressedTexture2D::1478335346395163947::1798654038::1798654070::1::::<><><>0<>0<>709bf6d6e3f7aa28d81e89620716fcbf<>res://.godot/imported/Warrior_Run.png-02fcbf870456410930bba53323284b7b.ctex::
+::res://assets/spritesheets/characters/warrior/yellow/::1798654039
+Warrior_Attack1.png::CompressedTexture2D::835852049221205635::1798654039::1798654070::1::::<><><>0<>0<>a2e576de77b7f643985dab120fb2803b<>res://.godot/imported/Warrior_Attack1.png-3aeef26267bbc6e4723312c8512b9fb0.ctex::
+Warrior_Attack2.png::CompressedTexture2D::9206563775471080739::1798654038::1798654070::1::::<><><>0<>0<>c8f42b617226255f2049b3ac2dec9126<>res://.godot/imported/Warrior_Attack2.png-34c44ef250e955a4aab4c5045adf1a94.ctex::
+Warrior_Guard.png::CompressedTexture2D::2918624023609453449::1798654039::1798654070::1::::<><><>0<>0<>461203bdd3271a6b5384f2669ec24a7f<>res://.godot/imported/Warrior_Guard.png-a59d0c88aa6dc2c53fd6e77ccc995b99.ctex::
+Warrior_Idle.png::CompressedTexture2D::8463635030779980688::1798654039::1798654070::1::::<><><>0<>0<>caefdf96ce104b89c79585d6ad33e4bb<>res://.godot/imported/Warrior_Idle.png-c629f3aea3005b08aefbd5d97bb5b2e4.ctex::
+Warrior_Run.png::CompressedTexture2D::441281382691065195::1798654038::1798654070::1::::<><><>0<>0<>229987fc56757a35d8b0941aa18db21b<>res://.godot/imported/Warrior_Run.png-b1acdd966268d2896dfaee766a45652d.ctex::
+::res://assets/spritesheets/characters/worker/::1798621544
+::res://assets/spritesheets/characters/worker/black/::1798654034
+Pawn_Idle Axe.png::CompressedTexture2D::7082167287197920470::1798654034::1798654070::1::::<><><>0<>0<>8880cc02d27dd69d065d68aabe0a751e<>res://.godot/imported/Pawn_Idle Axe.png-ed349a13601cd82e6e11ce8a20e3be7f.ctex::
+Pawn_Idle Gold.png::CompressedTexture2D::4029061576436446432::1798654034::1798654070::1::::<><><>0<>0<>8bf65377edf537b38c70bf740437ce89<>res://.godot/imported/Pawn_Idle Gold.png-a16ba91db44159ae019ef93b29a227d4.ctex::
+Pawn_Idle Hammer.png::CompressedTexture2D::8264183835165969864::1798654034::1798654070::1::::<><><>0<>0<>80aaed06256e748ecf0b3c9afa2a4e31<>res://.godot/imported/Pawn_Idle Hammer.png-48103fb935b53d3b122c3fd57528384a.ctex::
+Pawn_Idle Knife.png::CompressedTexture2D::6577588526338425289::1798654034::1798654070::1::::<><><>0<>0<>88702d79d937780f9486417a9773a598<>res://.godot/imported/Pawn_Idle Knife.png-bbad2ffcf6887c7ca392eb683c5f649b.ctex::
+Pawn_Idle Meat.png::CompressedTexture2D::3286998191658002559::1798654034::1798654070::1::::<><><>0<>0<>0eda6ca16fa2ca924401b4f5b81b613e<>res://.godot/imported/Pawn_Idle Meat.png-3108cbf1d26378f0f7c9ff76e9a0de8e.ctex::
+Pawn_Idle Pickaxe.png::CompressedTexture2D::1993548119320780371::1798654034::1798654070::1::::<><><>0<>0<>78005f2ce2c210b12112ead984a1fc8a<>res://.godot/imported/Pawn_Idle Pickaxe.png-15abd6fce5d8f18d891ee6a8e071b8ca.ctex::
+Pawn_Idle Wood.png::CompressedTexture2D::608528419724040247::1798654034::1798654070::1::::<><><>0<>0<>264b6bfd2783e871d7763d0a94d66121<>res://.godot/imported/Pawn_Idle Wood.png-1f63badcfbdb89c166e4ef3be4affaba.ctex::
+Pawn_Idle.png::CompressedTexture2D::3480159805694748829::1798654034::1798654070::1::::<><><>0<>0<>d1d424009ba1f25e5984eadf3f5e9781<>res://.godot/imported/Pawn_Idle.png-0cdc67c2f314a9b0ee5ca3d87326d5c6.ctex::
+Pawn_Interact Axe.png::CompressedTexture2D::4541269603768128260::1798654034::1798654070::1::::<><><>0<>0<>ad953132c3941b8d77a4058457f90a89<>res://.godot/imported/Pawn_Interact Axe.png-3ebfdd86442ca349dbb03d199ac04952.ctex::
+Pawn_Interact Hammer.png::CompressedTexture2D::3919905596267757175::1798654033::1798654070::1::::<><><>0<>0<>7b906bb805e8bc6f1112b958e28b3fd3<>res://.godot/imported/Pawn_Interact Hammer.png-c62309e4f77365d2495b6d64386eb555.ctex::
+Pawn_Interact Knife.png::CompressedTexture2D::6369290612617618207::1798654034::1798654070::1::::<><><>0<>0<>e2dd8ed812e84fd930249a98e342fe12<>res://.godot/imported/Pawn_Interact Knife.png-4983b2615713fe7d15b1ead9fa611faa.ctex::
+Pawn_Interact Pickaxe.png::CompressedTexture2D::4072978012343650866::1798654034::1798654070::1::::<><><>0<>0<>89d1150f8ba85afc9b44a061af1c7d63<>res://.godot/imported/Pawn_Interact Pickaxe.png-cc3ecad360cfc048175dc003821ddf97.ctex::
+Pawn_Run Axe.png::CompressedTexture2D::8630141397031025755::1798654034::1798654070::1::::<><><>0<>0<>34df39e02936b0a780674cfb405477c3<>res://.godot/imported/Pawn_Run Axe.png-32bca5ceb3ba6bc1d9a8aac0f3b34608.ctex::
+Pawn_Run Gold.png::CompressedTexture2D::5056257080918614151::1798654034::1798654070::1::::<><><>0<>0<>84e899396eec538fdfbc6306229e965a<>res://.godot/imported/Pawn_Run Gold.png-c1cde052b05ecc03e11600a087b20068.ctex::
+Pawn_Run Hammer.png::CompressedTexture2D::5045405109713825752::1798654034::1798654070::1::::<><><>0<>0<>545201b10cd2e64adf6789c0476d7e90<>res://.godot/imported/Pawn_Run Hammer.png-7fd2334fc39e3b66e8d23ceeeea7c56f.ctex::
+Pawn_Run Knife.png::CompressedTexture2D::1824918511884771813::1798654034::1798654059::1::::<><><>0<>0<>1f405ac1c66e57a5bf91c60f36f20b89<>res://.godot/imported/Pawn_Run Knife.png-02f0988a38653fa650a60e7e4569815c.ctex::
+Pawn_Run Meat.png::CompressedTexture2D::1513734835609447431::1798654034::1798654059::1::::<><><>0<>0<>8d8781133937adc34eb448509b848ca1<>res://.godot/imported/Pawn_Run Meat.png-fd0ed401bfc8031a7921df159bbdf97c.ctex::
+Pawn_Run Pickaxe.png::CompressedTexture2D::3041469895664490574::1798654034::1798654059::1::::<><><>0<>0<>4d8e814d31c95279a1f8da03a1fed06e<>res://.godot/imported/Pawn_Run Pickaxe.png-d037280c8f8a5907717dcd8f23e2d8b7.ctex::
+Pawn_Run Wood.png::CompressedTexture2D::7617767940899849118::1798654033::1798654059::1::::<><><>0<>0<>d97ac2fa0ef5855d4ea82b41dd589656<>res://.godot/imported/Pawn_Run Wood.png-ca5663aff1489d7e341e8936f138f2b9.ctex::
+Pawn_Run.png::CompressedTexture2D::2949012528172489231::1798654034::1798654059::1::::<><><>0<>0<>c83944f133dba64f32c5f451c34ecdaa<>res://.godot/imported/Pawn_Run.png-bf54c36381f474d97b8870ba5630baaa.ctex::
+::res://assets/spritesheets/characters/worker/blue/::1798654033
+Pawn_Idle Axe.png::CompressedTexture2D::2892832058906433717::1798654033::1798654059::1::::<><><>0<>0<>d23e40de559f430539ebde0093fe3a80<>res://.godot/imported/Pawn_Idle Axe.png-210630b2d229d8e5982478c5c00c4f8f.ctex::
+Pawn_Idle Gold.png::CompressedTexture2D::5653603564266839011::1798654033::1798654059::1::::<><><>0<>0<>e71c0525a23aac5ed6440d220f980ace<>res://.godot/imported/Pawn_Idle Gold.png-8d180b529e8f5cdd46346d99f4145436.ctex::
+Pawn_Idle Hammer.png::CompressedTexture2D::3645754266225598218::1798654033::1798654059::1::::<><><>0<>0<>86345d827bfbdf22cb58d6594b11c8b8<>res://.godot/imported/Pawn_Idle Hammer.png-1d861f9bc9ff8b25d3e9ba309428dffd.ctex::
+Pawn_Idle Knife.png::CompressedTexture2D::5171096413862222314::1798654033::1798654059::1::::<><><>0<>0<>1deb3e0fb0b241a6bd03c95c2edfb339<>res://.godot/imported/Pawn_Idle Knife.png-12eef1a737f688b0a75c1753b95bbaa7.ctex::
+Pawn_Idle Meat.png::CompressedTexture2D::4918987437510220594::1798654033::1798654059::1::::<><><>0<>0<>6cb0bdae0337203527c1d836739ab012<>res://.godot/imported/Pawn_Idle Meat.png-5754aa9d8564cf4bebeb6c44b7713a08.ctex::
+Pawn_Idle Pickaxe.png::CompressedTexture2D::3591111284775084085::1798654033::1798654059::1::::<><><>0<>0<>0dfb446d1f3b2e3a774f4d2c167a2e91<>res://.godot/imported/Pawn_Idle Pickaxe.png-a1b470cf798b1154532caae65431add8.ctex::
+Pawn_Idle Wood.png::CompressedTexture2D::1170932913937276962::1798654033::1798654059::1::::<><><>0<>0<>d4c274408bc3104693841bd7529fcc43<>res://.godot/imported/Pawn_Idle Wood.png-4ea4ca2555cbf961f90b3c4ba75a5a06.ctex::
+Pawn_Idle.png::CompressedTexture2D::8541048816074059612::1798654033::1798654059::1::::<><><>0<>0<>e64f1a2281669d6fe669857a57cca9bf<>res://.godot/imported/Pawn_Idle.png-224a3e356031550c28c08c41322b2122.ctex::
+Pawn_Interact Axe.png::CompressedTexture2D::5732760636027732882::1798654033::1798654059::1::::<><><>0<>0<>56a355e03d75df9962eec802eed1bf43<>res://.godot/imported/Pawn_Interact Axe.png-ce41da9a49ac476e4edf50ac31dfdb01.ctex::
+Pawn_Interact Hammer.png::CompressedTexture2D::3944890676918489000::1798654033::1798654059::1::::<><><>0<>0<>68123886484dd1598e86feac2980b195<>res://.godot/imported/Pawn_Interact Hammer.png-43d15d90be445967415b013c6f1faec8.ctex::
+Pawn_Interact Knife.png::CompressedTexture2D::3951336878398365961::1798654033::1798654059::1::::<><><>0<>0<>5c8d7f6ff70db727f2f9cc20e5f52dfa<>res://.godot/imported/Pawn_Interact Knife.png-c1345f1c9619dab7b6a84029d58ecf8d.ctex::
+Pawn_Interact Pickaxe.png::CompressedTexture2D::6510452285446502650::1798654033::1798654059::1::::<><><>0<>0<>b57a4e3c5b411e7e1ec87bc1e7f8483a<>res://.godot/imported/Pawn_Interact Pickaxe.png-f24b6256c21990917b0b1aa869e9f03a.ctex::
+Pawn_Run Axe.png::CompressedTexture2D::7867864768620596395::1798654033::1798654059::1::::<><><>0<>0<>37d70cfec90b3acefe4fcb40c781439f<>res://.godot/imported/Pawn_Run Axe.png-c521b025c829e06415c6eeebb5278b34.ctex::
+Pawn_Run Gold.png::CompressedTexture2D::6669041469919598735::1798654033::1798654059::1::::<><><>0<>0<>ba7441e378064eee333b8f831a2ddb23<>res://.godot/imported/Pawn_Run Gold.png-b36119e46051baae597bdded3c5b3a09.ctex::
+Pawn_Run Hammer.png::CompressedTexture2D::4308759487088313639::1798654033::1798654059::1::::<><><>0<>0<>4b0c55b3d2349b706c65a8c583664732<>res://.godot/imported/Pawn_Run Hammer.png-7aee00242b0c9242dedc7c0634b11a1b.ctex::
+Pawn_Run Knife.png::CompressedTexture2D::7703765530374040114::1798654033::1798654059::1::::<><><>0<>0<>a2494568e645949d4eb9088b9a46f621<>res://.godot/imported/Pawn_Run Knife.png-19b7eafc7ccad8480c1850549751ad70.ctex::
+Pawn_Run Meat.png::CompressedTexture2D::2470746995742453792::1798654033::1798654059::1::::<><><>0<>0<>3db0f6aefd4fcd84dc40204306097e71<>res://.godot/imported/Pawn_Run Meat.png-92c7db01d6cf3828a5f1fca1932e0001.ctex::
+Pawn_Run Pickaxe.png::CompressedTexture2D::8744969672344436413::1798654033::1798654059::1::::<><><>0<>0<>378b056f8bf746944e248106f6e5ed70<>res://.godot/imported/Pawn_Run Pickaxe.png-5e328aec93b54d67d791fbda58454825.ctex::
+Pawn_Run Wood.png::CompressedTexture2D::7594468367100970938::1798654033::1798654059::1::::<><><>0<>0<>cd051bbd4c818171de2160888dfc4e9a<>res://.godot/imported/Pawn_Run Wood.png-b1988a2e8e4cdd2ba82a4031d4b953aa.ctex::
+Pawn_Run.png::CompressedTexture2D::940906462461740752::1798654033::1798654059::1::::<><><>0<>0<>3dfe2479f6cf606b14c798df9272adc4<>res://.godot/imported/Pawn_Run.png-1649ab4fe35478f17ef4c3256ad6cd15.ctex::
+::res://assets/spritesheets/characters/worker/purple/::1798654035
+Pawn_Idle Axe.png::CompressedTexture2D::539824870169342706::1798654035::1798654059::1::::<><><>0<>0<>ba4dfb607ba0c0a711b312bd53a61dd1<>res://.godot/imported/Pawn_Idle Axe.png-a3a6eff580d49f2a31a7ac534e01b556.ctex::
+Pawn_Idle Gold.png::CompressedTexture2D::1059053832947378258::1798654035::1798654059::1::::<><><>0<>0<>6c7c2b376b434e12ffb0521e7748f20b<>res://.godot/imported/Pawn_Idle Gold.png-fe4aeee6c69e2d016d8dc04618468df5.ctex::
+Pawn_Idle Hammer.png::CompressedTexture2D::3765774553202317769::1798654035::1798654059::1::::<><><>0<>0<>0a511f73e9ffe888eebf86f1de4e9fd3<>res://.godot/imported/Pawn_Idle Hammer.png-6d690a7e724e0132093907db658d75b2.ctex::
+Pawn_Idle Knife.png::CompressedTexture2D::2613224102032552506::1798654034::1798654059::1::::<><><>0<>0<>b410d972b0f0ef6f0c4519ec445882a4<>res://.godot/imported/Pawn_Idle Knife.png-e211ab5a983119fff24974ad207f425b.ctex::
+Pawn_Idle Meat.png::CompressedTexture2D::8076996554296281788::1798654035::1798654059::1::::<><><>0<>0<>2dead457e555ff87cb5ec1f9cbd7623e<>res://.godot/imported/Pawn_Idle Meat.png-2c92fcf153a447cbc1e503c21cfa5c2f.ctex::
+Pawn_Idle Pickaxe.png::CompressedTexture2D::6689558503477296126::1798654035::1798654059::1::::<><><>0<>0<>35d01f791a70a65568430dfdcc7c5099<>res://.godot/imported/Pawn_Idle Pickaxe.png-1ee423c449edf84b2f7ba611a9d495a5.ctex::
+Pawn_Idle Wood.png::CompressedTexture2D::7408399662196781176::1798654035::1798654059::1::::<><><>0<>0<>490ada6d0cce35b2f1f529d380bbb4e2<>res://.godot/imported/Pawn_Idle Wood.png-104105510c4654083ecbe5f199c6947e.ctex::
+Pawn_Idle.png::CompressedTexture2D::1541972102017940133::1798654035::1798654059::1::::<><><>0<>0<>0f80e21705239ea7ff6286cd32b04690<>res://.godot/imported/Pawn_Idle.png-74108fc44822be7ee416b97a058b89f7.ctex::
+Pawn_Interact Axe.png::CompressedTexture2D::8940817515000866788::1798654035::1798654059::1::::<><><>0<>0<>cdd706626949c4299a61ba50c5b78f50<>res://.godot/imported/Pawn_Interact Axe.png-024b5e72d080718e0069ba898151e119.ctex::
+Pawn_Interact Hammer.png::CompressedTexture2D::2384104679739302280::1798654034::1798654059::1::::<><><>0<>0<>0265e657ce8962edec7ee9840d1383c5<>res://.godot/imported/Pawn_Interact Hammer.png-8ba67acd15ec792c9f0369826d36f768.ctex::
+Pawn_Interact Knife.png::CompressedTexture2D::1479220830135318339::1798654035::1798654059::1::::<><><>0<>0<>29872b7b23d09be653f485ef604c4779<>res://.godot/imported/Pawn_Interact Knife.png-e51357e76f1d3ab8ac57c97abec0184e.ctex::
+Pawn_Interact Pickaxe.png::CompressedTexture2D::5887598071819542134::1798654034::1798654059::1::::<><><>0<>0<>728f7032969c402d2b7e0ccdda4f7e6c<>res://.godot/imported/Pawn_Interact Pickaxe.png-6d90c46a7d8eec9cbc41b907aa1ceaa9.ctex::
+Pawn_Run Axe.png::CompressedTexture2D::6475311559764664119::1798654035::1798654059::1::::<><><>0<>0<>5621a8212b205618846ccc7735167903<>res://.godot/imported/Pawn_Run Axe.png-cddd64ed57ac86f033ebadf44fabdb29.ctex::
+Pawn_Run Gold.png::CompressedTexture2D::2677138551529429009::1798654034::1798654060::1::::<><><>0<>0<>82c27d860a4bf128c243f1982668c948<>res://.godot/imported/Pawn_Run Gold.png-da8df1e8feb95bc1cf18b9399ff0442b.ctex::
+Pawn_Run Hammer.png::CompressedTexture2D::6712294066013535961::1798654035::1798654060::1::::<><><>0<>0<>868ff77bf8ef0be0e14fcb562fc7d313<>res://.godot/imported/Pawn_Run Hammer.png-240607a35e5113d1810c32e4af41494f.ctex::
+Pawn_Run Knife.png::CompressedTexture2D::4473956657571655257::1798654035::1798654060::1::::<><><>0<>0<>75aacb2e24d09d6f6bd820b96685b726<>res://.godot/imported/Pawn_Run Knife.png-08c667eec43015a61d2ebab093658c8a.ctex::
+Pawn_Run Meat.png::CompressedTexture2D::8794495924836172765::1798654035::1798654060::1::::<><><>0<>0<>5b76690b47c9a7134197d61163a606a8<>res://.godot/imported/Pawn_Run Meat.png-7d3f6f9cbbad818d7b8502cc4235a178.ctex::
+Pawn_Run Pickaxe.png::CompressedTexture2D::7865207993517753877::1798654035::1798654060::1::::<><><>0<>0<>0ec3dfdefe0e2087b7e960703fab1b5f<>res://.godot/imported/Pawn_Run Pickaxe.png-726126d7b72e2e8a5b42b931eab86a52.ctex::
+Pawn_Run Wood.png::CompressedTexture2D::3831324536716936303::1798654034::1798654060::1::::<><><>0<>0<>50daea786d17a24760616035b8174bc3<>res://.godot/imported/Pawn_Run Wood.png-52a4b521fecf6573f9b5ad2d1a29abbb.ctex::
+Pawn_Run.png::CompressedTexture2D::5700215642470825::1798654035::1798654060::1::::<><><>0<>0<>3ab2fa9c9fc91368644b7f2014b44753<>res://.godot/imported/Pawn_Run.png-ce20d95c3a9bcd6c04b76d5570c2dc4f.ctex::
+::res://assets/spritesheets/characters/worker/red/::1798654036
+Pawn_Idle Axe.png::CompressedTexture2D::437740763803595004::1798654036::1798654060::1::::<><><>0<>0<>3f9f2057c7d726d034948c2869b791e6<>res://.godot/imported/Pawn_Idle Axe.png-dcc1f527ec5d64d426e3a1e2246a1d7e.ctex::
+Pawn_Idle Gold.png::CompressedTexture2D::4411768391958289604::1798654036::1798654060::1::::<><><>0<>0<>254a880e47cfa1e205020246e0aed7a7<>res://.godot/imported/Pawn_Idle Gold.png-7059b32ea9a36771c6293bdffd4dd11f.ctex::
+Pawn_Idle Hammer.png::CompressedTexture2D::8963665492612286171::1798654035::1798654060::1::::<><><>0<>0<>3cceaf8bcb2996e6f443fd41ed3e8bf2<>res://.godot/imported/Pawn_Idle Hammer.png-c69ba137623830271ba9c36cba79b8f5.ctex::
+Pawn_Idle Knife.png::CompressedTexture2D::3023306836990713064::1798654035::1798654060::1::::<><><>0<>0<>ffc08bf2873ea8cc240f52db63a0ca72<>res://.godot/imported/Pawn_Idle Knife.png-599f17838cab79e32fb7574cf01091ae.ctex::
+Pawn_Idle Meat.png::CompressedTexture2D::7748547829851573785::1798654036::1798654060::1::::<><><>0<>0<>83e36d2ff4c4a498cbb3340b0adcf131<>res://.godot/imported/Pawn_Idle Meat.png-bd5ecbf7f9f476ed250d1e147df176b1.ctex::
+Pawn_Idle Pickaxe.png::CompressedTexture2D::6366961838437154875::1798654036::1798654059::1::::<><><>0<>0<>362ed0caa8fd584c2d47506300e6a34c<>res://.godot/imported/Pawn_Idle Pickaxe.png-810e896c3a4ee5f3501609fb8f291f9b.ctex::
+Pawn_Idle Wood.png::CompressedTexture2D::6759556299992287935::1798654036::1798654059::1::::<><><>0<>0<>14f1e2a7c975c007429c4c8ecff26ad2<>res://.godot/imported/Pawn_Idle Wood.png-f71c1051fa5c28add8290d29cbed4385.ctex::
+Pawn_Idle.png::CompressedTexture2D::6425333177520921552::1798654036::1798654059::1::::<><><>0<>0<>bf33cf23fdcac9014ad3b8f9c69cdb2f<>res://.godot/imported/Pawn_Idle.png-e4d3090a880ef111a743cefcb8deffcd.ctex::
+Pawn_Interact Axe.png::CompressedTexture2D::3704139456911912585::1798654035::1798654059::1::::<><><>0<>0<>adeefd8f0789a16b1b5744af85ccc7a6<>res://.godot/imported/Pawn_Interact Axe.png-5b0e97e9c93aea7313359651c5bb65a4.ctex::
+Pawn_Interact Hammer.png::CompressedTexture2D::4658493324166515792::1798654035::1798654059::1::::<><><>0<>0<>572461c6785b576f986105d4736441e5<>res://.godot/imported/Pawn_Interact Hammer.png-d6cf9b75220d7fa1a3a88da39204c9ae.ctex::
+Pawn_Interact Knife.png::CompressedTexture2D::3073585200841375868::1798654036::1798654059::1::::<><><>0<>0<>a36c940e22a0d9c15e16f16b9021d04e<>res://.godot/imported/Pawn_Interact Knife.png-9996f2ec2e0c6dced7910520fafd0a50.ctex::
+Pawn_Interact Pickaxe.png::CompressedTexture2D::3183344292869019447::1798654035::1798654059::1::::<><><>0<>0<>673f101d4c3c8e2b14bba566a8cfeebb<>res://.godot/imported/Pawn_Interact Pickaxe.png-c0134c4abb9ea892bb7f83018f06c619.ctex::
+Pawn_Run Axe.png::CompressedTexture2D::3233642280642291644::1798654036::1798654059::1::::<><><>0<>0<>4375e75577cd20308d12943a18e8ad1f<>res://.godot/imported/Pawn_Run Axe.png-3549659ba5f5454d8a56ac74498431b8.ctex::
+Pawn_Run Gold.png::CompressedTexture2D::1708996700561613620::1798654035::1798654059::1::::<><><>0<>0<>673f9aca70c9b375fe7b8950ec643953<>res://.godot/imported/Pawn_Run Gold.png-bb258a7b70151e6e69544a6c33ac6d1b.ctex::
+Pawn_Run Hammer.png::CompressedTexture2D::5606191337123892963::1798654036::1798654059::1::::<><><>0<>0<>2a980d9c6b31c9d1e93534107b0d5a67<>res://.godot/imported/Pawn_Run Hammer.png-5ae8e00ad260f8ab85ebc8bf85b14262.ctex::
+Pawn_Run Knife.png::CompressedTexture2D::6596682745024716373::1798654035::1798654059::1::::<><><>0<>0<>ac303caaf798b5268e9c678973058ebc<>res://.godot/imported/Pawn_Run Knife.png-4b471f2daa30a988aac4b3c54a5fe1d6.ctex::
+Pawn_Run Meat.png::CompressedTexture2D::5022646732552417627::1798654036::1798654059::1::::<><><>0<>0<>5921bc84e0c92c812f112cc67182db90<>res://.godot/imported/Pawn_Run Meat.png-4db894df608a9b191f1664e5f1cf2650.ctex::
+Pawn_Run Pickaxe.png::CompressedTexture2D::345763649868831341::1798654035::1798654059::1::::<><><>0<>0<>d3d2bca31a02e39a649ed6394e97a95f<>res://.godot/imported/Pawn_Run Pickaxe.png-96c9dd988ea9e348b66403a0f947694c.ctex::
+Pawn_Run Wood.png::CompressedTexture2D::3749617651133113197::1798654035::1798654059::1::::<><><>0<>0<>d56ebb87f245ea10ab52d658d0adbe1c<>res://.godot/imported/Pawn_Run Wood.png-3af4eb41c24672b38ead3b5e23f7f351.ctex::
+Pawn_Run.png::CompressedTexture2D::6830440550415701682::1798654036::1798654059::1::::<><><>0<>0<>2ac67c0965bd56f8d8173dd6ca111467<>res://.godot/imported/Pawn_Run.png-40a7588b8c11be64112198992252067d.ctex::
+::res://assets/spritesheets/characters/worker/yellow/::1798654037
+Pawn_Idle Axe.png::CompressedTexture2D::2209428428575842355::1798654036::1798654059::1::::<><><>0<>0<>b95c7f47e21dbe48b457d4311455465a<>res://.godot/imported/Pawn_Idle Axe.png-5e48c88e8b68d9e9cbfc1b9dc6b8a647.ctex::
+Pawn_Idle Gold.png::CompressedTexture2D::8409850630910355572::1798654037::1798654058::1::::<><><>0<>0<>4348a50fda62c9e062e574c2734746c7<>res://.godot/imported/Pawn_Idle Gold.png-1220f4f0e1bdf28cba4927897d6be6e3.ctex::
+Pawn_Idle Hammer.png::CompressedTexture2D::824072669981425469::1798654036::1798654058::1::::<><><>0<>0<>e8cce28f1a0508c3a9c42ab88d74bab8<>res://.godot/imported/Pawn_Idle Hammer.png-b302e6a04cc1c7c157f8897cc2a5bcc0.ctex::
+Pawn_Idle Knife.png::CompressedTexture2D::1140891473783643440::1798654036::1798654058::1::::<><><>0<>0<>cd57a487be66b0bb9ba7405d8ed3db55<>res://.godot/imported/Pawn_Idle Knife.png-eabb8d5cd55535863439b2c08cc1573c.ctex::
+Pawn_Idle Meat.png::CompressedTexture2D::851376036885841407::1798654037::1798654058::1::::<><><>0<>0<>1dd38f19dedf38773c38c2fef457a790<>res://.godot/imported/Pawn_Idle Meat.png-c2a79d2206c54c076fd51eacdea5c727.ctex::
+Pawn_Idle Pickaxe.png::CompressedTexture2D::697227008079976841::1798654037::1798654058::1::::<><><>0<>0<>64de139e044245a67f74d08ac200611e<>res://.godot/imported/Pawn_Idle Pickaxe.png-1a79f5a0d54549afb512ed01a3874220.ctex::
+Pawn_Idle Wood.png::CompressedTexture2D::130540117071208106::1798654036::1798654058::1::::<><><>0<>0<>6298c52fb093bc9c9736cb68ac688036<>res://.godot/imported/Pawn_Idle Wood.png-fd3c9c06407924707d34252283524e59.ctex::
+Pawn_Idle.png::CompressedTexture2D::4805952540332744225::1798654037::1798654058::1::::<><><>0<>0<>79f4fb0a2b9ed3df1bfcf64852e8116e<>res://.godot/imported/Pawn_Idle.png-133ba8c2ad61f9a4b84e2e2e4dca86a6.ctex::
+Pawn_Interact Axe.png::CompressedTexture2D::2470441309043369731::1798654036::1798654058::1::::<><><>0<>0<>ca737c8dd5b922a51272d83b2f374c72<>res://.godot/imported/Pawn_Interact Axe.png-b46440a02a5575693b96ff465b42e120.ctex::
+Pawn_Interact Hammer.png::CompressedTexture2D::7147135339776803047::1798654036::1798654058::1::::<><><>0<>0<>06c1b2b4717aa2b1ac9b80aa0c923697<>res://.godot/imported/Pawn_Interact Hammer.png-09bae2d78ff7d0b79e5fac02e480796f.ctex::
+Pawn_Interact Knife.png::CompressedTexture2D::3557520328903614046::1798654036::1798654058::1::::<><><>0<>0<>71cfd03afb7e67e498f05d309de72b5b<>res://.godot/imported/Pawn_Interact Knife.png-9e56537084fe991d95f740ef49c2533f.ctex::
+Pawn_Interact Pickaxe.png::CompressedTexture2D::3504281038120411678::1798654036::1798654058::1::::<><><>0<>0<>0c2206f4a1ec609beedcf3c3e220bc09<>res://.godot/imported/Pawn_Interact Pickaxe.png-fda58fe6ebca9af0520dc28968d78706.ctex::
+Pawn_Run Axe.png::CompressedTexture2D::7966113144737008276::1798654036::1798654058::1::::<><><>0<>0<>3a98a7849751f3e4495c3d44eac4c9a8<>res://.godot/imported/Pawn_Run Axe.png-e0c8fd89b41d62ecdafd2741a2075e6a.ctex::
+Pawn_Run Gold.png::CompressedTexture2D::7336578340662118663::1798654036::1798654058::1::::<><><>0<>0<>57a8bb38e187236fe2b68d15e24310d2<>res://.godot/imported/Pawn_Run Gold.png-54e70b88b0c8c8d6806856d0e288b7b8.ctex::
+Pawn_Run Hammer.png::CompressedTexture2D::2761216807161280699::1798654037::1798654059::1::::<><><>0<>0<>1b291609fc62228f57333896e22e3975<>res://.godot/imported/Pawn_Run Hammer.png-86bec4ebc84dba63ff3f3b46f5d4ab03.ctex::
+Pawn_Run Knife.png::CompressedTexture2D::8965438649140063117::1798654036::1798654058::1::::<><><>0<>0<>56756b1c1f4ece81c482a0447b091d73<>res://.godot/imported/Pawn_Run Knife.png-5a43c6b49c3711e0ad69d2a77485d940.ctex::
+Pawn_Run Meat.png::CompressedTexture2D::7652961255472167374::1798654037::1798654059::1::::<><><>0<>0<>41d7f3ae8a3a0539307c7c88fd2cfeb7<>res://.godot/imported/Pawn_Run Meat.png-d7d7cec15074308e36b6f06c5dfdfb00.ctex::
+Pawn_Run Pickaxe.png::CompressedTexture2D::8756553033604710809::1798654036::1798654059::1::::<><><>0<>0<>0fb64e601a1041797167a36c35acff01<>res://.godot/imported/Pawn_Run Pickaxe.png-74c0c14313fdb933c640894516840abe.ctex::
+Pawn_Run Wood.png::CompressedTexture2D::357379443611862129::1798654036::1798654058::1::::<><><>0<>0<>92ff89b01d021a7a815b110a4657b515<>res://.godot/imported/Pawn_Run Wood.png-6296b739402b05109a7588e3b6cd0f05.ctex::
+Pawn_Run.png::CompressedTexture2D::3817198390196044615::1798654037::1798654058::1::::<><><>0<>0<>e523b5bfb453e666df6796da17207d00<>res://.godot/imported/Pawn_Run.png-abb4a4fff433cbc8b623273d1f0c9b80.ctex::
+::res://assets/spritesheets/effects/::1798654029
+DragonShadow.tres::GradientTexture2D::1929888542389162998::1798654029::0::1::::<><><>0<>0<><>::
+Dust_01.png::CompressedTexture2D::3348774835148729626::1798654029::1798654058::1::::<><><>0<>0<>7804b7ae21bc0a598271b37084ba00fc<>res://.godot/imported/Dust_01.png-ce63289adf0398761e751b8f7be40ea3.ctex::
+Dust_02.png::CompressedTexture2D::1672246198792831952::1798654029::1798654058::1::::<><><>0<>0<>c7689126fbf4203510347a88f1ea9fd4<>res://.godot/imported/Dust_02.png-0a0361f6167bad7fa751725cc37b3b62.ctex::
+Explosion_01.png::CompressedTexture2D::4482005571712376249::1798654029::1798654058::1::::<><><>0<>0<>79ffffe3c2681e3cd55f14d4c94804b7<>res://.godot/imported/Explosion_01.png-e3b995b1c494a4174ef6e6110f36dc7f.ctex::
+Explosion_02.png::CompressedTexture2D::3102580279954072971::1798654029::1798654058::1::::<><><>0<>0<>e41334f73461b3f7ea6875dfd13bf32e<>res://.godot/imported/Explosion_02.png-7b04cf9f3bde86f2583d800cf3faa2a5.ctex::
+Fire_01.png::CompressedTexture2D::7764181736086385192::1798654029::1798654058::1::::<><><>0<>0<>f7fd9b10a0425f3daafa77e8e5db820f<>res://.godot/imported/Fire_01.png-62c74cd5a070aa0fd8ae335db133e88b.ctex::
+Fire_02.png::CompressedTexture2D::6043025250867217290::1798654029::1798654058::1::::<><><>0<>0<>1b70ad920263aa71e6cb14484d8aaaed<>res://.godot/imported/Fire_02.png-d4f4dc221154d4332e05602c6d0683d4.ctex::
+Fire_03.png::CompressedTexture2D::2679643365377012008::1798654029::1798654058::1::::<><><>0<>0<>7c8668b3ec6f305aa5e4db74b17e3435<>res://.godot/imported/Fire_03.png-575094284b69d6e04e5213ef7f5ab35b.ctex::
+Water Splash.png::CompressedTexture2D::8036608774879880767::1798654029::1798654058::1::::<><><>0<>0<>cef8a9439d7e7d498e156390ea5ea443<>res://.godot/imported/Water Splash.png-a27154807f127d37a18ecfd9a5379e59.ctex::
+::res://assets/spritesheets/resources/::1798621549
+::res://assets/spritesheets/resources/farm_animals/::1798654023
+Chicken_Eat.png::CompressedTexture2D::1060333735936874877::1798654023::1798654058::1::::<><><>0<>0<>7a36f9cd0d6dcb542cfe3c2f22283547<>res://.godot/imported/Chicken_Eat.png-ea7d298c7822ad0f42072465c5f64620.ctex::
+Chicken_Idle.png::CompressedTexture2D::2211997698890691053::1798654023::1798654058::1::::<><><>0<>0<>97d1378ce04b14092dcbabc4d1a69350<>res://.godot/imported/Chicken_Idle.png-1e8cc0c128cd62acb157f3cecdbde091.ctex::
+Chicken_Walk.png::CompressedTexture2D::1410325621191494315::1798654023::1798654058::1::::<><><>0<>0<>3c72bd07f87e0146f8bcb7848a2ed9c2<>res://.godot/imported/Chicken_Walk.png-3d6845227ee64d2ae92277a19d58a71c.ctex::
+Cow_Eat.png::CompressedTexture2D::214338826318199366::1798654023::1798654058::1::::<><><>0<>0<>d47649ee153a334a36f0688222e71a7a<>res://.godot/imported/Cow_Eat.png-777b95031c117eb9c5c9c43dac65e5cf.ctex::
+Cow_Idle.png::CompressedTexture2D::4116541432675058279::1798654023::1798654058::1::::<><><>0<>0<>39192a9ad3e7b4174125daa69b68f668<>res://.godot/imported/Cow_Idle.png-19f635c57a6cac6cbc4d753d86d79a50.ctex::
+Cow_Walk.png::CompressedTexture2D::1763279475854124608::1798654023::1798654058::1::::<><><>0<>0<>32e2f7ea37e6f1502a9c2833a86f9863<>res://.godot/imported/Cow_Walk.png-78d0de0f9e5b9224b90c746d79336ee6.ctex::
+::res://assets/spritesheets/resources/Gold/::1798621547
+::res://assets/spritesheets/resources/Gold/Gold Resource/::1798654022
+Gold_Resource.png::CompressedTexture2D::2276821429094087575::1798654022::1798654059::1::::<><><>0<>0<>63a54a98db047b0888183b9397fcf028<>res://.godot/imported/Gold_Resource.png-3ba288e3300ed841007cc9c2360e659f.ctex::
+Gold_Resource_Highlight.png::CompressedTexture2D::562639553568041445::1798654022::1798654059::1::::<><><>0<>0<>601b069c8a32d9f8025f1df8c1285ac6<>res://.godot/imported/Gold_Resource_Highlight.png-010126627728a96a9af2314e87f8bd13.ctex::
+::res://assets/spritesheets/resources/Gold/Gold Stones/::1798654023
+Gold Stone 1.png::CompressedTexture2D::2711568535371622725::1798654023::1798654059::1::::<><><>0<>0<>107e5ce81bb589eb0931240bb6358de2<>res://.godot/imported/Gold Stone 1.png-3bd931c664500f45184d2dd74da34062.ctex::
+Gold Stone 1_Highlight.png::CompressedTexture2D::6026699520486127728::1798654023::1798654059::1::::<><><>0<>0<>96fed2e2ac646e4a99cf2abaa9032428<>res://.godot/imported/Gold Stone 1_Highlight.png-5cccfc1a7143d697e9182caa34ab0985.ctex::
+Gold Stone 2.png::CompressedTexture2D::571267633298886902::1798654022::1798654059::1::::<><><>0<>0<>5a1f6e7ea7778b88c9b636d859f26b39<>res://.godot/imported/Gold Stone 2.png-10c178c692ac21a54a0e02e966b16ecd.ctex::
+Gold Stone 2_Highlight.png::CompressedTexture2D::2071465479495860654::1798654023::1798654059::1::::<><><>0<>0<>e40d07d17fcc7d6b8f8a5415071425d9<>res://.godot/imported/Gold Stone 2_Highlight.png-01811d9402cae67a6b19910bf82ec166.ctex::
+Gold Stone 3.png::CompressedTexture2D::5417258195702135232::1798654022::1798654059::1::::<><><>0<>0<>e3f731772f17a6f693a89e52929dce08<>res://.godot/imported/Gold Stone 3.png-c30de087cf374c9325f4efc05e79f27b.ctex::
+Gold Stone 3_Highlight.png::CompressedTexture2D::5324812412621990907::1798654023::1798654059::1::::<><><>0<>0<>fbd41fd7dbfc825dc6204e6d6b1a3d8d<>res://.godot/imported/Gold Stone 3_Highlight.png-18c709dff600b417bf2f76741889ed26.ctex::
+Gold Stone 4.png::CompressedTexture2D::6348993677098375012::1798654023::1798654059::1::::<><><>0<>0<>28344bbad82eb655c1fba87d2f07efde<>res://.godot/imported/Gold Stone 4.png-43554fc0f86d7e07487d14c263bd5d07.ctex::
+Gold Stone 4_Highlight.png::CompressedTexture2D::352903347934502217::1798654023::1798654059::1::::<><><>0<>0<>60b54bc2591b90acc1cca23921cb1b48<>res://.godot/imported/Gold Stone 4_Highlight.png-6592f678c84b2f819bd914ed73adce9a.ctex::
+Gold Stone 5.png::CompressedTexture2D::6939313108830511065::1798654023::1798654059::1::::<><><>0<>0<>266049b4c14ae9371725a3859695785c<>res://.godot/imported/Gold Stone 5.png-9e432a1f95c6452428a9b4c2fee0196b.ctex::
+Gold Stone 5_Highlight.png::CompressedTexture2D::8606912330256729939::1798654023::1798654059::1::::<><><>0<>0<>f641a5dd74515805b47c52542f9a09f6<>res://.godot/imported/Gold Stone 5_Highlight.png-54aafc9ed8f0466b6964ea38d10778b9.ctex::
+Gold Stone 6.png::CompressedTexture2D::9221858778649795426::1798654023::1798654059::1::::<><><>0<>0<>461f8d28dd8080f0b361cd84ea972ab3<>res://.godot/imported/Gold Stone 6.png-cb9dd94286e359d08d7d5c718a62edab.ctex::
+Gold Stone 6_Highlight.png::CompressedTexture2D::566413631160370900::1798654023::1798654059::1::::<><><>0<>0<>290849edd9bd371ddfb769964d7d9e34<>res://.godot/imported/Gold Stone 6_Highlight.png-516dfd258e5bbaf7b78229637dc1ca0f.ctex::
+::res://assets/spritesheets/resources/Meat/::1798621548
+::res://assets/spritesheets/resources/Meat/Meat Resource/::1798654023
+Meat Resource.png::CompressedTexture2D::698108123630006680::1798654023::1798654059::1::::<><><>0<>0<>038ec6e6902a76fae8e247f70002e9d8<>res://.godot/imported/Meat Resource.png-cc249cc90486cdfe4d26aa6269164879.ctex::
+::res://assets/spritesheets/resources/Meat/Sheep/::1798654023
+Sheep_Grass.png::CompressedTexture2D::7064075895495977652::1798654023::1798654059::1::::<><><>0<>0<>a93bb27c509f34bb39cda43b63183ba7<>res://.godot/imported/Sheep_Grass.png-cdede0c759ca1dfb7480514057890459.ctex::
+Sheep_Idle.png::CompressedTexture2D::8059218273997250569::1798654023::1798654059::1::::<><><>0<>0<>59a8291d4fd2f36c827559d65d0702f6<>res://.godot/imported/Sheep_Idle.png-ad375b9d11de7a9fc1dff18c184e4856.ctex::
+Sheep_Move.png::CompressedTexture2D::1640028427121171389::1798654023::1798654059::1::::<><><>0<>0<>c7d3d3ea991a960b81b5daf49ff039a6<>res://.godot/imported/Sheep_Move.png-9ad8530c706b23a29e36fe3ea1ce9a7f.ctex::
+::res://assets/spritesheets/resources/Tools/::1798654023
+Tool_01.png::CompressedTexture2D::7981450208583577444::1798654023::1798654059::1::::<><><>0<>0<>07b17a04fae072dd51f4ca928574df37<>res://.godot/imported/Tool_01.png-8522694d71cf3c6b5db594bd1282eee2.ctex::
+Tool_02.png::CompressedTexture2D::4221541981814962191::1798654023::1798654059::1::::<><><>0<>0<>29e50f6c2f449c06cccc72f53dff0dd8<>res://.godot/imported/Tool_02.png-e1e59c2232050cb85fed209fce3d8630.ctex::
+Tool_03.png::CompressedTexture2D::519960130287925721::1798654023::1798654059::1::::<><><>0<>0<>81485257bb05d8ca59f15fd87a31ee29<>res://.godot/imported/Tool_03.png-354a9d63d18ac4d34e2cbbd2aceef74f.ctex::
+Tool_04.png::CompressedTexture2D::2477058571964865781::1798654023::1798654059::1::::<><><>0<>0<>d24dc0c1772f5798f3e446b385a31ff5<>res://.godot/imported/Tool_04.png-77eb4f20803568d429399643d24ab276.ctex::
+::res://assets/spritesheets/resources/Wood/::1798621549
+::res://assets/spritesheets/resources/Wood/Trees/::1798654024
+Stump 1.png::CompressedTexture2D::3799797365514495003::1798654024::1798654059::1::::<><><>0<>0<>13f7e39cdc212c055a7dda74525ba196<>res://.godot/imported/Stump 1.png-4d9db5a09a10a72306a060b2393b510e.ctex::
+Stump 2.png::CompressedTexture2D::7522633504421969047::1798654024::1798654059::1::::<><><>0<>0<>543c1256c8bdbb616a760031372440c5<>res://.godot/imported/Stump 2.png-59e0ea86b47c3037e36dc5acfd53504a.ctex::
+Stump 3.png::CompressedTexture2D::3023474678850998007::1798654024::1798654059::1::::<><><>0<>0<>a08185e3b440116f957ab08766d63c62<>res://.godot/imported/Stump 3.png-8d15b17e6ae8ead689ffc1f1bb081e61.ctex::
+Stump 4.png::CompressedTexture2D::1223261459246707663::1798654024::1798654059::1::::<><><>0<>0<>af3f46a62d6af3e479a1687ac37a10d2<>res://.godot/imported/Stump 4.png-9da5d3ce4e3fa8fe545673f553af501b.ctex::
+Tree1.png::CompressedTexture2D::6950272083223626713::1798654024::1798654059::1::::<><><>0<>0<>e0f1e990ce354276f8f3f1ab42d12bd4<>res://.godot/imported/Tree1.png-b0fec79eb5960e60a2cb5ad095865b47.ctex::
+Tree2.png::CompressedTexture2D::440749361387388888::1798654024::1798654059::1::::<><><>0<>0<>d6aa5d3903e3408c3a1608acfff6b90c<>res://.godot/imported/Tree2.png-525e88397e361b2b9a02040267a60794.ctex::
+Tree3.png::CompressedTexture2D::1251858898515129565::1798654024::1798654059::1::::<><><>0<>0<>2f12b73ff2c2ecf3a607c8babfccbf6b<>res://.godot/imported/Tree3.png-69f724653bc4de5b125767b813cbc147.ctex::
+Tree4.png::CompressedTexture2D::6528322524891127436::1798654024::1798654059::1::::<><><>0<>0<>850efecc453b70465d0c1387a531affb<>res://.godot/imported/Tree4.png-c4eac6d10d160d2f33ab9d3c1a4607fa.ctex::
+::res://assets/spritesheets/resources/Wood/Wood Resource/::1798654023
+Wood Resource.png::CompressedTexture2D::424367417808969052::1798654023::1798654059::1::::<><><>0<>0<>3fc1ae1f35d983a80ab324bd6b95f81e<>res://.godot/imported/Wood Resource.png-5fb5dfa695be5632dd435e06b26dbaf7.ctex::
+::res://assets/spritesheets/terrain/::1798621551
+::res://assets/spritesheets/terrain/Decorations/::1798621551
+::res://assets/spritesheets/terrain/Decorations/Bushes/::1798654041
+Bushe1.png::CompressedTexture2D::6423529883512960758::1798654041::1798654059::1::::<><><>0<>0<>08de03f2d574609c4036a10a72a1ece2<>res://.godot/imported/Bushe1.png-a58b84279b6f645230043027269f473f.ctex::
+Bushe2.png::CompressedTexture2D::3859115241545400834::1798654041::1798654059::1::::<><><>0<>0<>25419cc529ecc37c118feb0cbd23e188<>res://.godot/imported/Bushe2.png-24b4a527b05f71a07a00aef2e674baf3.ctex::
+Bushe3.png::CompressedTexture2D::7518195392832493076::1798654041::1798654061::1::::<><><>0<>0<>5822ab838edf9a4028db6d02553d0a81<>res://.godot/imported/Bushe3.png-e21f8ebcb4e9055165082e2b21bfe7bd.ctex::
+Bushe4.png::CompressedTexture2D::3017722308302233998::1798654041::1798654061::1::::<><><>0<>0<>b2a16b9c8f9fe8d08cc96f0a032fc4bb<>res://.godot/imported/Bushe4.png-902fc57f358fd79e62da11e6a73d092d.ctex::
+::res://assets/spritesheets/terrain/Decorations/Clouds/::1798654041
+Clouds_01.png::CompressedTexture2D::5995174421667146823::1798654041::1798654061::1::::<><><>0<>0<>bf58932265ed861528bedbd53e689fb1<>res://.godot/imported/Clouds_01.png-e45a8847db35697264cbed5892616491.ctex::
+Clouds_02.png::CompressedTexture2D::3618998409917741208::1798654041::1798654061::1::::<><><>0<>0<>7525a226e7757975f14d97dc45d46f84<>res://.godot/imported/Clouds_02.png-b1d40db4a4a881bf77ef39447e6445fc.ctex::
+Clouds_03.png::CompressedTexture2D::8461285119754075016::1798654041::1798654061::1::::<><><>0<>0<>1749af2b06442d21050b8a0086e92134<>res://.godot/imported/Clouds_03.png-abc6cecfb39dfaf4be05d83deec82eb6.ctex::
+Clouds_04.png::CompressedTexture2D::5568536660868801095::1798654041::1798654061::1::::<><><>0<>0<>d098ca304127827060e158e587028304<>res://.godot/imported/Clouds_04.png-ea876387e0535be99f00ac57bf0c0132.ctex::
+Clouds_05.png::CompressedTexture2D::3646749469700779894::1798654041::1798654061::1::::<><><>0<>0<>cd33cd276c1468f6ee567b060397fe08<>res://.godot/imported/Clouds_05.png-568389a12cd567b9d4c0b12f3edb64cb.ctex::
+Clouds_06.png::CompressedTexture2D::2522572299143082935::1798654041::1798654061::1::::<><><>0<>0<>08f8aa200d053dfcd1b3c3dad9dea185<>res://.godot/imported/Clouds_06.png-706f0c5570281f6bcf54bba1aecd3418.ctex::
+Clouds_07.png::CompressedTexture2D::5057725166049568932::1798654041::1798654061::1::::<><><>0<>0<>8ec257913710f37b6e033a663822cba7<>res://.godot/imported/Clouds_07.png-b7364a80f15f68f73aacbabbf89f7945.ctex::
+Clouds_08.png::CompressedTexture2D::7452723885967856932::1798654041::1798654061::1::::<><><>0<>0<>5f97180e1585b10f14b9b2b537eae6cc<>res://.godot/imported/Clouds_08.png-0c669a28e4b1b36cc573356914d32f89.ctex::
+::res://assets/spritesheets/terrain/Decorations/Rocks/::1798654041
+Rock1.png::CompressedTexture2D::4514336857732333143::1798654040::1798654061::1::::<><><>0<>0<>8e5af8cc876f4e84d12aed102f607b97<>res://.godot/imported/Rock1.png-2f58621d0f159a6a9b229572c307ccbd.ctex::
+Rock2.png::CompressedTexture2D::3148777862434728727::1798654040::1798654061::1::::<><><>0<>0<>f1295a6ae0623e71a0a5c05432ea92bc<>res://.godot/imported/Rock2.png-fca1277cf31a8b24b65e01414a9bc16d.ctex::
+Rock3.png::CompressedTexture2D::7822655679684432114::1798654040::1798654061::1::::<><><>0<>0<>ce4f68aeecac93f8ffe3691559f511da<>res://.godot/imported/Rock3.png-edd817fff2f08353422518c95338a01d.ctex::
+Rock4.png::CompressedTexture2D::5820342357276088739::1798654040::1798654061::1::::<><><>0<>0<>6b4a628e7a920c321615bd499b27e44a<>res://.godot/imported/Rock4.png-f3befbea98902798c4c6cbb59f05470e.ctex::
+::res://assets/spritesheets/terrain/Decorations/Rocks in the Water/::1798654041
+Water Rocks_01.png::CompressedTexture2D::6455360160548672120::1798654041::1798654061::1::::<><><>0<>0<>465b31851d3362cf7855787efe858831<>res://.godot/imported/Water Rocks_01.png-de457a5159ce66d7d7a1e8c1d3bf061f.ctex::
+Water Rocks_02.png::CompressedTexture2D::3495552509187409630::1798654041::1798654061::1::::<><><>0<>0<>726302f2bc9e9287dc1df2bf9bceeea8<>res://.godot/imported/Water Rocks_02.png-fa251f6e5bf3edbce157e3ee219be839.ctex::
+Water Rocks_03.png::CompressedTexture2D::3429181768546999445::1798654041::1798654061::1::::<><><>0<>0<>a261f03d5a9864dc0f5250a80d9fcb48<>res://.godot/imported/Water Rocks_03.png-b4d282022a8ebf4c43d747cbee73bbbf.ctex::
+Water Rocks_04.png::CompressedTexture2D::5359779048264511000::1798654041::1798654061::1::::<><><>0<>0<>e3a8f5a5763a6b9acdaeffb1de3968ee<>res://.godot/imported/Water Rocks_04.png-100edc8c8d5dc172efa1f863ffb93841.ctex::
+::res://assets/spritesheets/terrain/Decorations/Rubber Duck/::1798654041
+Rubber duck.png::CompressedTexture2D::5414882295808996778::1798654041::1798654061::1::::<><><>0<>0<>efb7c5d9eb1bfdddfdccd8b7898f4678<>res://.godot/imported/Rubber duck.png-d5ca9cab6458eb25ec341ac312498057.ctex::
+::res://assets/spritesheets/terrain/Tileset/::1798654042
+Shadow.png::CompressedTexture2D::1917370198033501976::1798654041::1798654061::1::::<><><>0<>0<>e2ee3b306b498e3a0eb9a5e3f633abc7<>res://.godot/imported/Shadow.png-1b2c089bee511d69c1cb96f82c27b06b.ctex::
+Tilemap_color1.png::CompressedTexture2D::6698952505703501998::1798654042::1798654061::1::::<><><>0<>0<>7acdb467101ca9857cac71fcfcd5a064<>res://.godot/imported/Tilemap_color1.png-297bc2d068506c047658fdb57981593a.ctex::
+Tilemap_color2.png::CompressedTexture2D::6753865192541505074::1798654041::1798654061::1::::<><><>0<>0<>4c2ebcbf3bb2ef489fdc84b4b6bd1a37<>res://.godot/imported/Tilemap_color2.png-a09c96301a7415e9004a6fe4eccad902.ctex::
+Tilemap_color3.png::CompressedTexture2D::9129492841323122340::1798654041::1798654060::1::::<><><>0<>0<>8d1e0d6eae87ab2697835ec0fe66614d<>res://.godot/imported/Tilemap_color3.png-1d9c41faa44d24e4950872b1191ed04d.ctex::
+Tilemap_color4.png::CompressedTexture2D::871681829934486065::1798654041::1798654060::1::::<><><>0<>0<>78b48adc2ec4f369048a326a99ab009e<>res://.godot/imported/Tilemap_color4.png-6ad6bffa7532a7443cc49ecd757badd9.ctex::
+Tilemap_color5.png::CompressedTexture2D::6065244153973298913::1798654041::1798654060::1::::<><><>0<>0<>8847a2aff66a46c5f14327b680807d58<>res://.godot/imported/Tilemap_color5.png-906999df1b0d40a063833be5c4a8bb31.ctex::
+Water Background color.png::CompressedTexture2D::7019136400217063994::1798654041::1798654060::1::::<><><>0<>0<>1860868ea15d16509ba6479668148bf1<>res://.godot/imported/Water Background color.png-fe8dbe7bf980345ac06fdc4677467e8d.ctex::
+Water Foam.png::CompressedTexture2D::1441063959474744918::1798654042::1798654060::1::::<><><>0<>0<>ff1d445daae68a6896c2cb41e02862b9<>res://.godot/imported/Water Foam.png-bdd74c263fdfa28dc296814cb8de029e.ctex::
+::res://assets/spritesheets/ui/::1798654024
+WorldMap.png::CompressedTexture2D::8334007516560120213::1798654024::1798654061::1::::<><><>0<>0<>7d408535bf36e5cb7f65699be5b605ec<>res://.godot/imported/WorldMap.png-30f2b7c14b3d7e5b6037d62e65b2451f.ctex::
+WorldMap_AllKingdoms.png::CompressedTexture2D::423575664814468098::1798654024::1798654061::1::::<><><>0<>0<>28ca8e5bc1a86b690d01c93e426ee93c<>res://.godot/imported/WorldMap_AllKingdoms.png-039a0d8eddf33ddc7848041e3e5fa70c.ctex::
+::res://assets/spritesheets/ui/cards/::1798654027
+TroopCardConcept.png::CompressedTexture2D::6011430751318771311::1798654027::1798654061::1::::<><><>0<>0<>baf3dea61b6b74570b37baae04b1beb2<>res://.godot/imported/TroopCardConcept.png-f8d3a951df5b51698d6fcbfc57479617.ctex::
+::res://assets/spritesheets/ui/dialogue/::1798654028
+civilian_expressions.png::CompressedTexture2D::3054148948271862309::1798654028::1798654061::1::::<><><>0<>0<>0cbd2ade46aa25e3a5cc79858044db06<>res://.godot/imported/civilian_expressions.png-8121bfd6994d8efcef93b3a69c9c3959.ctex::
+elf_queen_portrait.png::CompressedTexture2D::7856641137239256165::1798654028::1798654061::1::::<><><>0<>0<>12796c2e7545579779b9c0b5c4c5945a<>res://.godot/imported/elf_queen_portrait.png-3a5b7bd60f99688f17e486c194247d39.ctex::
+goblin_king_portrait.png::CompressedTexture2D::6058712785538973457::1798654028::1798654061::1::::<><><>0<>0<>e60e7df5ee878b6fc4d7b51b4bd0bdc8<>res://.godot/imported/goblin_king_portrait.png-60a3a9fdc0d15c0e616364a2c591c3d9.ctex::
+goblin_portrait.tres::AtlasTexture::-1::1798654028::0::1::::<><><>0<>0<><>::res://assets/spritesheets/ui/dialogue/royal_portrait_atlas.png
+hero_expressions.png::CompressedTexture2D::6609702739771565566::1798654028::1798654063::1::::<><><>0<>0<>790500b1e6f4cdffdbccce972c5882f5<>res://.godot/imported/hero_expressions.png-8fe1b6e48423b4f380d557c0ec19a08a.ctex::
+king_portrait.tres::AtlasTexture::-1::1798654028::0::1::::<><><>0<>0<><>::res://assets/spritesheets/ui/dialogue/royal_portrait_atlas.png
+orc_king_portrait.png::CompressedTexture2D::751790677358611575::1798654028::1798654063::1::::<><><>0<>0<>0b0f7f77f394252fbd46042e2576b86c<>res://.godot/imported/orc_king_portrait.png-a7bb0d195d9c7f7d880dde57a49bc2b0.ctex::
+player_portrait.tres::AtlasTexture::-1::1798654028::0::1::::<><><>0<>0<><>::res://assets/spritesheets/ui/dialogue/royal_portrait_atlas.png
+princess_portrait.tres::AtlasTexture::3868451523630010603::1798654028::0::1::::<><><>0<>0<><>::uid://bv7o4rrblkt5h::::res://assets/spritesheets/ui/dialogue/royal_portrait_atlas.png
+royal_expressions.png::CompressedTexture2D::3856311145537272569::1798654028::1798654063::1::::<><><>0<>0<>bf02c631d506869eb40dce78ea99dfa8<>res://.godot/imported/royal_expressions.png-3a212451f841cbf445505e4ed69c3644.ctex::
+royal_portrait_atlas.png::CompressedTexture2D::3927349233362845103::1798654028::1798654063::1::::<><><>0<>0<>33a3b1ae42b9c8c0237efffdb843fb62<>res://.godot/imported/royal_portrait_atlas.png-d242df6fdd3698c395c1a782d0d5a197.ctex::
+::res://assets/spritesheets/ui/icons/::1798654028
+Defense.png::CompressedTexture2D::760884826741756308::1798654027::1798654062::1::::<><><>0<>0<>8ec71b84f6a5b9306f6fe067293a3721<>res://.godot/imported/Defense.png-d8f164d3525f8d43be58b30ba1a9fcbb.ctex::
+Food.png::CompressedTexture2D::3946912382239141906::1798654027::1798654062::1::::<><><>0<>0<>27ab04bac736257794d2595a6fe6e00b<>res://.godot/imported/Food.png-2714b8ea1898ac575c96c90f404d6acd.ctex::
+Gold.png::CompressedTexture2D::3330119307819177083::1798654027::1798654062::1::::<><><>0<>0<>e2616617752918a3f28d8b31aa252912<>res://.godot/imported/Gold.png-7f73a1141fdf5e2a0e8ea69843b9991c.ctex::
+Map.png::CompressedTexture2D::1509313045538876668::1798654027::1798654062::1::::<><><>0<>0<>20193b4cb35ece4d5fd5ab14bd56d9a6<>res://.godot/imported/Map.png-6616e324bf0aea8b2d9c74e81689e688.ctex::
+Meat.svg::CompressedTexture2D::869623877542488358::1798654028::1798654062::1::::<><><>0<>0<>bd69618e6acbf8c195d925f4f5ee9f61<>res://.godot/imported/Meat.svg-74c1f21c7943c8dce842a4a6aa8c5b8f.ctex::
+Milk.svg::CompressedTexture2D::7721243142943468440::1798654027::1798654062::1::::<><><>0<>0<>b878e659a78eeac0699bbfd6cb02ad9d<>res://.godot/imported/Milk.svg-27c39d4f7aa69df9397ec1837d5136c0.ctex::
+Population.png::CompressedTexture2D::4632327893906939661::1798654027::1798654062::1::::<><><>0<>0<>1e425b37f837208ad2566871151ab697<>res://.godot/imported/Population.png-6497707c1410268d023390c0da7e71a9.ctex::
+Reputation.png::CompressedTexture2D::6696531182360396350::1798654027::1798654062::1::::<><><>0<>0<>ee9aa47a633099811cb933c3148ba934<>res://.godot/imported/Reputation.png-8959dc455307216f6accdb5a39690db5.ctex::
+RoyalLetter.png::CompressedTexture2D::3084137026629396701::1798654027::1798654062::1::::<><><>0<>0<>4cab2c477261f3ff9424059a72aa070e<>res://.godot/imported/RoyalLetter.png-d9a56b1d26949a18c8685c8ab9fd3fae.ctex::
+Shop.png::CompressedTexture2D::9036477901823943104::1798654027::1798654062::1::::<><><>0<>0<>ca536e98c9ac50e2d5d3ef59dba52e72<>res://.godot/imported/Shop.png-6ff45973196bb156a9284e67287330c3.ctex::
+Stone.png::CompressedTexture2D::6331598071887235658::1798654027::1798654062::1::::<><><>0<>0<>2dd13db0701b58ab8fe83076bc6af4b5<>res://.godot/imported/Stone.png-bef5b183782784cfe7413533fe19d6cd.ctex::
+Storage.png::CompressedTexture2D::7066653403283715459::1798654027::1798654062::1::::<><><>0<>0<>fc6176a9ed9b517bf334fe61636227b9<>res://.godot/imported/Storage.png-c77c696152466e862bf0386a385cddea.ctex::
+Timer.png::CompressedTexture2D::4208153758605419909::1798654027::1798654062::1::::<><><>0<>0<>00dfda11b9ba73a65763f6bc99f6275e<>res://.godot/imported/Timer.png-9cb2d03e6ec872d2c577bc10768ab957.ctex::
+TutorialArrow.png::CompressedTexture2D::7025759325765136033::1798654028::1798654062::1::::<><><>0<>0<>a4ecf8e33766af37e06d5cc650b9e29c<>res://.godot/imported/TutorialArrow.png-71f020c55f066b6b42b8dac2a92c1742.ctex::
+Wheat.svg::CompressedTexture2D::685886278159969119::1798654028::1798654062::1::::<><><>0<>0<>ef7e7b1f0f7f4d3177f94ed305e103c3<>res://.godot/imported/Wheat.svg-9e985289c65fe2d2389f4f0b52ed9518.ctex::
+Wood.png::CompressedTexture2D::8023941905168982324::1798654027::1798654062::1::::<><><>0<>0<>9d90374c5fee5c5de3e659efdd404cb9<>res://.godot/imported/Wood.png-9f36505aa70666b889fc69f80a456996.ctex::
+Wool.svg::CompressedTexture2D::7449905822984598252::1798654027::1798654061::1::::<><><>0<>0<>55c754529ef6d46b17940ee314705ca5<>res://.godot/imported/Wool.svg-66d54c1434f1c83c1bb94491753e4cbb.ctex::
+Workers.png::CompressedTexture2D::6695654481743094570::1798654027::1798654061::1::::<><><>0<>0<>b0658f2c7cd376db8ff456d9df9f55d1<>res://.godot/imported/Workers.png-f96770cbb3bb10a0c594b3565858ac2b.ctex::
+::res://assets/spritesheets/ui/UI Banners from the store page/::1798621552
+::res://assets/spritesheets/ui/UI Banners from the store page/Banner/::1798654029
+Banner.png::CompressedTexture2D::8826607531636399987::1798654029::1798654062::1::::<><><>0<>0<>da610b30eda4e36e7308e692336e3bb0<>res://.godot/imported/Banner.png-2fcbb0f36e36f04159bb596d8e76a82e.ctex::
+Slots.png::CompressedTexture2D::3322252952020262201::1798654029::1798654061::1::::<><><>0<>0<>4822d3a65298ecd9af0f014e38ef2094<>res://.godot/imported/Slots.png-7bfa470643fccc5c32f4a2a03ed3425e.ctex::
+::res://assets/spritesheets/ui/UI Banners from the store page/Ribbons/::1798654029
+Ribbon_Black.png::CompressedTexture2D::6034353819428720187::1798654029::1798654062::1::::<><><>0<>0<>185224b0ddfca62913f99662cb3cd91b<>res://.godot/imported/Ribbon_Black.png-f2169f0668cc2b8cffef770067f5eda5.ctex::
+Ribbon_Blue.png::CompressedTexture2D::7803088383673764572::1798654029::1798654062::1::::<><><>0<>0<>8287bd5c04d0406047a08d2fc37597d1<>res://.godot/imported/Ribbon_Blue.png-4a6aee9913052dec94670ee662810847.ctex::
+Ribbon_Purple.png::CompressedTexture2D::799577059669782288::1798654029::1798654062::1::::<><><>0<>0<>7c1721e609dbe0a25e0e28bca43c8383<>res://.godot/imported/Ribbon_Purple.png-dd37908c8bb9c4529c94bca423439196.ctex::
+Ribbon_Red.png::CompressedTexture2D::8275753623277834005::1798654028::1798654062::1::::<><><>0<>0<>0bc8eb8f40f0762b77764034a3055dd1<>res://.godot/imported/Ribbon_Red.png-c72d21150e955bb721c1135d8dbd707d.ctex::
+Ribbon_Yellow.png::CompressedTexture2D::5203489759491441698::1798654029::1798654062::1::::<><><>0<>0<>0d9924f4cb008ad233ecfea9bcc94171<>res://.godot/imported/Ribbon_Yellow.png-10d5de2fe39dbedf08934723bb73fe19.ctex::
+::res://assets/spritesheets/ui/UI Elements/::1798621557
+::res://assets/spritesheets/ui/UI Elements/Banners/::1798654024
+Banner.png::CompressedTexture2D::1168836543174002987::1798654024::1798654061::1::::<><><>0<>0<>50a7810fccd3867ad6abc9fce0e54e4f<>res://.godot/imported/Banner.png-60beed10e458078a0d45b177599a0392.ctex::
+Banner_Slots.png::CompressedTexture2D::2261208591648377801::1798654024::1798654061::1::::<><><>0<>0<>d7c0b1ffd59884b111d23a08d18c2f3e<>res://.godot/imported/Banner_Slots.png-c99c4138e1e7b3b534d5d3d8b96813d4.ctex::
+::res://assets/spritesheets/ui/UI Elements/Bars/::1798654026
+BigBar_Base.png::CompressedTexture2D::5528016496772598729::1798654026::1798654061::1::::<><><>0<>0<>4cd657dac2eaa0ac54dc2479e6c2b600<>res://.godot/imported/BigBar_Base.png-7e9fcee4cc92a009f3a5534973515a77.ctex::
+BigBar_Fill.png::CompressedTexture2D::2348898096980090409::1798654026::1798654061::1::::<><><>0<>0<>cdea136e5d92f95d7856fd560df0a880<>res://.godot/imported/BigBar_Fill.png-f8e5626d2eec7298a895837c3eeea6fc.ctex::
+SmallBar_Base.png::CompressedTexture2D::7867904225570889629::1798654026::1798654060::1::::<><><>0<>0<>d6c8d013431762a3d56c9cf13c518a1c<>res://.godot/imported/SmallBar_Base.png-a6fcff4b55985deba76653d4ef8b53fd.ctex::
+SmallBar_Fill.png::CompressedTexture2D::5523612104205956052::1798654026::1798654060::1::::<><><>0<>0<>f2d9ee7c12076f2d4ebb06b033f6daf5<>res://.godot/imported/SmallBar_Fill.png-de96d05008c3fbe80437186b64e48174.ctex::
+::res://assets/spritesheets/ui/UI Elements/Buttons/::1798654025
+BigBlueButton_Pressed.png::CompressedTexture2D::5603087535052151498::1798654025::1798654060::1::::<><><>0<>0<>0e46581bd26afe92955e2967f33e5ad8<>res://.godot/imported/BigBlueButton_Pressed.png-f79f0df15a8ef87b532c1245fecbb63d.ctex::
+BigBlueButton_Regular.png::CompressedTexture2D::7872823121109812706::1798654025::1798654060::1::::<><><>0<>0<>104919005e7d5f967097571f988940a0<>res://.godot/imported/BigBlueButton_Regular.png-d5c5e0d82a35197211df0b2879c86853.ctex::
+BigRedButton_Pressed.png::CompressedTexture2D::1580070451700618988::1798654025::1798654060::1::::<><><>0<>0<>4d7604a1c6bde3f79f0cf8bedce52578<>res://.godot/imported/BigRedButton_Pressed.png-f4549b29ad11a2e0f9a17560047e4788.ctex::
+BigRedButton_Regular.png::CompressedTexture2D::3678248335380141737::1798654025::1798654060::1::::<><><>0<>0<>45b7dbe6f1316b0832bb938fb3cc1b91<>res://.godot/imported/BigRedButton_Regular.png-834f38b6593bc2a46a49a0b19fccbdee.ctex::
+SmallBlueRoundButton_Pressed.png::CompressedTexture2D::7251098469215209937::1798654025::1798654060::1::::<><><>0<>0<>63e4b678568267e9ab50f7263aca7c91<>res://.godot/imported/SmallBlueRoundButton_Pressed.png-d2787eb9230abbfb281a53793d2a783f.ctex::
+SmallBlueRoundButton_Regular.png::CompressedTexture2D::3852455729774850541::1798654025::1798654060::1::::<><><>0<>0<>a132fab25d0639dc48334111795fed3f<>res://.godot/imported/SmallBlueRoundButton_Regular.png-7374e969ad8b769b2044059a6fe3548c.ctex::
+SmallBlueSquareButton_Pressed.png::CompressedTexture2D::8202708206668960667::1798654025::1798654060::1::::<><><>0<>0<>6f4e22253b662225646461d4ee548deb<>res://.godot/imported/SmallBlueSquareButton_Pressed.png-1a8d15c6b5061b20d7e972de250a0c31.ctex::
+SmallBlueSquareButton_Regular.png::CompressedTexture2D::8821181201700069647::1798654025::1798654060::1::::<><><>0<>0<>8f79efb521f31f46d3831ce736c050f7<>res://.godot/imported/SmallBlueSquareButton_Regular.png-e1da4ddbfd89d9af645bcdabdffb1e23.ctex::
+SmallRedRoundButton_Pressed.png::CompressedTexture2D::8067154964073425993::1798654025::1798654060::1::::<><><>0<>0<>5d3d9b71a8d235b567cd9fdf6c0ca9c0<>res://.godot/imported/SmallRedRoundButton_Pressed.png-c7c7de2896a9d04d7a63bd983dd3bcb4.ctex::
+SmallRedRoundButton_Regular.png::CompressedTexture2D::8609787865467220957::1798654025::1798654060::1::::<><><>0<>0<>6e0d73882e0f55c668c6fa5f281f1ba2<>res://.godot/imported/SmallRedRoundButton_Regular.png-37cc0d5a157ae1fb4a1b73505ec3212c.ctex::
+SmallRedSquareButton_Pressed.png::CompressedTexture2D::5397049417768745433::1798654025::1798654060::1::::<><><>0<>0<>b7a326f3b0fedc58d06b51648569cff6<>res://.godot/imported/SmallRedSquareButton_Pressed.png-380169c6255a6940ad7fc1108c2e5776.ctex::
+SmallRedSquareButton_Regular.png::CompressedTexture2D::4529732987541278982::1798654025::1798654060::1::::<><><>0<>0<>b2d37a0cd3d5af50a8fb1315f5616676<>res://.godot/imported/SmallRedSquareButton_Regular.png-0150229f8e119ac4b170be4fc4471936.ctex::
+TinyRoundBlueButton.png::CompressedTexture2D::3677884816137017323::1798654025::1798654060::1::::<><><>0<>0<>9e887a19f95bfde52821c7ceff17d59a<>res://.godot/imported/TinyRoundBlueButton.png-b6a264b0c8ba8f528873cfb4c5ffb8e3.ctex::
+TinyRoundRedButton.png::CompressedTexture2D::7789134548514215806::1798654025::1798654060::1::::<><><>0<>0<>c9dc61f8c4ece7b16c33ceb3914dd6b9<>res://.godot/imported/TinyRoundRedButton.png-455f00a6b81dd0f3abb005d1bdde6ab7.ctex::
+TinySquareBlueButton.png::CompressedTexture2D::5229381914704164684::1798654025::1798654060::1::::<><><>0<>0<>d649c81b0b8f05dafd8127bff2d791dd<>res://.godot/imported/TinySquareBlueButton.png-1b0719553cb12b83653dd8f44fce22ba.ctex::
+TinySquareRedButton.png::CompressedTexture2D::4104757410283109713::1798654025::1798654060::1::::<><><>0<>0<>e96f68689f95180dcbc89cba6afb435a<>res://.godot/imported/TinySquareRedButton.png-74d4d25a6c4853b45664186c81a95148.ctex::
+::res://assets/spritesheets/ui/UI Elements/Cursors/::1798654027
+Cursor_01.png::CompressedTexture2D::5099840135958763265::1798654027::1798654060::1::::<><><>0<>0<>cd02a9b73b9d2347986e7d54ad425aed<>res://.godot/imported/Cursor_01.png-9afa5621c62a945a636375337ab1e86c.ctex::
+Cursor_02.png::CompressedTexture2D::3747318371778085419::1798654027::1798654060::1::::<><><>0<>0<>8ec997f12c4f4e991c9ad943c068531b<>res://.godot/imported/Cursor_02.png-1c10bf96bc485cd5c0ba4e517ade520d.ctex::
+Cursor_03.png::CompressedTexture2D::389487526468182802::1798654026::1798654060::1::::<><><>0<>0<>7f32e94e13112449d8be3a49eb738043<>res://.godot/imported/Cursor_03.png-d7981fff8ebee86e0396cd4476fad4c7.ctex::
+Cursor_04.png::CompressedTexture2D::1247889421849169149::1798654027::1798654060::1::::<><><>0<>0<>81a8c8ab3c449583de7f5009f89fad6e<>res://.godot/imported/Cursor_04.png-36974c6e7c85caa2e62ea89172cf2b75.ctex::
+::res://assets/spritesheets/ui/UI Elements/Human Avatars/::1798654026
+Avatars_01.png::CompressedTexture2D::8935702302651261984::1798654026::1798654060::1::::<><><>0<>0<>1ab27f15c3124e3c255d521d92f9078d<>res://.godot/imported/Avatars_01.png-a2462be8f20c569eb394da86e927db8c.ctex::
+Avatars_02.png::CompressedTexture2D::8618883081961382189::1798654026::1798654060::1::::<><><>0<>0<>7bdbcbefd1dbc3f65ebeea1db17c302b<>res://.godot/imported/Avatars_02.png-0c76f96295c8d7402e429f956cf819c6.ctex::
+Avatars_03.png::CompressedTexture2D::1896499965748763330::1798654026::1798654060::1::::<><><>0<>0<>2b5f53e0922aaf04682b86539ccfb658<>res://.godot/imported/Avatars_03.png-c470256116f01274333e0495cdf5d57c.ctex::
+Avatars_04.png::CompressedTexture2D::2227288394082296605::1798654026::1798654060::1::::<><><>0<>0<>b23d7904ccd2948002f8320e27ce60f9<>res://.godot/imported/Avatars_04.png-512d23a0d48c6dc9d08efa6f7cdee67f.ctex::
+Avatars_05.png::CompressedTexture2D::5574349673760321764::1798654026::1798654060::1::::<><><>0<>0<>4cfda24675057b33e0ef0c9d3e7b33bb<>res://.godot/imported/Avatars_05.png-a56f0bcae0df9b8d7e0c86682bb71c74.ctex::
+Avatars_06.png::CompressedTexture2D::5525810000260722551::1798654026::1798654060::1::::<><><>0<>0<>a70741435f7eb1cf05d8d42830df8458<>res://.godot/imported/Avatars_06.png-c00f0fb0b6c3eed57d72f9a53ddd116b.ctex::
+Avatars_07.png::CompressedTexture2D::354488114163637270::1798654026::1798654060::1::::<><><>0<>0<>ae8166270c0615e2f3c15c106081760e<>res://.godot/imported/Avatars_07.png-93f78b352843b85da60def0f966a6fac.ctex::
+Avatars_08.png::CompressedTexture2D::1531353157574902073::1798654026::1798654060::1::::<><><>0<>0<>b03e2985b3571452025ad529a1c24584<>res://.godot/imported/Avatars_08.png-af8d52a900eea2d5fb9ad588f3784ff7.ctex::
+Avatars_09.png::CompressedTexture2D::6787282699293608265::1798654026::1798654060::1::::<><><>0<>0<>cd3ec279b5ebbb2137a7df6c05bcd593<>res://.godot/imported/Avatars_09.png-a4587dfa758c81ba0a267e75301a727d.ctex::
+Avatars_10.png::CompressedTexture2D::7689183898566200385::1798654026::1798654060::1::::<><><>0<>0<>603a6d8b2fadf3817d7decfb16cef5ec<>res://.godot/imported/Avatars_10.png-d0acf664646330d533592d11e2c850f2.ctex::
+Avatars_11.png::CompressedTexture2D::5404280055215848582::1798654026::1798654060::1::::<><><>0<>0<>0d9f43228f89cdb295fb052855460b83<>res://.godot/imported/Avatars_11.png-3f53a03642f6009c186b0e80285da404.ctex::
+Avatars_12.png::CompressedTexture2D::8622869070575159555::1798654026::1798654060::1::::<><><>0<>0<>4ab141bc26f7c27fa8f4f11556fcd961<>res://.godot/imported/Avatars_12.png-cef011536e35b6cdb7dd37343a7da1ec.ctex::
+Avatars_13.png::CompressedTexture2D::2543537931609642987::1798654026::1798654060::1::::<><><>0<>0<>2defa0b5e786f1fb3176fd71a79363d6<>res://.godot/imported/Avatars_13.png-c980971eeee3342dd15268183aa0f48b.ctex::
+Avatars_14.png::CompressedTexture2D::6586489070786357381::1798654026::1798654060::1::::<><><>0<>0<>c402ef9b35460ad6f64e6a07df5f897b<>res://.godot/imported/Avatars_14.png-432abf76ffcd18163b6b42bfb0f6748d.ctex::
+Avatars_15.png::CompressedTexture2D::5726460470917063714::1798654026::1798654060::1::::<><><>0<>0<>263018a97fc30d2e533972d19d438973<>res://.godot/imported/Avatars_15.png-07c0af9d8e821234b40237b1cc78474f.ctex::
+Avatars_16.png::CompressedTexture2D::1639990738984030232::1798654026::1798654060::1::::<><><>0<>0<>42e9450dba53b3ad3e272dc2d22223b7<>res://.godot/imported/Avatars_16.png-aca8791f358d08bb47af3ba4e0be3ef5.ctex::
+Avatars_17.png::CompressedTexture2D::4037608096250285407::1798654026::1798654060::1::::<><><>0<>0<>e67e1b10d6499da25ab5e51345914130<>res://.godot/imported/Avatars_17.png-eb74eff6421ec7c1c0daa2b61e88fe3e.ctex::
+Avatars_18.png::CompressedTexture2D::9032146048500673325::1798654026::1798654060::1::::<><><>0<>0<>56cedbac5ccfd73fe950ed18b337b41b<>res://.godot/imported/Avatars_18.png-58ba725aeb489fe85c7f88a24532d46e.ctex::
+Avatars_19.png::CompressedTexture2D::202179411717614135::1798654026::1798654060::1::::<><><>0<>0<>ead2cd1782f7f4b76d9e26648245199d<>res://.godot/imported/Avatars_19.png-09b066d010a7688678c1df4d5eccf75e.ctex::
+Avatars_20.png::CompressedTexture2D::8089476800492773327::1798654026::1798654060::1::::<><><>0<>0<>22296cdf1715f31c4e8f7fe6b43ed560<>res://.godot/imported/Avatars_20.png-090cb273f11ae6f1cbbbfef43472e085.ctex::
+Avatars_21.png::CompressedTexture2D::3608372672920032029::1798654026::1798654060::1::::<><><>0<>0<>70d2c6ffbd5da529142b72bf4b48117f<>res://.godot/imported/Avatars_21.png-56207af1b534ea228f624f4ab8febef8.ctex::
+Avatars_22.png::CompressedTexture2D::4176309480333995765::1798654026::1798654060::1::::<><><>0<>0<>4e0d0e1d708098e3ca7386f9d5678d6e<>res://.godot/imported/Avatars_22.png-b98e1b60248214958c5fd375ae1b4ec1.ctex::
+Avatars_23.png::CompressedTexture2D::6306205010119647653::1798654026::1798654060::1::::<><><>0<>0<>01db3a8e2c004db3364e5d6c9485ac69<>res://.godot/imported/Avatars_23.png-75242d739ba3e1ddf40922025a4811a7.ctex::
+Avatars_24.png::CompressedTexture2D::7227024663731255349::1798654026::1798654060::1::::<><><>0<>0<>41a204729e93923cfa4296dcd1003e7c<>res://.godot/imported/Avatars_24.png-c6a0de2479d13eb64420d3ed1ca6e858.ctex::
+Avatars_25.png::CompressedTexture2D::4232270139558621394::1798654026::1798654060::1::::<><><>0<>0<>c7c7f9c0c3350c9b765aa62283041cd6<>res://.godot/imported/Avatars_25.png-6fdd107e5eddac06a8ff18836cddf6da.ctex::
+::res://assets/spritesheets/ui/UI Elements/Icons/::1798654025
+Icon_01.png::CompressedTexture2D::2530384512753461290::1798654024::1798654060::1::::<><><>0<>0<>70ea986ee8cf2d715ec8b3442f4b9c64<>res://.godot/imported/Icon_01.png-aa12ee6989aed23262f02a1cdbb78864.ctex::
+Icon_02.png::CompressedTexture2D::6172243865647053194::1798654024::1798654060::1::::<><><>0<>0<>7f03c07ee54333352071392f32fcf670<>res://.godot/imported/Icon_02.png-3c4e0baa47917247a3c6d1af30d9bce1.ctex::
+Icon_03.png::CompressedTexture2D::3299657373863765229::1798654024::1798654060::1::::<><><>0<>0<>9aea725bef38f9c4af9d76d931929933<>res://.godot/imported/Icon_03.png-966a444c70a35768d84fa1957acde5c1.ctex::
+Icon_04.png::CompressedTexture2D::2525534159182511905::1798654025::1798654060::1::::<><><>0<>0<>2232e67ada639660803c717a59ffe10c<>res://.godot/imported/Icon_04.png-b5be345cd3c52a9ecc23371b95049532.ctex::
+Icon_05.png::CompressedTexture2D::997480025039419654::1798654024::1798654060::1::::<><><>0<>0<>d4ffc0d5704d4ff790b27d5ef32372fe<>res://.godot/imported/Icon_05.png-165a73db06d2e77c4f84b0b11632ee31.ctex::
+Icon_06.png::CompressedTexture2D::3062925360016019460::1798654024::1798654060::1::::<><><>0<>0<>bce8f08654b2943a02d786ab233e8bc4<>res://.godot/imported/Icon_06.png-91404c977c65f515865f7af67a963708.ctex::
+Icon_07.png::CompressedTexture2D::8099052647659349464::1798654025::1798654060::1::::<><><>0<>0<>a48549be848fc21663a6c76df835985c<>res://.godot/imported/Icon_07.png-e45af0244591f2f179fa525f2f7934ad.ctex::
+Icon_08.png::CompressedTexture2D::7127438499942108032::1798654024::1798654060::1::::<><><>0<>0<>ba1359eeb4647a9dc65279f7afe66250<>res://.godot/imported/Icon_08.png-d3d56268c8169f9a5d721ee337064946.ctex::
+Icon_09.png::CompressedTexture2D::2618930427132479925::1798654024::1798654060::1::::<><><>0<>0<>e49fec617345d96ecb15827d349ac442<>res://.godot/imported/Icon_09.png-83a3304ed01e6604ca6dc9fd568fd296.ctex::
+Icon_10.png::CompressedTexture2D::2643446232347199666::1798654024::1798654060::1::::<><><>0<>0<>31095ab19e68f1eb0a6918999bc8a975<>res://.godot/imported/Icon_10.png-e035395b4210ff664fe2736f022df493.ctex::
+Icon_11.png::CompressedTexture2D::718370298195012313::1798654024::1798654060::1::::<><><>0<>0<>5e0bfd8055b6e78d115b64a4f19d0b34<>res://.godot/imported/Icon_11.png-1113ec596b53527c56d02759510891ff.ctex::
+Icon_12.png::CompressedTexture2D::847143710725972789::1798654024::1798654060::1::::<><><>0<>0<>e8553329b6f560aa77000388e70c4b7a<>res://.godot/imported/Icon_12.png-69a9c6c6a349eca3cbee25709007e9cc.ctex::
+::res://assets/spritesheets/ui/UI Elements/Papers/::1798654027
+RegularPaper.png::CompressedTexture2D::7035788898985937551::1798654027::1798654060::1::::<><><>0<>0<>9ab20070b6e8e86901bc06bc18a4b5d5<>res://.godot/imported/RegularPaper.png-efa101544e36a1471913338f826aaaf7.ctex::
+SpecialPaper.png::CompressedTexture2D::9171865329560486558::1798654027::1798654060::1::::<><><>0<>0<>910ac3401032d7bab3636cb1eda22ec6<>res://.godot/imported/SpecialPaper.png-70315e0fefa3086867864c0220d80c3a.ctex::
+::res://assets/spritesheets/ui/UI Elements/Ribbons/::1798654027
+BigRibbons.png::CompressedTexture2D::2866773790254964237::1798654027::1798654060::1::::<><><>0<>0<>92548948c86d1e263546ce5b0f96807c<>res://.godot/imported/BigRibbons.png-35012853eaae631b7b789228bc3808ff.ctex::
+SmallRibbons.png::CompressedTexture2D::8785094731967462598::1798654027::1798654060::1::::<><><>0<>0<>a1ee00a0717ff1a742f448d5b2b706d0<>res://.godot/imported/SmallRibbons.png-78c54ac9f68f9f88b7bb409fffbdbb20.ctex::
+::res://assets/spritesheets/ui/UI Elements/Swords/::1798654025
+Swords.png::CompressedTexture2D::2058955604018640720::1798654025::1798654060::1::::<><><>0<>0<>7eed7a41c163e6307f8e91b3bc300db3<>res://.godot/imported/Swords.png-0ba4c7d0324187e98085498d5a8bde09.ctex::
+::res://assets/spritesheets/ui/UI Elements/Wood Table/::1798654027
+WoodTable.png::CompressedTexture2D::3100373591347797926::1798654027::1798654060::1::::<><><>0<>0<>a9a7715959a4955ab285a3793e227527<>res://.godot/imported/WoodTable.png-5572acc101354a54ea7b7d49b92bb0f0.ctex::
+WoodTable_Slots.png::CompressedTexture2D::6733553179875070068::1798654027::1798654060::1::::<><><>0<>0<>eade9efbe73de0e0832dceb0fbcaa6d1<>res://.godot/imported/WoodTable_Slots.png-b48f2fba1239cec98bcd4d9ad76ef438.ctex::
+::res://data/::1798621559
+::res://data/troops/::1798621559
+::res://data/troops/upgrade_frames/::1798654045
+archer_black.tres::SpriteFrames::-1::1798654045::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/black/Archer_Idle.png<>res://assets/spritesheets/characters/archer/black/Archer_Run.png<>res://assets/spritesheets/characters/archer/black/Archer_Shoot.png
+archer_purple.tres::SpriteFrames::-1::1798654045::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/purple/Archer_Idle.png<>res://assets/spritesheets/characters/archer/purple/Archer_Run.png<>res://assets/spritesheets/characters/archer/purple/Archer_Shoot.png
+archer_yellow.tres::SpriteFrames::-1::1798654045::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/yellow/Archer_Idle.png<>res://assets/spritesheets/characters/archer/yellow/Archer_Run.png<>res://assets/spritesheets/characters/archer/yellow/Archer_Shoot.png
+warrior_black.tres::SpriteFrames::-1::1798654045::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/warrior/black/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/black/Warrior_Run.png<>res://assets/spritesheets/characters/warrior/black/Warrior_Attack1.png
+warrior_purple.tres::SpriteFrames::-1::1798654045::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/warrior/purple/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/purple/Warrior_Run.png<>res://assets/spritesheets/characters/warrior/purple/Warrior_Attack1.png
+warrior_yellow.tres::SpriteFrames::-1::1798654045::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/warrior/yellow/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/yellow/Warrior_Run.png<>res://assets/spritesheets/characters/warrior/yellow/Warrior_Attack1.png
+::res://scenes/::1798654045
+tree1.tscn::PackedScene::5652531544970300511::1798654045::0::1::::<><><>0<>0<><>::uid://c6a073omf83l2::::res://assets/spritesheets/resources/Wood/Trees/Tree1.png
+tree2.tscn::PackedScene::838731146282325732::1798654045::0::1::::<><><>0<>0<><>::uid://gjrcvxrk5pi3::::res://assets/spritesheets/resources/Wood/Trees/Tree2.png
+tree3.tscn::PackedScene::7926622816814302579::1798654045::0::1::::<><><>0<>0<><>::uid://r3n6yy54jisb::::res://assets/spritesheets/resources/Wood/Trees/Tree3.png
+tree4.tscn::PackedScene::6182330556315831408::1798654045::0::1::::<><><>0<>0<><>::uid://c0amrva0nxriq::::res://assets/spritesheets/resources/Wood/Trees/Tree4.png
+::res://scenes/buildings/::1798654047
+archery.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/archery/blue/Archery.png
+barracks.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/barracks/blue/Barracks.png
+castle.tscn::PackedScene::4579389030284195232::1798654047::0::1::::<><><>0<>0<><>::uid://dx5c74t3e3ws8::::res://assets/spritesheets/buildings/castle/blue/Castle.png
+fire_stand.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://scripts/buildings/fire_stand.gd<>res://assets/spritesheets/buildings/decorations/FireStand.png
+house1.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/house1/blue/House1.png
+house2.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/house2/blue/House2.png
+house3.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/house3/blue/House3.png
+monastery.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/monastery/blue/Monastery.png
+tower.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/tower/blue/Tower.png
+::res://scenes/buildings/enemy/::1798654047
+dragon_volcano.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/enemy/dragon_volcano.png
+goblin_hut.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/enemy/goblin_hut.png
+orc_cave.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/buildings/enemy/orc_cave.png
+::res://scenes/characters/::1798654047
+blue_player_warrior.tscn::PackedScene::6708432953214845357::1798654047::0::1::::<><><>0<>0<><>::uid://ukf336i3305j::::res://scripts/characters/player.gd<>uid://dq80sh8nyo23p::::res://assets/spritesheets/characters/warrior/blue/Warrior_Attack1.png<>uid://dkllj0a3uwakq::::res://assets/spritesheets/characters/warrior/blue/Warrior_Attack2.png<>uid://r8yapu6p6uh::::res://assets/spritesheets/characters/warrior/blue/Warrior_Guard.png<>uid://c6alonspxbf3l::::res://assets/spritesheets/characters/warrior/blue/Warrior_Idle.png<>uid://dkalevp40m6uy::::res://assets/spritesheets/characters/warrior/blue/Warrior_Run.png
+chapter_commander.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/warrior/blue/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/blue/Warrior_Run.png<>res://assets/spritesheets/characters/warrior/blue/Warrior_Attack1.png<>res://assets/spritesheets/characters/warrior/blue/Warrior_Guard.png<>res://assets/spritesheets/characters/warrior/blue/Warrior_Attack2.png
+princess.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/npcs/Princess_Animations.png
+::res://scenes/cutscenes/::1798654046
+castle_interior.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/cutscenes/castle_interior.gd<>res://assets/backgrounds/cutscenes/castle_interior.webp<>res://assets/spritesheets/characters/royal_blue/King_Blue_Spritesheet_v2.png<>res://assets/spritesheets/characters/npcs/Princess_Animations.png<>res://assets/spritesheets/characters/warrior/blue/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/blue/Warrior_Run.png<>res://assets/spritesheets/characters/lancer/blue/Lancer_Idle.png<>res://scenes/buildings/fire_stand.tscn<>res://scenes/ui/dialogue_panel.tscn<>res://scripts/cutscenes/castle_clouds.gdshader<>res://assets/audio/sfx/dialogue.wav
+::res://scenes/effects/::1798621560
+::res://scenes/effects/units/::1798621560
+::res://scenes/effects/units/black/::1798654046
+arrow.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/black/Arrow.png
+heal_effect.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/monk/black/Heal_Effect.png
+::res://scenes/effects/units/blue/::1798654046
+arrow.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/blue/Arrow.png
+::res://scenes/effects/units/purple/::1798654046
+arrow.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/purple/Arrow.png
+heal_effect.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/monk/purple/Heal_Effect.png
+::res://scenes/effects/units/red/::1798654046
+arrow.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/red/Arrow.png
+heal_effect.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/monk/red/Heal_Effect.png
+::res://scenes/effects/units/yellow/::1798654046
+arrow.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/yellow/Arrow.png
+heal_effect.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/monk/yellow/Heal_Effect.png
+::res://scenes/enemies/::1798654047
+elfarcher.tscn::PackedScene::6327991242479534416::1798654047::0::1::::<><><>0<>0<><>::uid://crixg5x7qrxya::::res://scripts/combat/chapter_actor.gd<>uid://dmt8fxhuh0u7m::::res://assets/spritesheets/characters/enemies/organized/Elf_Spritesheet.png
+goblinarcher.tscn::PackedScene::7757271805352404278::1798654047::0::1::::<><><>0<>0<><>::uid://crixg5x7qrxya::::res://scripts/combat/chapter_actor.gd<>uid://d3x2pg4rym0o::::res://assets/spritesheets/characters/enemies/organized/Goblin_Archer_Spritesheet.png
+goblinwarrior.tscn::PackedScene::2652866839924505511::1798654047::0::1::::<><><>0<>0<><>::uid://crixg5x7qrxya::::res://scripts/combat/chapter_actor.gd<>uid://bbg7f3478swld::::res://assets/spritesheets/characters/enemies/organized/Goblin_Warrior_Spritesheet.png
+orc.tscn::PackedScene::7064985139252718184::1798654047::0::1::::<><><>0<>0<><>::uid://crixg5x7qrxya::::res://scripts/combat/chapter_actor.gd<>uid://c38o3oqegjt5i::::res://assets/spritesheets/characters/enemies/organized/Orc_Spritesheet.png
+slime.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/enemies/organized/Slime_Right_Spritesheet.png
+volcanic_dragon.tscn::PackedScene::2182013962961587602::1798654047::0::1::::<><><>0<>0<><>::uid://dpiiq6ul12iec::::res://assets/spritesheets/characters/enemies/organized/ElementalDragons/Ember.png<>uid://wtdyj5vlnubo::::res://assets/spritesheets/characters/enemies/organized/ElementalDragons/Ember_Ground.png<>uid://lapndrmhqa7g::::res://scripts/combat/dragon_boss.gd
+::res://scenes/enemies/red/::1798654047
+archer.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/red/Archer_Idle.png<>res://assets/spritesheets/characters/archer/red/Archer_Run.png<>res://assets/spritesheets/characters/archer/red/Archer_Shoot.png
+lancer.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/lancer/red/Lancer_Idle.png<>res://assets/spritesheets/characters/lancer/red/Lancer_Run.png<>res://assets/spritesheets/characters/lancer/red/Lancer_Down_Attack.png<>res://assets/spritesheets/characters/lancer/red/Lancer_DownRight_Attack.png<>res://assets/spritesheets/characters/lancer/red/Lancer_Right_Attack.png<>res://assets/spritesheets/characters/lancer/red/Lancer_Up_Attack.png<>res://assets/spritesheets/characters/lancer/red/Lancer_UpRight_Attack.png<>res://assets/spritesheets/characters/lancer/red/Lancer_Down_Defence.png<>res://assets/spritesheets/characters/lancer/red/Lancer_DownRight_Defence.png<>res://assets/spritesheets/characters/lancer/red/Lancer_Right_Defence.png<>res://assets/spritesheets/characters/lancer/red/Lancer_Up_Defence.png<>res://assets/spritesheets/characters/lancer/red/Lancer_UpRight_Defence.png
+monk.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/monk/red/Idle.png<>res://assets/spritesheets/characters/monk/red/Run.png<>res://assets/spritesheets/characters/monk/red/Heal.png
+warrior.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/warrior/red/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/red/Warrior_Run.png<>res://assets/spritesheets/characters/warrior/red/Warrior_Attack1.png<>res://assets/spritesheets/characters/warrior/red/Warrior_Attack2.png<>res://assets/spritesheets/characters/warrior/red/Warrior_Guard.png
+worker.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/worker/red/Pawn_Idle.png<>res://assets/spritesheets/characters/worker/red/Pawn_Run.png<>res://assets/spritesheets/characters/worker/red/Pawn_Idle Axe.png<>res://assets/spritesheets/characters/worker/red/Pawn_Idle Gold.png<>res://assets/spritesheets/characters/worker/red/Pawn_Idle Hammer.png<>res://assets/spritesheets/characters/worker/red/Pawn_Idle Knife.png<>res://assets/spritesheets/characters/worker/red/Pawn_Idle Meat.png<>res://assets/spritesheets/characters/worker/red/Pawn_Idle Pickaxe.png<>res://assets/spritesheets/characters/worker/red/Pawn_Idle Wood.png<>res://assets/spritesheets/characters/worker/red/Pawn_Interact Axe.png<>res://assets/spritesheets/characters/worker/red/Pawn_Interact Hammer.png<>res://assets/spritesheets/characters/worker/red/Pawn_Interact Knife.png<>res://assets/spritesheets/characters/worker/red/Pawn_Interact Pickaxe.png<>res://assets/spritesheets/characters/worker/red/Pawn_Run Axe.png<>res://assets/spritesheets/characters/worker/red/Pawn_Run Gold.png<>res://assets/spritesheets/characters/worker/red/Pawn_Run Hammer.png<>res://assets/spritesheets/characters/worker/red/Pawn_Run Knife.png<>res://assets/spritesheets/characters/worker/red/Pawn_Run Meat.png<>res://assets/spritesheets/characters/worker/red/Pawn_Run Pickaxe.png<>res://assets/spritesheets/characters/worker/red/Pawn_Run Wood.png
+::res://scenes/resources/::1798621561
+::res://scenes/resources/bushes/::1798654046
+bush_1.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Bushes/Bushe1.png
+bush_2.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Bushes/Bushe2.png
+bush_3.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Bushes/Bushe3.png
+bush_4.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Bushes/Bushe4.png
+::res://scenes/resources/drops/::1798654046
+gold.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Gold/Gold Resource/Gold_Resource.png<>res://assets/spritesheets/resources/Gold/Gold Resource/Gold_Resource_Highlight.png
+meat.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Meat/Meat Resource/Meat Resource.png
+wood.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Wood/Wood Resource/Wood Resource.png
+::res://scenes/resources/gold/::1798654046
+gold_stone_1.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 1.png<>res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 1_Highlight.png
+gold_stone_2.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 2.png<>res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 2_Highlight.png
+gold_stone_3.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 3.png<>res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 3_Highlight.png
+gold_stone_4.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 4.png<>res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 4_Highlight.png
+gold_stone_5.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 5.png<>res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 5_Highlight.png
+gold_stone_6.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 6.png<>res://assets/spritesheets/resources/Gold/Gold Stones/Gold Stone 6_Highlight.png
+::res://scenes/resources/sheep/::1798654045
+sheep.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://scripts/resources/sheep.gd<>res://assets/spritesheets/resources/Meat/Sheep/Sheep_Idle.png<>res://assets/spritesheets/resources/Meat/Sheep/Sheep_Move.png<>res://assets/spritesheets/resources/Meat/Sheep/Sheep_Grass.png
+::res://scenes/resources/stone/::1798654046
+rock_1.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Rocks/Rock1.png
+rock_2.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Rocks/Rock2.png
+rock_3.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Rocks/Rock3.png
+rock_4.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Rocks/Rock4.png
+::res://scenes/resources/stumps/::1798654046
+stump_1.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Wood/Trees/Stump 1.png
+stump_2.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Wood/Trees/Stump 2.png
+stump_3.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Wood/Trees/Stump 3.png
+stump_4.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Wood/Trees/Stump 4.png
+::res://scenes/resources/tools/::1798654046
+tool_1.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Tools/Tool_01.png
+tool_2.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Tools/Tool_02.png
+tool_3.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Tools/Tool_03.png
+tool_4.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/resources/Tools/Tool_04.png
+::res://scenes/resources/water/::1798654046
+water_rock_1.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Rocks in the Water/Water Rocks_01.png
+water_rock_2.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Rocks in the Water/Water Rocks_02.png
+water_rock_3.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Rocks in the Water/Water Rocks_03.png
+water_rock_4.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/terrain/Decorations/Rocks in the Water/Water Rocks_04.png
+::res://scenes/troops/::1798621562
+::res://scenes/troops/black/::1798654046
+archer.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/black/Archer_Idle.png<>res://assets/spritesheets/characters/archer/black/Archer_Run.png<>res://assets/spritesheets/characters/archer/black/Archer_Shoot.png
+lancer.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/lancer/black/Lancer_Idle.png<>res://assets/spritesheets/characters/lancer/black/Lancer_Run.png<>res://assets/spritesheets/characters/lancer/black/Lancer_Down_Attack.png<>res://assets/spritesheets/characters/lancer/black/Lancer_DownRight_Attack.png<>res://assets/spritesheets/characters/lancer/black/Lancer_Right_Attack.png<>res://assets/spritesheets/characters/lancer/black/Lancer_Up_Attack.png<>res://assets/spritesheets/characters/lancer/black/Lancer_UpRight_Attack.png<>res://assets/spritesheets/characters/lancer/black/Lancer_Down_Defence.png<>res://assets/spritesheets/characters/lancer/black/Lancer_DownRight_Defence.png<>res://assets/spritesheets/characters/lancer/black/Lancer_Right_Defence.png<>res://assets/spritesheets/characters/lancer/black/Lancer_Up_Defence.png<>res://assets/spritesheets/characters/lancer/black/Lancer_UpRight_Defence.png
+monk.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/monk/black/Idle.png<>res://assets/spritesheets/characters/monk/black/Run.png<>res://assets/spritesheets/characters/monk/black/Heal.png
+warrior.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/warrior/black/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/black/Warrior_Run.png<>res://assets/spritesheets/characters/warrior/black/Warrior_Attack1.png<>res://assets/spritesheets/characters/warrior/black/Warrior_Attack2.png<>res://assets/spritesheets/characters/warrior/black/Warrior_Guard.png
+worker.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/worker/black/Pawn_Idle.png<>res://assets/spritesheets/characters/worker/black/Pawn_Run.png<>res://assets/spritesheets/characters/worker/black/Pawn_Idle Axe.png<>res://assets/spritesheets/characters/worker/black/Pawn_Idle Gold.png<>res://assets/spritesheets/characters/worker/black/Pawn_Idle Hammer.png<>res://assets/spritesheets/characters/worker/black/Pawn_Idle Knife.png<>res://assets/spritesheets/characters/worker/black/Pawn_Idle Meat.png<>res://assets/spritesheets/characters/worker/black/Pawn_Idle Pickaxe.png<>res://assets/spritesheets/characters/worker/black/Pawn_Idle Wood.png<>res://assets/spritesheets/characters/worker/black/Pawn_Interact Axe.png<>res://assets/spritesheets/characters/worker/black/Pawn_Interact Hammer.png<>res://assets/spritesheets/characters/worker/black/Pawn_Interact Knife.png<>res://assets/spritesheets/characters/worker/black/Pawn_Interact Pickaxe.png<>res://assets/spritesheets/characters/worker/black/Pawn_Run Axe.png<>res://assets/spritesheets/characters/worker/black/Pawn_Run Gold.png<>res://assets/spritesheets/characters/worker/black/Pawn_Run Hammer.png<>res://assets/spritesheets/characters/worker/black/Pawn_Run Knife.png<>res://assets/spritesheets/characters/worker/black/Pawn_Run Meat.png<>res://assets/spritesheets/characters/worker/black/Pawn_Run Pickaxe.png<>res://assets/spritesheets/characters/worker/black/Pawn_Run Wood.png
+::res://scenes/troops/blue/::1798654046
+archer.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/blue/Archer_Idle.png<>res://assets/spritesheets/characters/archer/blue/Archer_Run.png<>res://assets/spritesheets/characters/archer/blue/Archer_Shoot.png
+chapter_archer.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/archer/blue/Archer_Idle.png<>res://assets/spritesheets/characters/archer/blue/Archer_Run.png<>res://assets/spritesheets/characters/archer/blue/Archer_Shoot.png
+chapter_axe.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/royal_blue/Axe_Warrior_Blue_Spritesheet_v2.png
+chapter_cavalry.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/royal_blue/Mounted_Knight_Blue_Spritesheet_v2.png
+chapter_heavy.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/royal_blue/Armoured_Swordsman_Blue_Spritesheet_v2.png
+chapter_lancer.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/lancer/blue/Lancer_Idle.png<>res://assets/spritesheets/characters/lancer/blue/Lancer_Run.png<>res://assets/spritesheets/characters/lancer/blue/Lancer_Right_Attack.png
+chapter_monk.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/monk/blue/Idle.png<>res://assets/spritesheets/characters/monk/blue/Run.png<>res://assets/spritesheets/characters/monk/blue/Heal.png
+chapter_siege.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/royal_blue/Siege_Cart_Blue_Spritesheet_v2.png
+chapter_warrior.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/combat/chapter_actor.gd<>res://assets/spritesheets/characters/warrior/blue/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/blue/Warrior_Run.png<>res://assets/spritesheets/characters/warrior/blue/Warrior_Attack1.png
+lancer.tscn::PackedScene::1040544660001314078::1798654046::0::1::::<><><>0<>0<><>::uid://ce4yj6i071o4a::::res://assets/spritesheets/characters/lancer/blue/Lancer_DownRight_Attack.png<>uid://v1dlwsrcicxc::::res://assets/spritesheets/characters/lancer/blue/Lancer_Down_Attack.png<>uid://civmf5jwglwr6::::res://assets/spritesheets/characters/lancer/blue/Lancer_DownRight_Defence.png<>uid://bs63awp2mx72h::::res://assets/spritesheets/characters/lancer/blue/Lancer_Down_Defence.png<>uid://b176cf5y3hcgc::::res://assets/spritesheets/characters/lancer/blue/Lancer_Right_Attack.png<>uid://2u6m42v5kwmr::::res://assets/spritesheets/characters/lancer/blue/Lancer_Right_Defence.png<>uid://t54f0x5ldq4p::::res://assets/spritesheets/characters/lancer/blue/Lancer_UpRight_Attack.png<>uid://cmacxouiayefs::::res://assets/spritesheets/characters/lancer/blue/Lancer_Idle.png<>uid://bbaejtjcw4vba::::res://assets/spritesheets/characters/lancer/blue/Lancer_UpRight_Defence.png<>uid://cs5r34elu3qg1::::res://assets/spritesheets/characters/lancer/blue/Lancer_Up_Attack.png<>uid://b2wkp6cttwj6t::::res://assets/spritesheets/characters/lancer/blue/Lancer_Up_Defence.png<>uid://b3rlf166plueo::::res://assets/spritesheets/characters/lancer/blue/Lancer_Run.png
+monk.tscn::PackedScene::6505913730679267240::1798654046::0::1::::<><><>0<>0<><>::uid://chnplphhav8gs::::res://assets/spritesheets/characters/monk/blue/Heal.png<>uid://4edsvlpk4to5::::res://assets/spritesheets/characters/monk/blue/Run.png<>uid://dkhb6tm7dulxt::::res://assets/spritesheets/characters/monk/blue/Idle.png<>uid://dmg7gl7c0k2ii::::res://assets/spritesheets/characters/monk/blue/Heal_Effect.png
+worker.tscn::PackedScene::2835967006139335866::1798654046::0::1::::<><><>0<>0<><>::uid://bhhkryxu8xt78::::res://assets/spritesheets/characters/worker/blue/Pawn_Idle Axe.png<>uid://dtxl3dar2l2yy::::res://assets/spritesheets/characters/worker/blue/Pawn_Idle.png<>uid://cmswa3s4yilct::::res://assets/spritesheets/characters/worker/blue/Pawn_Idle Gold.png<>uid://br7bbmmu7a6ti::::res://assets/spritesheets/characters/worker/blue/Pawn_Idle Hammer.png<>uid://cfw6g5akb4qhe::::res://assets/spritesheets/characters/worker/blue/Pawn_Idle Knife.png<>uid://ccc2afd3i22ug::::res://assets/spritesheets/characters/worker/blue/Pawn_Idle Meat.png<>uid://brftcwnjhildt::::res://assets/spritesheets/characters/worker/blue/Pawn_Idle Pickaxe.png<>uid://qxhdgxipen2i::::res://assets/spritesheets/characters/worker/blue/Pawn_Idle Wood.png<>uid://cnw8y3agmiotu::::res://assets/spritesheets/characters/worker/blue/Pawn_Interact Axe.png<>uid://bwg61jxwfc6y3::::res://assets/spritesheets/characters/worker/blue/Pawn_Interact Hammer.png<>uid://bwkb685uas31v::::res://assets/spritesheets/characters/worker/blue/Pawn_Interact Knife.png<>uid://cy0ygy3k2voms::::res://assets/spritesheets/characters/worker/blue/Pawn_Interact Pickaxe.png<>uid://dkdit3hi6dckh::::res://assets/spritesheets/characters/worker/blue/Pawn_Run Axe.png<>uid://nn1ueky65obw::::res://assets/spritesheets/characters/worker/blue/Pawn_Run.png<>uid://c2aseyjrs0u8v::::res://assets/spritesheets/characters/worker/blue/Pawn_Run Gold.png<>uid://dh005maxlueow::::res://assets/spritesheets/characters/worker/blue/Pawn_Run Knife.png<>uid://b2ngvy7ql4hk6::::res://assets/spritesheets/characters/worker/blue/Pawn_Run Hammer.png<>uid://bbg33vnrlgnmu::::res://assets/spritesheets/characters/worker/blue/Pawn_Run Meat.png<>uid://dwuemxanqfh0h::::res://assets/spritesheets/characters/worker/blue/Pawn_Run Pickaxe.png<>uid://dgg21w2v86h6y::::res://assets/spritesheets/characters/worker/blue/Pawn_Run Wood.png
+::res://scenes/troops/purple/::1798654047
+archer.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/purple/Archer_Idle.png<>res://assets/spritesheets/characters/archer/purple/Archer_Run.png<>res://assets/spritesheets/characters/archer/purple/Archer_Shoot.png
+lancer.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/lancer/purple/Lancer_Idle.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_Run.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_Down_Attack.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_DownRight_Attack.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_Right_Attack.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_Up_Attack.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_UpRight_Attack.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_Down_Defence.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_DownRight_Defence.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_Right_Defence.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_Up_Defence.png<>res://assets/spritesheets/characters/lancer/purple/Lancer_UpRight_Defence.png
+monk.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/monk/purple/Idle.png<>res://assets/spritesheets/characters/monk/purple/Run.png<>res://assets/spritesheets/characters/monk/purple/Heal.png
+warrior.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/warrior/purple/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/purple/Warrior_Run.png<>res://assets/spritesheets/characters/warrior/purple/Warrior_Attack1.png<>res://assets/spritesheets/characters/warrior/purple/Warrior_Attack2.png<>res://assets/spritesheets/characters/warrior/purple/Warrior_Guard.png
+worker.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/worker/purple/Pawn_Idle.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Run.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Idle Axe.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Idle Gold.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Idle Hammer.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Idle Knife.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Idle Meat.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Idle Pickaxe.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Idle Wood.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Interact Axe.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Interact Hammer.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Interact Knife.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Interact Pickaxe.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Run Axe.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Run Gold.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Run Hammer.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Run Knife.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Run Meat.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Run Pickaxe.png<>res://assets/spritesheets/characters/worker/purple/Pawn_Run Wood.png
+::res://scenes/troops/yellow/::1798654047
+archer.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/archer/yellow/Archer_Idle.png<>res://assets/spritesheets/characters/archer/yellow/Archer_Run.png<>res://assets/spritesheets/characters/archer/yellow/Archer_Shoot.png
+lancer.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/lancer/yellow/Lancer_Idle.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_Run.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_Down_Attack.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_DownRight_Attack.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_Right_Attack.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_Up_Attack.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_UpRight_Attack.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_Down_Defence.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_DownRight_Defence.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_Right_Defence.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_Up_Defence.png<>res://assets/spritesheets/characters/lancer/yellow/Lancer_UpRight_Defence.png
+monk.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/monk/yellow/Idle.png<>res://assets/spritesheets/characters/monk/yellow/Run.png<>res://assets/spritesheets/characters/monk/yellow/Heal.png
+warrior.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/warrior/yellow/Warrior_Idle.png<>res://assets/spritesheets/characters/warrior/yellow/Warrior_Run.png<>res://assets/spritesheets/characters/warrior/yellow/Warrior_Attack1.png<>res://assets/spritesheets/characters/warrior/yellow/Warrior_Attack2.png<>res://assets/spritesheets/characters/warrior/yellow/Warrior_Guard.png
+worker.tscn::PackedScene::-1::1798654047::0::1::::<><><>0<>0<><>::res://assets/spritesheets/characters/worker/yellow/Pawn_Idle.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Run.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Idle Axe.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Idle Gold.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Idle Hammer.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Idle Knife.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Idle Meat.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Idle Pickaxe.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Idle Wood.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Interact Axe.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Interact Hammer.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Interact Knife.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Interact Pickaxe.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Run Axe.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Run Gold.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Run Hammer.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Run Knife.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Run Meat.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Run Pickaxe.png<>res://assets/spritesheets/characters/worker/yellow/Pawn_Run Wood.png
+::res://scenes/ui/::1798654046
+chapter_loading.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://scripts/ui/chapter_loading.gd<>res://assets/spritesheets/ui/dialogue/player_portrait.tres<>res://assets/cinematic/chapters/chapter_serif.ttf<>res://assets/cinematic/chapters/backgrounds/chapter_01.png
+commander_tab.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::
+dialogue_panel.tscn::PackedScene::-1::1798654046::0::1::::<><><>0<>0<><>::res://assets/spritesheets/ui/dialogue/princess_portrait.tres
+::res://scenes/world/::1798654045
+chapter_one.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://scripts/world/chapter_one.gd<>res://scenes/world/islands/island_tileset.tres<>res://scenes/ui/dialogue_panel.tscn
+main.tscn::PackedScene::7379676949427820189::1798654045::0::1::::<><><>0<>0<><>::uid://cmsemshnybdkx::::res://scenes/tree1.tscn<>uid://c2tu57xhe151r::::res://scenes/characters/blue_player_warrior.tscn<>res://scenes/enemies/slime.tscn<>uid://bd2clgvoqsym6::::res://scenes/enemies/goblinwarrior.tscn<>res://scenes/buildings/archery.tscn<>res://scenes/buildings/barracks.tscn<>uid://b6ij4rysxqjy3::::res://scenes/buildings/castle.tscn<>res://scenes/buildings/house1.tscn<>res://scenes/buildings/house2.tscn<>res://scenes/buildings/house3.tscn<>res://scenes/buildings/monastery.tscn<>res://scenes/buildings/tower.tscn<>uid://c2pa1falqcbby::::res://assets/spritesheets/terrain/Tileset/Tilemap_color1.png<>uid://c3hvf47m3u38a::::res://assets/spritesheets/terrain/Tileset/Tilemap_color2.png<>uid://d3cnoby2srwca::::res://assets/spritesheets/terrain/Tileset/Tilemap_color3.png<>uid://moiqccuxw3e0::::res://assets/spritesheets/terrain/Tileset/Tilemap_color4.png<>uid://csobxj7djwgmr::::res://assets/spritesheets/terrain/Tileset/Tilemap_color5.png<>uid://c7aefetavmn51::::res://assets/spritesheets/terrain/Tileset/Water Background color.png<>res://scenes/world/islands/dragon_island.tscn<>res://scenes/world/islands/elf_island.tscn<>res://scenes/world/islands/goblin_island.tscn<>res://scenes/world/islands/orc_island.tscn<>res://scenes/resources/bushes/bush_1.tscn<>res://scenes/resources/bushes/bush_2.tscn<>res://scenes/resources/bushes/bush_3.tscn<>res://scenes/resources/bushes/bush_4.tscn<>res://scenes/resources/gold/gold_stone_1.tscn<>res://scenes/resources/gold/gold_stone_2.tscn<>res://scenes/resources/gold/gold_stone_3.tscn<>res://scenes/resources/gold/gold_stone_4.tscn<>res://scenes/resources/gold/gold_stone_5.tscn<>res://scenes/resources/gold/gold_stone_6.tscn<>res://scenes/resources/sheep/sheep.tscn<>res://scenes/resources/stone/rock_1.tscn<>res://scenes/resources/stone/rock_2.tscn<>res://scenes/resources/stone/rock_3.tscn<>res://scenes/resources/stone/rock_4.tscn<>uid://l7j1rbcsyfk3::::res://scenes/tree2.tscn<>uid://dk6yk4tpcsy7d::::res://scenes/tree3.tscn<>uid://cuc1c0wehoxqu::::res://scenes/tree4.tscn<>res://scenes/resources/water/water_rock_1.tscn<>res://scenes/resources/water/water_rock_2.tscn<>res://scenes/resources/water/water_rock_3.tscn<>res://scenes/resources/water/water_rock_4.tscn
+original_kingdom.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://scripts/world/original_kingdom.gd<>res://scenes/world/main.tscn<>res://scenes/ui/dialogue_panel.tscn
+::res://scenes/world/islands/::1798654045
+dragon_island.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://scenes/world/islands/island_tileset.tres<>res://scenes/resources/stone/rock_1.tscn<>res://scenes/resources/stone/rock_2.tscn<>res://scenes/resources/stone/rock_3.tscn<>res://scenes/resources/stone/rock_4.tscn<>res://scenes/buildings/enemy/dragon_volcano.tscn
+elf_island.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://scenes/world/islands/island_tileset.tres<>res://scenes/tree1.tscn<>res://scenes/resources/stone/rock_1.tscn<>res://scenes/resources/bushes/bush_1.tscn<>res://scenes/tree2.tscn<>res://scenes/resources/stone/rock_2.tscn<>res://scenes/resources/bushes/bush_2.tscn<>res://scenes/tree3.tscn<>res://scenes/resources/stone/rock_3.tscn<>res://scenes/resources/bushes/bush_3.tscn<>res://scenes/tree4.tscn<>res://scenes/resources/stone/rock_4.tscn<>res://scenes/resources/bushes/bush_4.tscn<>res://scenes/resources/gold/gold_stone_1.tscn<>res://scenes/resources/gold/gold_stone_2.tscn<>res://scenes/resources/gold/gold_stone_3.tscn<>res://scenes/resources/gold/gold_stone_4.tscn<>res://scenes/resources/gold/gold_stone_6.tscn
+goblin_island.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://scenes/world/islands/island_tileset.tres<>res://scenes/tree1.tscn<>res://scenes/resources/stone/rock_1.tscn<>res://scenes/resources/bushes/bush_1.tscn<>res://scenes/tree2.tscn<>res://scenes/resources/stone/rock_2.tscn<>res://scenes/resources/bushes/bush_2.tscn<>res://scenes/tree3.tscn<>res://scenes/resources/stone/rock_3.tscn<>res://scenes/resources/bushes/bush_3.tscn<>res://scenes/tree4.tscn<>res://scenes/resources/stone/rock_4.tscn<>res://scenes/resources/bushes/bush_4.tscn<>res://scenes/resources/gold/gold_stone_1.tscn<>res://scenes/resources/gold/gold_stone_4.tscn<>res://scenes/resources/gold/gold_stone_5.tscn<>res://scenes/resources/gold/gold_stone_6.tscn<>res://scenes/buildings/enemy/goblin_hut.tscn
+island_tileset.tres::TileSet::5744297392208867081::1798654045::0::1::::<><><>0<>0<><>::uid://c2pa1falqcbby::::res://assets/spritesheets/terrain/Tileset/Tilemap_color1.png<>uid://c3hvf47m3u38a::::res://assets/spritesheets/terrain/Tileset/Tilemap_color2.png<>uid://d3cnoby2srwca::::res://assets/spritesheets/terrain/Tileset/Tilemap_color3.png<>uid://moiqccuxw3e0::::res://assets/spritesheets/terrain/Tileset/Tilemap_color4.png<>uid://csobxj7djwgmr::::res://assets/spritesheets/terrain/Tileset/Tilemap_color5.png
+orc_island.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://scenes/world/islands/island_tileset.tres<>res://scenes/tree1.tscn<>res://scenes/resources/stone/rock_1.tscn<>res://scenes/resources/bushes/bush_1.tscn<>res://scenes/tree2.tscn<>res://scenes/resources/stone/rock_2.tscn<>res://scenes/resources/bushes/bush_2.tscn<>res://scenes/tree3.tscn<>res://scenes/resources/stone/rock_3.tscn<>res://scenes/resources/bushes/bush_3.tscn<>res://scenes/tree4.tscn<>res://scenes/resources/stone/rock_4.tscn<>res://scenes/resources/bushes/bush_4.tscn<>res://scenes/resources/gold/gold_stone_1.tscn<>res://scenes/resources/gold/gold_stone_3.tscn<>res://scenes/resources/gold/gold_stone_4.tscn<>res://scenes/resources/gold/gold_stone_5.tscn<>res://scenes/resources/gold/gold_stone_6.tscn<>res://scenes/buildings/enemy/orc_cave.tscn
+red_kingdom.tscn::PackedScene::-1::1798654045::0::1::::<><><>0<>0<><>::res://scripts/world/red_kingdom.gd
+::res://scripts/::1798621564
+::res://scripts/buildings/::1798654048
+fire_stand.gd::GDScript::5039796877688551783::1798654048::0::1::::<>Node2D<><>0<>0<><>::
+::res://scripts/characters/::1798654048
+player.gd::GDScript::1424775756439187017::1798654048::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://scripts/combat/::1798654048
+chapter_actor.gd::GDScript::5983975549569305300::1798654048::0::1::::<>CharacterBody2D<><>0<>0<><>::
+dragon_boss.gd::GDScript::773011434617551734::1798654048::0::1::::<>CharacterBody2D<><>0<>0<><>::
+dragon_burn_zone.gd::GDScript::6037482381477220855::1798654048::0::1::::<>Node2D<><>0<>0<><>::
+impact_sparks.gd::GDScript::2220166540405305555::1798654048::0::1::::<>Node2D<><>0<>0<><>::
+::res://scripts/cutscenes/::1798654048
+castle_clouds.gdshader::Shader::480027253075178482::1798654048::0::1::::<><><>0<>0<><>::
+castle_interior.gd::GDScript::5153664426829649792::1798654048::0::1::::<>Node2D<><>0<>0<><>::
+chapter_effects.gd::GDScript::8302812611168832066::1798654048::0::1::::<>Control<><>0<>0<><>::
+chapter_title.gd::GDScript::7753663207127513728::1798654048::0::1::::<>CanvasLayer<><>0<>0<><>::
+::res://scripts/resources/::1798654047
+sheep.gd::GDScript::4296212487774421055::1798654047::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://scripts/ui/::1798654048
+chapter_loading.gd::GDScript::2845388522435720592::1798654048::0::1::::<>CanvasLayer<><>0<>0<><>::
+chapter_selector.gd::GDScript::1415969190399638400::1798654048::0::1::::<>CanvasLayer<><>0<>0<><>::
+free_formation.gd::GDScript::6933952473585610760::1798654048::0::1::::<>Control<><>0<>0<><>::
+kingdom_tutorial.gd::GDScript::3382403806982799719::1798654048::0::1::::<>Control<><>0<>0<><>::
+pause_menu.gd::GDScript::4298401741794561330::1798654048::0::1::::<>CanvasLayer<><>0<>0<><>::
+task_dialogue.gd::GDScript::5904308058148654761::1798654048::0::1::::<>Control<><>0<>0<><>::
+village_story.gd::GDScript::3682505187805328296::1798654048::0::1::::<>CanvasLayer<><>0<>0<><>::
+::res://scripts/world/::1798654047
+campaign.gd::GDScript::1494476848891516384::1798654047::0::1::::<>Control<><>0<>0<><>::
+campaign_battlefield.gd::GDScript::1859388991558363661::1798654047::0::1::::<>Node2D<><>0<>0<><>::
+campaign_content.gd::GDScript::764486148905412431::1798654047::0::1::::<>RefCounted<><>0<>0<><>::
+chapter_one.gd::GDScript::2180632471142938379::1798654047::0::1::::<>Node2D<><>0<>0<><>::
+chapter_progress.gd::GDScript::2892777899708919739::1798654047::0::1::::<>RefCounted<><>0<>0<><>::
+day_night_cycle.gd::GDScript::1296792734254292333::1798654047::0::1::::<>Node<><>0<>0<><>::
+demolition_dust.gd::GDScript::5784999858460064994::1798654047::0::1::::<>Node2D<><>0<>0<><>::
+kingdom_cinematic.gd::GDScript::6181657177743385210::1798654047::0::1::::<>Node<><>0<>0<><>::
+original_kingdom.gd::GDScript::412731684799684780::1798654047::0::1::::<>Node2D<><>0<>0<><>::
+red_kingdom.gd::GDScript::4859427399531250873::1798654047::0::1::::<>Node2D<><>0<>0<><>::

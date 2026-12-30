@@ -1037,16 +1037,11 @@ func harvest() -> void:
 func update_camera(delta: float) -> void:
 	if cinematic or wave_camera_locked: return
 	if overview:
-		var edge:=Vector2.ZERO
-		var mouse:=get_viewport().get_mouse_position()
-		var vp:=get_viewport_rect().size
-		if get_viewport_rect().has_point(mouse) and not shop_overlay.visible and not card_panel.visible:
-			if mouse.x<22: edge.x=-1
-			elif mouse.x>vp.x-22: edge.x=1
-			if mouse.y<22: edge.y=-1
-			elif mouse.y>vp.y-22: edge.y=1
-		var keyboard:=Input.get_vector("move_left","move_right","move_up","move_down")
-		camera_goal+=(edge+keyboard).limit_length()*600*delta/strategic_zoom
+		# Keyboard-only manual pan: no cursor-edge, middle-drag or touchpad drift.
+		var keyboard:=Vector2(
+			float(Input.is_physical_key_pressed(KEY_D))-float(Input.is_physical_key_pressed(KEY_A)),
+			float(Input.is_physical_key_pressed(KEY_S))-float(Input.is_physical_key_pressed(KEY_W)))
+		camera_goal+=keyboard.limit_length()*600*delta/strategic_zoom
 		camera_goal=clamp_camera(camera_goal,strategic_zoom)
 		camera.position=camera_goal
 		camera.zoom=Vector2.ONE*strategic_zoom
@@ -1059,10 +1054,7 @@ func clamp_camera(point: Vector2,z: float) -> Vector2:
 	return Vector2(clampf(point.x,minf(half.x,MAP_SIZE.x/2),maxf(MAP_SIZE.x-half.x,MAP_SIZE.x/2)),clampf(point.y,minf(half.y,MAP_SIZE.y/2),maxf(MAP_SIZE.y-half.y,MAP_SIZE.y/2)))
 
 func zoom_map(factor: float) -> void:
-	var old:=strategic_zoom
 	strategic_zoom=clampf(strategic_zoom*factor,0.50,1.65)
-	var cursor:=get_viewport().get_mouse_position()-get_viewport_rect().size/2
-	camera_goal+=cursor*(1.0/old-1.0/strategic_zoom)
 	camera_goal=clamp_camera(camera_goal,strategic_zoom)
 
 func start_intro() -> void:
@@ -1147,8 +1139,6 @@ func _unhandled_input(event: InputEvent) -> void:
 	if wave_camera_locked: return
 	if event is InputEventMagnifyGesture:
 		zoom_map(event.factor)
-	elif event is InputEventPanGesture:
-		camera_goal+=event.delta*40/strategic_zoom
 	elif event is InputEventMouseButton and event.pressed:
 		if event.button_index==MOUSE_BUTTON_WHEEL_UP: zoom_map(1.10)
 		elif event.button_index==MOUSE_BUTTON_WHEEL_DOWN: zoom_map(1.0/1.10)
@@ -1173,8 +1163,6 @@ func _unhandled_input(event: InputEvent) -> void:
 			building_panel.hide()
 			if is_instance_valid(selected): selected.selected=false
 			selected=null
-	elif event is InputEventMouseMotion and (event.button_mask&MOUSE_BUTTON_MASK_MIDDLE)!=0:
-		camera_goal-=event.relative/strategic_zoom
 
 func _input(event: InputEvent) -> void:
 	if not card_held or armed_card=="": return
@@ -1205,7 +1193,7 @@ func deploy_card(pos: Vector2) -> void:
 
 
 func toggle_view() -> void:
-	notice("Kingdom command only after the rescue. Pan with pointer or middle mouse; pinch / wheel to zoom.")
+	notice("Kingdom command only after the rescue. Pan with WASD; pinch / wheel to zoom.")
 
 
 func notice(message: String) -> void:
@@ -1495,7 +1483,7 @@ func update_hud() -> void:
 	population_label.visible=strategic
 	population_label.text="Workers %d  •  Civilians %d  •  Troops %d" % [workers,civilians,active_troops()]
 	objective_label.text=objective+ ("\nCastle %d/%d  ·  Reputation %d" % [castle_hp,castle_max,reputation] if strategic else "")
-	status_label.text=status if status_time>0 else ("%s  •  Lv %d  •  HP %d/%d  •  XP %d" % [selected.unit_name,selected.rank,selected.hp,selected.max_hp,selected.experience] if is_instance_valid(selected) and selected.alive else ("Queue: "+str(recruit_queue.size())+"  |  Troops: drag to deploy  •  Pan: edge / middle mouse  •  Zoom: pinch / wheel" if strategic else "Explore the forest clearing."))
+	status_label.text=status if status_time>0 else ("%s  •  Lv %d  •  HP %d/%d  •  XP %d" % [selected.unit_name,selected.rank,selected.hp,selected.max_hp,selected.experience] if is_instance_valid(selected) and selected.alive else ("Queue: "+str(recruit_queue.size())+"  |  Troops: drag to deploy  •  Pan: WASD  •  Zoom: pinch / wheel" if strategic else "Explore the forest clearing."))
 	bottom.visible=strategic and strategic_ready and not wave_camera_locked
 	instructions.visible=not strategic
 	instructions.text="WASD / arrows: move     Space: attack     Q: guard     E: interact"

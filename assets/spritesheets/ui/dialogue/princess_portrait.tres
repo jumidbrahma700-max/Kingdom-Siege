@@ -1,0 +1,8 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://bvd53jduh21o6"]
+
+[ext_resource type="Texture2D" uid="uid://bv7o4rrblkt5h" path="res://assets/spritesheets/ui/dialogue/royal_portrait_atlas.png" id="1"]
+
+[resource]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 627, 627)
+filter_clip = true

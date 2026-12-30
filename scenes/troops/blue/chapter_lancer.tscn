@@ -134,8 +134,8 @@ reach = 95.0
 attack_duration = 0.55
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-position = Vector2(0,-25)
-scale = Vector2(0.36,0.36)
+position = Vector2(0,-30)
+scale = Vector2(0.52,0.52)
 sprite_frames = SubResource("frames")
 animation = &"idle"
 autoplay = "idle"

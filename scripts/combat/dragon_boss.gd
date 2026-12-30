@@ -141,6 +141,9 @@ func visual_hit_point() -> Vector2:
 
 
 func choose_target(game: Node2D) -> Vector2:
+	if game.has_method("dragon_story_attack_goal"):
+		var required_target:Vector2=game.dragon_story_attack_goal(global_position)
+		if required_target!=Vector2.INF:return required_target
 	var best:Vector2=game.castle.global_position+Vector2(0,28)
 	var distance:=minf(320.0,global_position.distance_to(best))
 	for t in game.troops:
@@ -188,7 +191,7 @@ func tick_boss(game: Node2D,delta: float) -> void:
 				set_mode("flight",duration(1.10),"idle")
 		"breath_warning":
 			if mode_time<=0.0:
-				set_mode("breath",1.02,"attack")
+				set_mode("breath",2.4,"attack")
 				strike_clock=0.0
 				game.play_world_sound("dragon_fire",global_position,-8)
 		"breath":
@@ -245,23 +248,7 @@ func begin_attack(game: Node2D,goal: Vector2) -> void:
 	aim=(goal-global_position).normalized()
 	if aim.is_zero_approx(): aim=visual_forward
 	face(goal)
-	var selection:=next_attack%3
-	next_attack+=1
-	match selection:
-		0:
-			set_mode("fireball_warning",duration(1.45),"charge")
-		1:
-			set_mode("breath_warning",duration(1.35),"charge")
-		2:
-			# Land on real walkable ground near the selected threat. No ground
-			# unit has to climb a cliff or enter a building to reach the boss.
-			var landing:Vector2=game.dragon_landing_point(goal,global_position)
-			if landing==Vector2.INF:
-				# No legal landing nearby; choose a ranged attack instead.
-				set_mode("fireball_warning",duration(1.45),"charge")
-			else:
-				attack_point=landing
-				set_mode("dive_warning",duration(1.65),"charge")
+	set_mode("breath_warning",duration(1.0),"charge")
 	game.play_world_sound("dragon_roar",global_position,-16)
 
 func update_timers(delta: float) -> void:
@@ -307,20 +294,21 @@ func draw_warning_circle(point: Vector2,radius: float,color: Color) -> void:
 	draw_line(local-Vector2(0,12),local+Vector2(0,12),color,2.0)
 
 func draw_cone(active: bool) -> void:
-	var points:=PackedVector2Array([Vector2.ZERO])
+	var origin:=to_local(mouth_world()) if active else Vector2.ZERO
+	var points:=PackedVector2Array([origin])
 	for i in range(19):
-		points.append(aim.rotated(lerpf(-BREATH_ANGLE,BREATH_ANGLE,float(i)/18.0))*BREATH_RANGE)
+		points.append(origin+aim.rotated(lerpf(-BREATH_ANGLE,BREATH_ANGLE,float(i)/18.0))*BREATH_RANGE)
 	draw_colored_polygon(points,Color(1.0,0.27 if active else 0.57,0.04,0.31 if active else 0.17))
 	for angle in [-BREATH_ANGLE,BREATH_ANGLE]:
-		draw_line(Vector2.ZERO,aim.rotated(angle)*BREATH_RANGE,Color("ffac4e"),3.0,true)
-	draw_arc(Vector2.ZERO,BREATH_RANGE,aim.angle()-BREATH_ANGLE,aim.angle()+BREATH_ANGLE,20,Color("ffc866"),3,true)
+		draw_line(origin,origin+aim.rotated(angle)*BREATH_RANGE,Color("ffac4e"),3.0,true)
+	draw_arc(origin,BREATH_RANGE,aim.angle()-BREATH_ANGLE,aim.angle()+BREATH_ANGLE,20,Color("ffc866"),3,true)
 	if active:
 		var normal:=Vector2(-aim.y,aim.x)
 		for i in range(7):
 			var along:=45.0+float(i)*32
 			var width:=along*tan(BREATH_ANGLE)*0.72
 			var wobble:=sin(flight_clock*12.0+i*2.3)*width
-			var center:=aim*along+normal*wobble
+			var center:=origin+aim*along+normal*wobble
 			var frame:=int(flight_clock*15+i)%8
 			var side:=54.0+float(i)*4.0
 			draw_texture_rect_region(FLAMES,Rect2(center-Vector2.ONE*side*0.5,Vector2.ONE*side),Rect2(frame*64,0,64,64),Color(1,0.82,0.63,0.95))

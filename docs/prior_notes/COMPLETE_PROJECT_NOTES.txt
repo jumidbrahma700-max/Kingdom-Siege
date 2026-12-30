@@ -1,3 +1,0 @@
-Kingdom Siege complete project
-
-Open project.godot from Godot Project Manager. Contains the latest uploaded world and user-created blue scenes unchanged, the additional archer and red enemy scenes, and other colour animation references. Archer spritesheets are now in assets/spritesheets/characters/archer/. Red soldiers are enemy placeholders; there are no dedicated monster assets in the supplied pack. No gameplay scripts were added. The Godot generated .godot cache and Git metadata are not included. Godot regenerates imports on opening.

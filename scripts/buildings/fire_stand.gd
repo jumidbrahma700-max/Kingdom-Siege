@@ -1,13 +1,27 @@
 extends Node2D
-## Shared eight-frame pixel flame; illumination is additive and budgeted.
+## Shared eight-frame pixel flame; illumination is not capped; a small additive halo remains visible on low-end renderers.
 static var flame_atlas: ImageTexture
 @onready var flame: Sprite2D=$Flame
 @onready var light: PointLight2D=$FireLight
 var offset := 0.0
+var halo:Sprite2D
 
 func _ready() -> void:
+	light.shadow_enabled=false
 	if flame_atlas==null: flame_atlas=make_flame_atlas()
 	flame.texture=flame_atlas
+	halo=Sprite2D.new()
+	halo.name="WarmGlow"
+	halo.position=light.position
+	halo.texture=light.texture
+	halo.scale=Vector2.ONE*light.texture_scale
+	halo.z_index=2
+	halo.light_mask=0
+	var mat:=CanvasItemMaterial.new()
+	mat.blend_mode=CanvasItemMaterial.BLEND_MODE_ADD
+	mat.light_mode=CanvasItemMaterial.LIGHT_MODE_UNSHADED
+	halo.material=mat
+	add_child(halo)
 	offset=fposmod(global_position.x*0.019+global_position.y*0.013,TAU)
 	update_fire(0.0,0.0,false)
 
@@ -16,10 +30,15 @@ func update_fire(darkness: float,clock: float,within_light_budget: bool=true) ->
 	flame.visible=burning
 	if burning:
 		flame.frame=int(clock*12.0+offset*2.0)%flame.hframes
-		flame.self_modulate=Color(1.25,1.13,0.92)
+		flame.self_modulate=Color(1.25,1.13,0.92,1.0)
 	light.enabled=burning and within_light_budget and darkness>0.02
+	halo.visible=light.enabled
 	if light.enabled:
-		light.energy=darkness*(0.74+0.08*sin(clock*11.0+offset)+0.04*sin(clock*17.0+offset))
+		var flicker:=0.74+0.08*sin(clock*11.0+offset)+0.04*sin(clock*17.0+offset)
+		light.energy=darkness*flicker
+		# The additive sprite also lights entrances when many PointLight2D
+		# sources overlap the same terrain canvas item.
+		halo.self_modulate=Color(1.0,0.57,0.24,0.24*darkness*flicker)
 
 
 static func make_flame_atlas() -> ImageTexture:

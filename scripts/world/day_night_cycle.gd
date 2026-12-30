@@ -1,6 +1,8 @@
 extends Node
 ## One world tint per shared canvas. HUD layers remain unaffected.
 const CYCLE_SECONDS := 240.0
+const EXPEDITION_NIGHT_SECONDS := 165.0 # Stable midnight palette.
+const EXPEDITION_MORNING_SECONDS := 0.0 # Start the next day at 06:00.
 const DAY := Color.WHITE
 const SUNSET := Color(1.0,0.77,0.53)
 const NIGHT := Color(0.38,0.48,0.76)
@@ -21,6 +23,16 @@ func advance(delta: float) -> bool:
 	elapsed=fposmod(elapsed+delta,CYCLE_SECONDS)
 	tick+=delta
 	if tick<0.05: return false
+	tick=0.0
+	refresh()
+	return true
+
+# Expedition-only clock: advance more slowly within the actual night
+# window. Very long battles wrap within night rather than showing dawn.
+func advance_night(delta: float) -> bool:
+	elapsed=150.0+fposmod(elapsed-150.0+delta*0.15,60.0)
+	tick+=delta
+	if tick<0.05:return false
 	tick=0.0
 	refresh()
 	return true

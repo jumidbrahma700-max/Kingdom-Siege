@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[node name="CommanderTab" type="Button"]
+offset_left = 316.0
+offset_top = 65.0
+offset_right = 522.0
+offset_bottom = 101.0
+custom_minimum_size = Vector2(206, 36)
+focus_mode = 0
+text = "Call Commander (Tab)"

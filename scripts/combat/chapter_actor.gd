@@ -5,7 +5,11 @@ signal strike(actor: CharacterBody2D, victim: Node2D)
 signal attack_started(actor: CharacterBody2D)
 signal footstep(actor: CharacterBody2D)
 var step_clock := 0.0
-@export var unit_name: String = "Unit"
+@export var unit_name: String = "Unit":
+	set(value):
+		unit_name=value
+		if is_instance_valid(nameplate):nameplate.text=value
+var nameplate:Label
 @export var team: String = "enemy"
 @export var max_hp: int = 40
 @export var speed: float = 100.0
@@ -45,6 +49,10 @@ var combo_step: int = 0
 var knockback_left: float = 0.0
 var knockback_velocity: Vector2 = Vector2.ZERO
 var flash_left: float = 0.0
+@export var recovery_delay:float=8.0
+@export var recovery_rate:float=0.04 # Fraction of maximum HP per second.
+var recovery_wait:float=8.0
+var recovery_fraction:float=0.0
 var flash_material: ShaderMaterial
 var terrain_step: Callable
 
@@ -56,13 +64,56 @@ func _ready() -> void:
 	home = global_position
 	order = global_position
 	sprite.play("idle")
+	if team=="ally" or team=="hero":
+		nameplate=Label.new()
+		nameplate.name="SoldierName"
+		nameplate.text=unit_name
+		nameplate.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
+		nameplate.mouse_filter=Control.MOUSE_FILTER_IGNORE
+		nameplate.z_index=15
+		var unshaded:=CanvasItemMaterial.new()
+		unshaded.light_mode=CanvasItemMaterial.LIGHT_MODE_UNSHADED
+		nameplate.material=unshaded
+		nameplate.add_theme_font_size_override("font_size",14)
+		nameplate.add_theme_color_override("font_color",Color("fff1c9"))
+		nameplate.add_theme_color_override("font_outline_color",Color("101820"))
+		nameplate.add_theme_constant_override("outline_size",4)
+		nameplate.size=Vector2(168,20)
+		add_child(nameplate)
+		refresh_nameplate()
+
+func refresh_nameplate()->void:
+	if not is_instance_valid(nameplate):return
+	nameplate.visible=alive
+	# Keep the label above the health bar and above the larger troop sprites.
+	var head:float=-maxf(65.0,-sprite.position.y+47.0)
+	nameplate.position=Vector2(-84,head-20.0)
+
+func tick_recovery(delta:float)->void:
+	if not alive or team not in ["ally","hero"]:return
+	if hp>=max_hp:
+		recovery_wait=0.0;recovery_fraction=0.0
+		return
+	var healing_time:=maxf(0.0,delta-recovery_wait)
+	recovery_wait=maxf(0.0,recovery_wait-delta)
+	if healing_time<=0:return
+	recovery_fraction+=maxf(1.0,float(max_hp)*recovery_rate)*healing_time
+	var amount:=floori(recovery_fraction)
+	if amount>0:
+		hp=mini(max_hp,hp+amount)
+		recovery_fraction-=amount
+		queue_redraw()
 
 func update_timers(delta: float) -> void:
+	tick_recovery(delta)
+	for effect in ["spell_haste","spell_protection"]:
+		if has_meta(effect):set_meta(effect,maxf(0.0,float(get_meta(effect))-delta))
 	if flash_left>0.0:
 		flash_left=maxf(0.0,flash_left-delta)
 		flash_material.set_shader_parameter("flash",1.0 if flash_left>0.0 else 0.0)
 	if not alive:
 		return
+	refresh_nameplate()
 	if knockback_left>0.0:
 		var step := minf(delta,knockback_left)
 		knockback_left=maxf(0.0,knockback_left-delta)
@@ -80,7 +131,13 @@ func update_timers(delta: float) -> void:
 		attack_left = maxf(0.0, attack_left - delta)
 		if not hit_sent and attack_left <= attack_duration - attack_delay:
 			hit_sent = true
-			strike.emit(self, attack_target)
+			# A target can be freed during the attack animation (including
+			# between combo hits). Never emit a deleted Object through a
+			# typed Node2D signal; null is a valid miss/hero retarget.
+			var victim:Node2D=null
+			if is_instance_valid(attack_target) and not attack_target.is_queued_for_deletion():
+				victim=attack_target
+			strike.emit(self,victim)
 		if attack_left<=0.0 and combo_enabled and combo_step==1:
 			combo_step=2
 			attack_left=attack_duration
@@ -99,7 +156,7 @@ func drive(direction: Vector2) -> void:
 	if absf(direction.x) > 0.01:
 		sprite.flip_h = direction.x < 0.0
 	var slow: bool=get_meta("slow_patrol",false)
-	velocity = direction.limit_length() * speed * (0.35 if blocking else (0.46 if slow else 1.0))
+	velocity = direction.limit_length() * speed * (1.35 if float(get_meta("spell_haste",0))>0 else 1.0) * (0.35 if blocking else (0.46 if slow else 1.0))
 	sprite.speed_scale=0.65 if slow and direction.length_squared()>0.01 else 1.0
 	var before:=global_position
 	if terrain_step.is_valid() and not terrain_step.call(before,before+velocity*get_physics_process_delta_time()):
@@ -145,12 +202,24 @@ func current_strike_damage() -> int:
 func take_damage(amount: int, hit_direction: Vector2=Vector2.ZERO) -> void:
 	if not alive:
 		return
+	if amount>0:
+		recovery_wait=recovery_delay
+		recovery_fraction=0.0
+	if float(get_meta("spell_protection",0))>0:amount=maxi(1,roundi(amount*0.55))
 	flash_left=flash_duration
 	flash_material.set_shader_parameter("flash",1.0)
 	hp = maxi(0, hp - (maxi(1, int(amount * 0.35)) if blocking else amount))
+	if bool(get_meta("story_survivor",false)):hp=maxi(1,hp)
 	if team=="ally": morale=maxf(0,morale-float(amount)*0.6)
+	if hp == 0 and get_meta("forest_guard",false):
+		# Non-lethal resolution for the forest watch. The battlefield handles retreat.
+		hp=1;alive=false;activity=false
+		collision_layer=0;collision_mask=0;velocity=Vector2.ZERO
+		defeated.emit(self)
+		return
 	if hp == 0:
 		alive = false
+		if is_instance_valid(nameplate):nameplate.hide()
 		collision_layer = 0
 		collision_mask = 0
 		velocity = Vector2.ZERO
@@ -188,9 +257,7 @@ func _draw() -> void:
 		return
 	if selected:
 		draw_arc(Vector2(0, -3), 21, 0, TAU, 36, Color("fff0a0"), 2.0, true)
-	if hp < max_hp or selected or team == "hero":
+	if hp < max_hp:
 		var y: float = -maxf(45.0, sprite.position.y * -1.0 + 28.0)
 		draw_rect(Rect2(-20, y, 40, 5), Color("291e25"))
 		draw_rect(Rect2(-20, y, 40 * float(hp) / max_hp, 5), Color("94db72") if team != "enemy" else Color("db7967"))
-	if selected:
-		draw_string(ThemeDB.fallback_font, Vector2(-31, 15), unit_name, HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color("fff0c9"))
